@@ -1,9 +1,9 @@
 {
     "Red Bull Racing": {
-        "Component": "Aero Update",
+        "Component": "Aero update (Las Vegas package)",
         "Category": "Aero",
         "Certainty": "confirmed",
-        "Summary": "FIA filings confirmed a specific aero update package that contributed to Max Verstappen's victory in Las Vegas.",
+        "Summary": "Red Bull introduced an aero update package in Las Vegas that contributed to Max Verstappen's race victory.",
         "Pace_Delta": -0.15,
         "FP2_Best_Pos": 0.0,
         "Upgrade_Score": 0.15,
@@ -38,6 +38,25 @@
         "Badge": "No update found"
     },
     "Mercedes": {
+        "Component": "ADUO upgrade",
+        "Category": "Aero",
+        "Certainty": "confirmed",
+        "Summary": "Mercedes debuted the ADUO upgrade package on Kimi Antonelli's car for the Qatar Grand Prix, contributing to the team's dominant performance.",
+        "Pace_Delta": -0.15,
+        "FP2_Best_Pos": 0.0,
+        "Upgrade_Score": 0.15,
+        "Upgrade_Validation": "UNVERIFIED",
+        "Is_Defective": false,
+        "Sources": [
+            "The Race"
+        ],
+        "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU19RbEJ3OEw2bThnYjhHd0VJU2h3VjJsR0lKYlQ3S0x0Z3BxSHI4bE9KbnpqUXFPcFpoRlZLUnE0YWxXMmIzNmIxX0p6eTZ3amtvSkJpU2ZjLUZ5SDRIV0NMQy1TcEtZQ01Tbk9NbndvM2hJemxZc2dvZ3RqX09HR3U2bkliR3ZrVWVVTm02WGlBNHZRMEVkbG93?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "As_Of": "Qatar Grand Prix",
+        "Is_Current_Weekend": true,
+        "Status": "NEW_THIS_WEEKEND",
+        "Badge": "New for Qatar Grand Prix"
+    },
+    "McLaren": {
         "Component": "No confirmed upgrade data yet",
         "Category": "Aero",
         "Certainty": "pending",
@@ -55,25 +74,6 @@
         "Is_Current_Weekend": false,
         "Status": "PENDING",
         "Badge": "No update found"
-    },
-    "McLaren": {
-        "Component": "Floor Specification",
-        "Category": "Aero",
-        "Certainty": "confirmed",
-        "Summary": "McLaren did not run their latest floor specification in practice due to concerns over potential damage on Losail\u2019s kerbs.",
-        "Pace_Delta": 0.0,
-        "FP2_Best_Pos": 0.0,
-        "Upgrade_Score": -0.0,
-        "Upgrade_Validation": "REVERTED",
-        "Is_Defective": false,
-        "Sources": [
-            "RaceFans"
-        ],
-        "URL": "https://www.racefans.net/2026/11/27/not-worth-thinking-about-being-able-to-beat-mercedes-even-with-new-floor-norris/",
-        "As_Of": "Qatar Grand Prix",
-        "Is_Current_Weekend": true,
-        "Status": "REVERTED",
-        "Badge": "Reverted to pre-Qatar Grand Prix spec"
     },
     "Aston Martin": {
         "Component": "No confirmed upgrade data yet",
