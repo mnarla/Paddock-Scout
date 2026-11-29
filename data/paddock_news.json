@@ -1,11 +1,18 @@
 {
-  "updatedAt": "2026-11-29T00:44:35.009790+00:00",
-  "newsUpdatedAt": "2026-11-29T00:44:35.009790+00:00",
+  "updatedAt": "2026-11-29T08:55:06.044739+00:00",
+  "newsUpdatedAt": "2026-11-29T08:55:06.044739+00:00",
   "race": "Qatar Grand Prix",
   "teams": [
     {
       "name": "Red Bull Racing",
       "stories": [
+        {
+          "title": "Max Verstappen pinpoints Mercedes’ key strength in Qatar: “If I try that, I’ll spin straight away!”",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcTg3ZHVGN1RsMVpiVnNRd0ZiTWg5aGk1NUlDb0E5YzJ4TUNqTVVzaS1vMGhuSnZGaUdRZ0VBZXdSRmxZNFdEaUxrZDVJZ0Q1emJvVlUyRFRXZjQ4ZTNscUhKeU1MX0tOcGxIRGJFVTdzRnBHLWFzZ2FsbmZTZ00tY181U3dfSnRGWEY3WUhFd0d6ZlRTTWx5NENKTzJVYjd5Z25J?oc=5",
+          "source": "Motorsport.com",
+          "publishedAt": "2026-11-28T21:36:09+00:00",
+          "kind": "Team news"
+        },
         {
           "title": "Verstappen points out why Mercedes has dominated in Qatar",
           "url": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -14,17 +21,10 @@
           "kind": "Team news"
         },
         {
-          "title": "Max Verstappen pinpoints Mercedes’ key strength in Qatar: “If I try that, I’ll spin straight away!”",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcTg3ZHVGN1RsMVpiVnNRd0ZiTWg5aGk1NUlDb0E5YzJ4TUNqTVVzaS1vMGhuSnZGaUdRZ0VBZXdSRmxZNFdEaUxrZDVJZ0Q1emJvVlUyRFRXZjQ4ZTNscUhKeU1MX0tOcGxIRGJFVTdzRnBHLWFzZ2FsbmZTZ00tY181U3dfSnRGWEY3WUhFd0d6ZlRTTWx5NENKTzJVYjd5Z25J?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-11-28T21:09:17+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "'We're not quick enough' – Verstappen laments Red Bull's lack of pace in Qatar GP Qualifying",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTWxITHkyLVJua3FMX0phc1VIY2VISkNydnI1eWNZSHVVU0JnYTNBc0puZ0tLWUp4bXZVcDNHWEVubjRERW1OYlcxYzhheFcxNjNFVVhBNDJTOGtHNi0wQWF3V3MyeWN0UURWYmpaS3VRZ0RmcEdyRG03OTAzLVB2QVdkck5vVnpxRFhLVW1yaFhaR1ZJR3NNZUp4enVIUW5EYlR0NEpsV3lqS0pSei1zSEpzQmFlbFFHaTdTZUhTRERvMmlZWDc3WkxSSWROSVl0bU54YU9IY0xCQzJjOGw1Ym5XSDlxdHM?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-28T20:43:00+00:00",
+          "title": "Hadjar says Red Bull “could have done better” despite beating Verstappen",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGlGcU93RThHVmdvZWxuYW9tbFFnOWFRVUZqc2tLUER1MHhVQW9ONDloYm1MYXpRQzJvZEI1X192M3BQRWxwdFFGa3AtdjdFeVRtWG9rTFVFT0dXVEJ0RUVfODdzT2pvNmNXZ0p5czdfRi11Y3Z5WmRMTkE2dHBJZ3NoN0k3Q2pqV01haWhjcWRNUWtlX3EzZjVjMUpLcWZlblBiYlhEanluMWM?oc=5",
+          "source": "RaceFans",
+          "publishedAt": "2026-11-28T21:14:51+00:00",
           "kind": "Team news"
         },
         {
@@ -130,6 +130,13 @@
       "name": "Mercedes",
       "stories": [
         {
+          "title": "Antonelli unhappy with Qualifying run plan after missing out on pole in Qatar",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR2FSZTllMmVpb19ZVk1sRS1QYXU0c2tWNWJsaWtIUjBvSGhQNnNldHFQaHk1NmxHVjFidXJ1X2FxM3NySEp2UWxibU5qT3pVWTlpMmo2Tk9ZazFsVG1aWUVfWWhVUVhqY1lUVFU3UFV3d3ZscGl5YldjNl9HOTZGNk9DejJzTzRFUG9NRWNBX0hlbHEydTg2S1RoTEtWZGU5aG9CSmRlMEJHd29GSTJObFpXWEhma1h2blQzRjRIbm4wV2NSVk1NZ19mRQ?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-29T02:12:53+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Wolff explains why Antonelli was unhappy after Qatar GP Qualifying as Russell pole 'merited'",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbUFubkpiRkFqWEZoQUpBa2pSM19ISkpCYkhwdW1mRlpERnVraFZxam1ENUFENEZaTlMyU05qNC1iOTJDMHRCTDVOVC1UcHdKWVo5YlNvZ1VoRW02RV93WlpWblkwcndVRlNwUU9CTTFNb1BTc0lIVkNyTmlYbmw3VVhOM3RvSHpEZjhPM3JOWEEtYnVhT1lBZ01kY0xVd0F3Q1JMSlBBTmI2bGY5OVh3eEhTU3ZLdDZNTUtpTFc2VmYzNFoyRm9VWmZTWmdtYmk3UGRPbUV4bEg0bk9XLUQyTmNDZXR4ZTY2ZDVn?oc=5",
           "source": "Formula 1",
@@ -144,24 +151,10 @@
           "kind": "Team news"
         },
         {
-          "title": "The repeat weakness bigger than Antonelli’s Mercedes gripe",
-          "url": "https://www.the-race.com/formula-1/the-repeat-weakness-bigger-than-antonellis-mercedes-gripe/",
-          "source": "www.the-race.com",
-          "publishedAt": "2026-11-28T21:34:02+00:00",
-          "kind": "Team news"
-        },
-        {
           "title": "“Not worth thinking about” being able to beat Mercedes even with new floor – Norris",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObVpkQ2hxRGhRWWVRYURVUG9mLXFCamJULTVwRS1JZEpPUUkxNC12bDUxbklhZmVjRkUtb1BxUXltR0ZvMVZfRTZNdzAtbl9ydkJuOVVsMjB2SWhzWXZhOEtNOE5XTkU4QWtqNDJTY016MU1uWnpJMmctMWpSQXN1WDJMWGJOSGQ0T29RU2lQbnB1dGx2RGtQOXdsM2VJb1E1ak0yZktOVEllMmphQlFqR0d0dmpxVWM?oc=5",
           "source": "RaceFans",
           "publishedAt": "2026-11-27T19:36:06+00:00",
-          "kind": "Technical report"
-        },
-        {
-          "title": "Who has the best F1 power unit: Red Bull or Mercedes? Russell shares interesting theory",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYVJzUHVlQ1hMZXBzdkwzY080LTZjdEQ3T1QtN0piMkl1TjlSZEhFb2hhdzhTODROSU5oRldfcUNFckpzak9FdEpPcXFPZDVpY3MtLUttalc3bDkwdmxzVTItYi1rRS1nZC0zOVVkY00xcjhGNzZDSFJucThJbVI3M1FoYjRSdjZjLTFwd29tM2VJN1YtOGtMUXhzZ0FNMVBXaFNlS2pnZXpQV1cxOVJlR2xJcG53MXVKZGJ0RWloWkItN1dJS3R2dQ?oc=5",
-          "source": "Autosport",
-          "publishedAt": "2026-11-19T08:00:00+00:00",
           "kind": "Technical report"
         }
       ],
@@ -269,17 +262,17 @@
           "kind": "Technical report"
         },
         {
-          "title": "Why Fernando Alonso reported a \"broken engine\" in Las Vegas – but Honda can’t find an issue",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNmh4Uk9KVkpXN3BlbHNFdWlQZzdxam13MVRfdUdOZkRMTUpCN0hzdGFDZWI1S3V2UUtUWGFIOC1ad1h0c2tDelZtQWtYRUV4b3o3c2FHOF82WnBmd1Y4MVVoYkttaWNwc1g2N2hMZkQxdnI5RWRyeHFhVTgwRGFHcnV0WlVpMW1aN0JBd1RUa2FxTk5sbGRxSjdrc3dneHdTVWtfUEI1S0FBcmlsVjk5a2d6RS1UdjVVTlg5R3JYei0yZnBCMUtMZnNn?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-11-27T11:03:25+00:00",
-          "kind": "Technical report"
-        },
-        {
           "title": "Honda can't find Alonso's 'broken' engine issue",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNekZOVFF2WmF2ZF9vQUxSZERCNkNaMzkwRV9yZjljQ1NLZndWalY1Vm5nODlOWUdETHRHdnk4cEdIaEM5YnpPVGFZanpLWjUtUFRXaFRTMEhZWXhOZVFsYW1DSmRMSlBJUXNaTklmSjE4d3dyOTFiZW5MLVVUZmVFcC1FbmJuOGp3UU9UUThR?oc=5",
           "source": "The Race",
           "publishedAt": "2026-11-26T13:55:56+00:00",
+          "kind": "Technical report"
+        },
+        {
+          "title": "Alonso: “We can't be competitive with the power unit we have”",
+          "url": "https://www.autosport.com/f1/news/fernando-alonso-we-cant-be-competitive-with-the-power-unit-we-have/10877607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "source": "www.autosport.com",
+          "publishedAt": "2026-11-25T09:16:47+00:00",
           "kind": "Technical report"
         }
       ],
@@ -531,24 +524,24 @@
       "name": "Cadillac",
       "stories": [
         {
-          "title": "Decision time looms for Colton Herta after 2027 Cadillac F1 snub",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZjZzMWRZajJzT3VCdmpLUTlJajdZaXp4dG9BQm9pMTlRZE5USE9UYmJwNTZBelZtU1J1NmJwREo4Y0REdjRpZU0wTEszU2NNMG5JaVpyd1lubzlwcVFOYkdYOWxEeFBoYVBGcm55Y0dZXzBtbU1Wa1hKdXFkbUUyYWZZUFNkZkthSEE?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-11-24T17:57:03+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Cadillac and Audi join Hot Wheels' expanding F1 collection",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQW9mTUJKcmlTY19SVENaTUc3VWVZZ3NFVTlfQThiU2VCUXRtTlliZnVxWDg2Q3dxYlVRcG9ZbkFkekxULVptaFV3ZUpXOW1nZ0xYUW51NllqWGtnZzFFNEx1eTE2aWFsUU90RVlDMnVhR0w3WXJUQlJWeS1Hb3lrWE5QdEVCZWQ2OUF2UA?oc=5",
-          "source": "The Race",
-          "publishedAt": "2026-11-23T17:59:55+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Perez and Camara react to Las Vegas GP clash",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTDVzdFAzUENXNEQwNldFZHJPZU9GUW81akZnYldLSWVzY0djX3F6Z2xyajdsdDJTanJFdU82S3FPTzE3ZE9lbVI4WjE3aUt3SHNtNGdESk1DUjhTOWJSVEdnYkVWeEtxa0JHSlRRaGJSU2MzTUdVbW55Wkw3dTNUVkxLV0NTakhyQy0taU5aQm1lRjFpeHl5QW9aYTFDQWE5ZXB4c3JETFJQZlNuUk1TMnl0N0c0Z0ZmOUxTX2FOS25Vd1N6WU5FT2RtTUpSbXVjLW1qTFZNbFVuOHJwQ3ZlV3JUR20yMFdEcnc?oc=5",
+          "title": "Qatar has ‘too many high speed corners’ for Cadillac – Bottas",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0xrNU0xSk1ta2F6c0M0N20xUk5RTXV3YWh5WW1UenFzM1lxYmhFZXU4OHJBVEswRFlyQ0JCQWVBb1c3TEw2dzZFWFFaR2FQSkM0cEs3aVIwRkM2Nm93Q1hoMTBMamlveVZIRjBObzlmNVZRMUN0MlZveHZMNEhQbzUzT3llRU82RVpSUkRqVVhwNTNEbnotUkhnVnVWc0k1WWIwbVIzbnlkSWtMcUVEbA?oc=5",
           "source": "Formula 1",
-          "publishedAt": "2026-11-23T11:09:00+00:00",
+          "publishedAt": "2026-11-28T18:45:00+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "'It's been an adventure'",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0tqWkN1TGpheFV4TFBUaGdFRHcyUXNsczhJdlZaVXd6bk1zRFBvLVVWeWZVcnYxRExub3lnRXJjb01nb3BaOFo3Si1TT2NodFhta2FtTWdXXzIxbGhGZjdlaFlsTHlSYmxDZ2FYVWxtOXdJZExadnhRYm5EUkFuQk04RnExdllaM1JTLWlIcFVWQWV6b0dPaFhxWi1BZzdnd3hEME5tanFzSWpJX1RlNXJndzU?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-26T16:29:00+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Cadillac",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56NTBMNGNHQ1JKYXotS3gxQnYxenVDeHpZaHdXb1lDSGF2SkNGRjdsZkFiS0dGR1dNanRTNTZQbHF6VWg4OGl3QTZYaXQxelgyWEthT2dJNFRmMzVTUFZPWlVvR3ctRFRLdkNzaHZzUU1CZ3NFQUxDdnM0VQ?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-25T15:20:58+00:00",
           "kind": "Team news"
         },
         {

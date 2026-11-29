@@ -1,9 +1,9 @@
 {
     "Red Bull Racing": {
-        "Component": "Aero update (Las Vegas package)",
+        "Component": "Aero Update (Las Vegas Package)",
         "Category": "Aero",
         "Certainty": "confirmed",
-        "Summary": "Red Bull introduced an aero update package in Las Vegas that contributed to Max Verstappen's race victory.",
+        "Summary": "Red Bull introduced a specific aero update package for the Las Vegas Grand Prix that contributed to Max Verstappen's race victory.",
         "Pace_Delta": -0.15,
         "FP2_Best_Pos": 0.0,
         "Upgrade_Score": 0.15,
@@ -38,23 +38,23 @@
         "Badge": "No update found"
     },
     "Mercedes": {
-        "Component": "ADUO upgrade",
+        "Component": "No confirmed upgrade data yet",
         "Category": "Aero",
-        "Certainty": "confirmed",
-        "Summary": "Mercedes debuted the ADUO upgrade package on Kimi Antonelli's car for the Qatar Grand Prix, contributing to the team's dominant performance.",
-        "Pace_Delta": -0.15,
-        "FP2_Best_Pos": 0.0,
-        "Upgrade_Score": 0.15,
+        "Certainty": "pending",
+        "Summary": "No recent upgrade report found. This does not confirm an unchanged specification.",
+        "Pace_Delta": 0.0,
+        "FP2_Best_Pos": null,
+        "Upgrade_Score": 0.0,
         "Upgrade_Validation": "UNVERIFIED",
         "Is_Defective": false,
         "Sources": [
-            "The Race"
+            "Awaiting reports"
         ],
-        "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU19RbEJ3OEw2bThnYjhHd0VJU2h3VjJsR0lKYlQ3S0x0Z3BxSHI4bE9KbnpqUXFPcFpoRlZLUnE0YWxXMmIzNmIxX0p6eTZ3amtvSkJpU2ZjLUZ5SDRIV0NMQy1TcEtZQ01Tbk9NbndvM2hJemxZc2dvZ3RqX09HR3U2bkliR3ZrVWVVTm02WGlBNHZRMEVkbG93?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "As_Of": "Qatar Grand Prix",
-        "Is_Current_Weekend": true,
-        "Status": "NEW_THIS_WEEKEND",
-        "Badge": "New for Qatar Grand Prix"
+        "URL": "",
+        "As_Of": "Qatar GP",
+        "Is_Current_Weekend": false,
+        "Status": "PENDING",
+        "Badge": "No update found"
     },
     "McLaren": {
         "Component": "No confirmed upgrade data yet",
