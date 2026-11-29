@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-11-29T08:55:06.044739+00:00",
-  "newsUpdatedAt": "2026-11-29T08:55:06.044739+00:00",
+  "updatedAt": "2026-11-29T18:00:57.523040+00:00",
+  "newsUpdatedAt": "2026-11-29T18:00:57.523040+00:00",
   "race": "Qatar Grand Prix",
   "teams": [
     {
       "name": "Red Bull Racing",
       "stories": [
         {
-          "title": "Max Verstappen pinpoints Mercedes’ key strength in Qatar: “If I try that, I’ll spin straight away!”",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcTg3ZHVGN1RsMVpiVnNRd0ZiTWg5aGk1NUlDb0E5YzJ4TUNqTVVzaS1vMGhuSnZGaUdRZ0VBZXdSRmxZNFdEaUxrZDVJZ0Q1emJvVlUyRFRXZjQ4ZTNscUhKeU1MX0tOcGxIRGJFVTdzRnBHLWFzZ2FsbmZTZ00tY181U3dfSnRGWEY3WUhFd0d6ZlRTTWx5NENKTzJVYjd5Z25J?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-11-28T21:36:09+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Verstappen points out why Mercedes has dominated in Qatar",
-          "url": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "title": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
+          "url": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
           "source": "www.autosport.com",
-          "publishedAt": "2026-11-28T21:16:14+00:00",
+          "publishedAt": "2026-11-29T12:35:32+00:00",
           "kind": "Team news"
         },
         {
-          "title": "Hadjar says Red Bull “could have done better” despite beating Verstappen",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGlGcU93RThHVmdvZWxuYW9tbFFnOWFRVUZqc2tLUER1MHhVQW9ONDloYm1MYXpRQzJvZEI1X192M3BQRWxwdFFGa3AtdjdFeVRtWG9rTFVFT0dXVEJ0RUVfODdzT2pvNmNXZ0p5czdfRi11Y3Z5WmRMTkE2dHBJZ3NoN0k3Q2pqV01haWhjcWRNUWtlX3EzZjVjMUpLcWZlblBiYlhEanluMWM?oc=5",
-          "source": "RaceFans",
-          "publishedAt": "2026-11-28T21:14:51+00:00",
+          "title": "Why Max Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZjVpc3BPMU1QZmFTalhyYmN2aGtFaWh2WmpOVk9FakF6MDF2N0pWUGZKQl9CZ2FCYWpzOXh5aXdsRkxmMktuTnE3dHZ5ci1JQ3p6YWJQVTQ2VGpucUdGQ01JZUlpZmQwajYzNnlyOXBTU09zeHBkTUVraC1ka0tyZTI5clFNMllBd0FZbUViS1NEYl9jWFQ5NVZvcFBUelFQUVgtX25wcTNObE8zSUlYcWtDb0FQajdPMUY4Q3Qwb3pLazhv?oc=5",
+          "source": "Motorsport.com",
+          "publishedAt": "2026-11-29T12:33:35+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Ricciardo ‘grateful’ Red Bull made F1 exit decision for him",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNy1MS2RQbHE2cmdBdWw4a2E1SngyOG9pX1NJaGYyOU82bXBFQ0t5SjdhLXVza3BhOEp0TUhxTFN6cWFPQ0lxeHdmRm9vM0w0RG5UTU1CMi1OVHJfMzIyQUdyOHQwMWdWV2RUYVRwQVhrVUtTcHhvTXRqNUh6YmExeEtXVDdFa0NNeGZoZHdiU2VDaEdFdF90WVZQeUhGdVo0alpsVEo4VFBJVk95RnBhSGJ6RmI1cE9aeG5PYUtwb0swUzhJb2FQYWhlSk5qbTNkYmdVU1hLRHY?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-29T12:18:30+00:00",
           "kind": "Team news"
         },
         {
@@ -35,17 +35,17 @@
           "kind": "Technical report"
         },
         {
-          "title": "Hadjar says unfortunate timing caused his front wing to “explode” in Las Vegas",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa0I4SWt2S2xxbFM5b3ZFcWkyMmNxTDhEYUFNU3dfVXhZeVhoMVo3RUpJQXZRQVNCZ3JlUGszbDFGbnV0M0FuR1dCcWtmN3hfUDNfWGtnRTBoWFhQZXFNTldLZmQ4TXNUY2FhWV93MDNTM3NkbEpEMnVjLTJ4UVhnSUxoTW9HbHVjeXJRRXE2S3hQdE82YjN2RW9JU3RRa21CS094MkEyM2hiTHVVNHVsMk5qRQ?oc=5",
-          "source": "RaceFans",
-          "publishedAt": "2026-11-26T16:03:51+00:00",
-          "kind": "Technical report"
-        },
-        {
           "title": "Who is Tom Hart? Meet Verstappen’s new race engineer",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZnVXRHMyaS1IRktJbjZyM3hIOHFnanFNY3RnMGpBanJBTGhTcDlFMW40aXgwWGM5WHVFb2dsRWY5blI0MVctckdmT3J2ZGJXdURMcERFTTR4czRfOEpaLURPVWRvel9UVHRnMzh5eDZfOFVsU1MwSDRFZ2tMc1FKY1RJVHlGcXRfaGc1TFVQcVBmSmU3RDNsOThMeFhfdEZ4a1k0QW13VEQ4Z0ZnZTF2UUZQVUg5SVBhS2hMWHF1QXVwS2pRUDZteVllYlB2OXlCVEc3c0lGSkZfRjBVRDdqNkZQc0hfNE9OWDJXSkZ3?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-11-24T10:27:00+00:00",
+          "kind": "Technical report"
+        },
+        {
+          "title": "Hadjar 'clueless' on reason for front wing failure in Vegas",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQX0NhUTlYVDFWem4wRGtLcnhWZmJsU3pPRnpJSmd2Y0cxbHcxc2ZVR1pGM2RSeGFpSkJjdkN2MUh2bkc1UFJGZWtWN0w2Rl9xZkFjeF9KTWlKbFkzNG1kbVM3Q3JWVEwxelBqSmJtbkl2SXo4N190RVZDM3pOUTlpOW81QTZsNVlPYzAtVzlWdjJJNjIzRFBTVGFqSnJqNGlLT2hxTkgwTnR6dXNFZTBpOTcza0RfVl9IQWJzUHdCNVBoNUh1WTJMQWhEeG13dzdhb3FvdmpKSmdqSXNBMU9IYll2dG1GendaSzhoVEJ5VVZBSzRVN3ZwUFE2cUJMVGJR?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-22T10:12:00+00:00",
           "kind": "Technical report"
         }
       ],
@@ -130,24 +130,24 @@
       "name": "Mercedes",
       "stories": [
         {
-          "title": "Antonelli unhappy with Qualifying run plan after missing out on pole in Qatar",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR2FSZTllMmVpb19ZVk1sRS1QYXU0c2tWNWJsaWtIUjBvSGhQNnNldHFQaHk1NmxHVjFidXJ1X2FxM3NySEp2UWxibU5qT3pVWTlpMmo2Tk9ZazFsVG1aWUVfWWhVUVhqY1lUVFU3UFV3d3ZscGl5YldjNl9HOTZGNk9DejJzTzRFUG9NRWNBX0hlbHEydTg2S1RoTEtWZGU5aG9CSmRlMEJHd29GSTJObFpXWEhma1h2blQzRjRIbm4wV2NSVk1NZ19mRQ?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-29T02:12:53+00:00",
+          "title": "F1 Qatar GP: Antonelli wins after Russell sustains Mercedes car damage",
+          "url": "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "source": "www.autosport.com",
+          "publishedAt": "2026-11-29T17:44:44+00:00",
           "kind": "Team news"
         },
         {
-          "title": "Wolff explains why Antonelli was unhappy after Qatar GP Qualifying as Russell pole 'merited'",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbUFubkpiRkFqWEZoQUpBa2pSM19ISkpCYkhwdW1mRlpERnVraFZxam1ENUFENEZaTlMyU05qNC1iOTJDMHRCTDVOVC1UcHdKWVo5YlNvZ1VoRW02RV93WlpWblkwcndVRlNwUU9CTTFNb1BTc0lIVkNyTmlYbmw3VVhOM3RvSHpEZjhPM3JOWEEtYnVhT1lBZ01kY0xVd0F3Q1JMSlBBTmI2bGY5OVh3eEhTU3ZLdDZNTUtpTFc2VmYzNFoyRm9VWmZTWmdtYmk3UGRPbUV4bEg0bk9XLUQyTmNDZXR4ZTY2ZDVn?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-28T22:10:00+00:00",
+          "title": "Antonelli dominates Qatar GP after unusual Russell damage",
+          "url": "https://www.the-race.com/formula-1/antonelli-dominates-qatar-gp-after-unusual-russell-damage/",
+          "source": "www.the-race.com",
+          "publishedAt": "2026-11-29T17:37:17+00:00",
           "kind": "Team news"
         },
         {
-          "title": "‘Why did you send me first?’ – Kimi Antonelli questions Mercedes’ Qualifying run plan in Qatar Grand Prix",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOTg4cm81Y2E4QVpqdVZrQlVLY1pFbjlRdnpXdGV2ZnZOaF9uQ1VvOUtiLVI5al9tTG5pUGcyOC1hWUNfOUdCVl9qbXJFQ085elU3c1c2N2VyblNZcjlsc3FBRVU1SW5HTHdIamo1SEk5SmszdE5LcnptYnVobDRRRlRBX3ZYa3V2bFVCQ2NiZWpiQ1F1ZFhJQlRXRk5BVWRpS2lfNTJ0UnhfYzZqOUdRWFp2QWtHUFpqaGZKZVF6Mkt1U0hscmJUV092LW84SmRRdnRlVEdabTRiS2pKM1FJc2Nn?oc=5",
+          "title": "Our Qatar GP Bet Builder as Russell starts on pole",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVDRIek1mRGRqUnpxeFg3SXdlVWNPZ0pGX2dRS2JDbGY3Smt3LXpOMi1KNDBmTVZmUVV1NkVjT0V2ZkhnN3dlSzJxVHlRaDJxV1dfRmlFU2lPelJkSEY4c0N0Vm9OSmhWOFczTU9PQ1ljVzFqWTVzOXl6NUZ5SWpOVkJLdy1saHRjMW9aR01oN2gtUEV3M2xTTXZFYk1kdnF2QmtfME9Lc2FZYV9vRWpiakxVVmxnTFdoa25IcTJmQ1FfZ1czZktPMXBJS0hkUXZONm9OdUFMWEVpa0RuZTRVZXdZSlVHZw?oc=5",
           "source": "Formula 1",
-          "publishedAt": "2026-11-28T21:39:00+00:00",
+          "publishedAt": "2026-11-29T10:49:32+00:00",
           "kind": "Team news"
         },
         {
@@ -183,24 +183,24 @@
       "name": "McLaren",
       "stories": [
         {
+          "title": "McLaren asks for \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
+          "url": "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "source": "www.autosport.com",
+          "publishedAt": "2026-11-29T11:29:29+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "McLaren requests \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmdwd1FyU21qbXc4aDNmenZKN1lHSGdqZE9SRHIyQ3B4SkUtSjBTeUJVVGE2YVRwblZsWTRtUWVNNGJlcnFoM1FJMEtkaDl1MDZOS0pMblNzSjBldkNBcjk4VXU2VDNYblRud2Y2Sk5rZks1VnlYMVJGTnZwZ2ZldUJlb2xRMEFtdklOaXdnakE3TjZrYW5YU0I2VmFpMFRra1dkN2xFeklmNXRYTHFPOXQ0dlFvN3Y4?oc=5",
+          "source": "Motorsport.com",
+          "publishedAt": "2026-11-29T11:28:49+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "'They've been in another category' – Norris doubtful McLaren can challenge Mercedes for victory in Qatar",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVnpqaTVqVDVvR0ozdFV4a0NGXzRFbTItdC1Md3NTMFVvYTBBTXNNd0FNVGQyS1Z1cE9Pb3owZGZhMU1DSEdVWmhXLXF6UG9ZeFItRkc4RV9VdWFCZUhBM3ZQNGlhLTZzUVJfZkc1N1p0SEM0RlZzQWk2MTBQcGZzOXFucGp3QlZGbjd1V0NaSGwzYTRfd29qazhHczlFeFUzcUE0R1I3NFpwbjFfc204RGVadUJmVWh2clFpNmxidWIxbEZoRW9fOFZfbzdvdlRiSjhFX0dKYXBwU0ZRZTJZTnc1VDJScnB1dDU4ZUJtdXNoSHBIZ2htTQ?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-11-28T21:07:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Norris: ‘P3 would be a win for us tomorrow’",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0JuOGI2REdkRGNoMGlJTGg3NFk4TFZhY3gzcE8xYnVHU2NObGtvZGUzU3FjeURCYURnUTBSdG5GVE1UQTQwa2tUZTEtc3B2MlZ1VTh6OHlRajZvREFXWl82UXBfNVJCTXNEaEZjZWtFemdjRmlPYkJFZTNCVFRtZVRhMXpNa1dNZnYyWVFBQlpYa21jMWFybFJ3?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-28T19:56:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Russell seizes pole in Qatar ahead of Antonelli and Norris",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOHEyWXVDdjZ3NWVKT2lQcnhLajZfeUpCaEpnZUQteFoxSHNJLWNmd1RLUERlWWhwakVRbUJSbTNDTWhneVlQaU1odko3Yl9xby1sU3lyMk11WkdiZS1sZWl1OEtqc0wwRjRucnFseVpDWUlmRkdJWFg0ZWE3WndRSV9zQ2xVTjV4aFZ2aExNMF82eWRrQ0FRZE0zVG5tWmtLb290LUNGdnNiRldzREpCcGk4T2dCd2pXMVIzUjVrWFcxUkR2ek1QWkp1Q1p3Z0MxT0NRRjQtaTdXQ2Q3QUE?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-28T19:18:00+00:00",
           "kind": "Team news"
         },
         {
@@ -241,13 +241,6 @@
           "kind": "Team news"
         },
         {
-          "title": "Krack gives Alonso update after the Spanish driver missed Thursday duties in Qatar",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNanpSWkZyYWVHd3lTTUZIX09rLWlVOGp3UDlCeG5mcGM0dlVweGxqN2NHNUhxeXZOcE4wc1pEWUlyMEZpSGNWRngxNV9DSS1zT1QyQ1BLdWhid1BJaDNoUkhSZTBOclNCRno2b0YyNlhyR1VRTnhSakJDb2NhWTNZSHNDajJiWTBqbnpXWThyb0trYVp2TVdIODdpVTdPSFZEcndmMW5rNTZnamtGOVk2TnpTWE1hRXNvd0tOVkdmTEFJbjFSdnZtUFA4OE1Jbm5rSlE?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-27T19:54:00+00:00",
-          "kind": "Team news"
-        },
-        {
           "title": "Stroll admits Aston Martin have ’some things to work on’ before Qatar Qualifying",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV0Z1S01XaDEwcUdWOThNZUpudmRVdUdqQnk5X2dDZ1IzY2gzYWtWZWd1QmNKTzAyZHZmME1nQ3lPTGNDUDFYdzRnbFRSVTRSMHd5S0pVc0l6eHJZbTRaQUJSQXBaQmJqa3hQWXhBY3hrMmotZXNsdG1fZmk3T0JBX25ON1BUdzNsODhnSWdvMmNxc0dfdjY4Y05nRTY0LWhnSGV5amg2V0p6TXBkMVE2MGk2dl9XRHIxRWNuNTBGb3lVVkZnZENzd1dxaGM?oc=5",
           "source": "Formula 1",
@@ -267,6 +260,13 @@
           "source": "The Race",
           "publishedAt": "2026-11-26T13:55:56+00:00",
           "kind": "Technical report"
+        },
+        {
+          "title": "Alonso to not let his age determine F1 retirement",
+          "url": "https://www.autosport.com/f1/news/alonso-to-not-let-age-determine-f1-retirement/10877846/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "source": "www.autosport.com",
+          "publishedAt": "2026-11-26T10:42:24+00:00",
+          "kind": "Team news"
         },
         {
           "title": "Alonso: “We can't be competitive with the power unit we have”",
@@ -297,24 +297,24 @@
       "name": "Alpine",
       "stories": [
         {
+          "title": "Gasly identifies where Alpine are lacking in Qatar as he reflects on 'challenging' weekend so far",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUk03MHBjTVpFQVUya2Y0UTRxR1JVYW1hSjVsT2RuNGJoSXFleFN0M0pUSzVGVm5SN29ScnVpSGY3ZlpVdWhuRERPdFZWVHlwRnpsX3l4UUtvWGVYQmt2SUpPdDVWNUlHT1VfX1U5ajk1cFJCTkVZaUdrd21ycHFNSGZKZG9kTjJuME1CRF9xUTNrQTNUc2JFaC1iOGNGVV9VOWlBazNIQVR2WmhRWHNUbG9pQnJEVlREME9VblFCX0RMX0dGSDhKRXRfeDFhbGxNTkQwbHVRYnU2dGtzdi02TXAzUnIwN1BzYk5wNUFlZzlFbTQ?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-29T09:36:00+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "2026 Qatar GP FP2: Close call for Sainz and Colaptino as the Alpine driver sweeps past",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQamFKS3BfWFJVUzR5LUlVVlNDdWV4b1ZPQlZLSF9aWWI5ODJDRnY1NDlzMm5rWWdyR0lwU3REakxHd05LM3ktdDJqelZ4QTk1ZktwUGQzdkwxeXBraXVZYXRQZkI5bFhhRG5Ddm8xeURpOV92NWJNZldMbUE1WkVLbW5VcXNudGoxa3N0WENjTmh0SWM3a2JvQTkySHY3T0EyOHBMVlp6OVhKZ09lWUVGZDNLOWZrSzlnTGE3R1pDMkZ6Z2dJRlFkTmpEN1NXZ0xGQ3lhMVdn?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-27T20:41:00+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "'It's never nice' – Gasly explains dramatic FP2 spin",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa3Zselc5Zzc3TEVqQ3ZTUHpoSjJVTWFha2xSQUFCQVZhdEM2cHVhNVNEYVBRdkV2MjdPVVB4ZklLWWdMbVFlaDVDQ3dDS1B0bFRqYkRrckhJOVYtWE0tUkNGeUpXeXBud1V4Ti14NU9id2tpclB1S2hDT3l1RGkzamhtU1MwMExHVnh5YUVzbGtpTVhHRVdDTGFaZnJkcVQxTXkyNGVkRllvSDVwcVEwZGtRMlpzZjgtU3dTM0dHSHJoRjlVcnVyU3p1c2Y2WVBEOG55bUlaQUx3dw?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-11-27T20:38:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Gasly: Alpine's Vegas P5 and P6 'a very strong result'",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWGFfZ01jbHRtT0x6VmhCNlo1SnZHbjVlNkZhaTl5S3ZJb280MmJSTWhsZmRRNGtkTmpyeDhPU000NVdKOXllLUxEODBwN1NPZHhNTW1NSmlfeVJKb2dCVDA4bkpwc3plOGhqZldFRi14bWp3SWEyNE1KQkpWa0ZQSk5EakViS0VkM2hIdk8tTl9XMTFQa2FnbGlJVldpRGJzNTJLZGNmU0c?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-26T17:46:16+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Colapinto: Vegas 'a strong result' and 'a good boost' for Alpine",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1ZJeEQ4eGV2OTRqdlItbFRFTTZXcVkyV0phZl9XbVp1czNrZTc3Z0pjX3V5NUd1NFU1Z2FQY3JiTVp3ZlpYZ1JudnBCMFpSeU9oTDlyaEl5aThFQmRMMlZEOEJJZVlaQktXb3ZzTmI2a0M3c3pGNDhrcW84YVlVY0FaV3A3d21CMWhsRUVrYkdKMEpXcmIyd3BONnNfLXhhcjk1b1pEcDdDSzRDaXNQRlM1RQ?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-26T16:41:59+00:00",
           "kind": "Team news"
         },
         {
@@ -346,6 +346,13 @@
       "name": "Williams",
       "stories": [
         {
+          "title": "2026 Qatar GP FP2: Close call for Sainz and Colaptino as the Alpine driver sweeps past",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQamFKS3BfWFJVUzR5LUlVVlNDdWV4b1ZPQlZLSF9aWWI5ODJDRnY1NDlzMm5rWWdyR0lwU3REakxHd05LM3ktdDJqelZ4QTk1ZktwUGQzdkwxeXBraXVZYXRQZkI5bFhhRG5Ddm8xeURpOV92NWJNZldMbUE1WkVLbW5VcXNudGoxa3N0WENjTmh0SWM3a2JvQTkySHY3T0EyOHBMVlp6OVhKZ09lWUVGZDNLOWZrSzlnTGE3R1pDMkZ6Z2dJRlFkTmpEN1NXZ0xGQ3lhMVdn?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-27T20:41:00+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Carlos Sainz explains his intriguing DRS proposal for F1 2030",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORGlCb0Z1bFkweFQzZHlrUjRjdUUxUmhObHcxN0pYdjJLTGw1RzBOWG50ZnZLVGFoLU95YkdCVFR2ZHcwMHB1anJFcWt4YUk3X0Q1WGhTV1VtUjlTcVhPb2FqWGtvTkc1Sk5tZmZ6WDBpMUcyVmZ3M2I1YlJuQkdzMGRyX2hFSFY0MG5tNGh4bVZpRzhrdF90Ny1VVkMwS3EwNmFHeGxUdmc?oc=5",
           "source": "Motorsport.com",
@@ -357,13 +364,6 @@
           "url": "https://www.autosport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
           "source": "www.autosport.com",
           "publishedAt": "2026-11-27T11:48:18+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Vegas performance 'a big boost'",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUZHclI1dGd1NG85V3lKbUZCWUZEOE1IcUVIckRHYkRXUF9yd1U3RWFtWHFjck5rOUxOZUp4eTZFYkxMblN2QlFBYTFwSmlxcGZTWHJZcm5kV0xOYnlydFRMeVJKRmZOTmt3Tk5nV0dmWHZPQzh4M3pwTDJCbGtwVmplRnVIbnVLaGY0S2RJMGJkU21SSHRhTFEybXBMSzdKOVpZNWlxTjdueEI3UFlBTmVFYkFYZy1KaUE?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-26T19:03:00+00:00",
           "kind": "Team news"
         }
       ],
@@ -395,17 +395,17 @@
           "kind": "Team news"
         },
         {
+          "title": "Lawson ‘expecting a pretty flat out race’ after claiming P10 in Qualifying",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVEJhMG14Vm1VbUdyZDJEZmxFQW43aDFNYTJtVjBVTUdHZG9oUGZyNWQ5SlVEMzAxcEhvd0w3dF9VdkRpbUxjek5VMVgxV19PU3o0RXVPQS1kN3ZkQzVkX0J5ZktPaGk2MmRfM0VQeWRvcXdUUzQxbXRWVTBPUDZyTWRxb2xLTTZnUjZiQ2hzYmdZTUFmdUltb09fQjRoQmxDbnpBS25NRVVESk9BczVjZzRYb2RXQWdvMUJJOVV0QWRUQnls?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-28T19:27:00+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Racing Bulls lead midfield in Qatar after 'really big step'",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1YteWxOUzFBcXg5b0RjZTVtQ3U1Q0VGSFRMWG5xTEwzem5YYWdlU2ZkNTVUVl9QcWVybUo5M291VEdWTVJfbTZra2d2dlFmczY5TGtRdTFIYUdzM2tZalNQSnA4WUUyN20xYlppa0RvaUFrQkdDdm5zZE1tUUlOM0hKQjRFblI1OW1BMnJRSDZFR1YyS3AySVd6bGItdUtNSGp1NDhrZDZiSGpnNW1Ld1pIR2U2Qm1PSzlaRGdpOUZoX1ZyRTR6aWRoMTIwUjQ?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-11-27T20:53:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Permane pleased with ‘very solid day’ for Racing Bulls in Qatar",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHBuUUVZeGhjbGRhQjZIT2FUVWltQXBPdjRJUHRCM3VQbmlhNy1PbEdheTZKMWpuZERHZU9EcHlDNXVmWF9QV2t0V3FZZnN4SXlpeFU5czJFMUNicFoyMlhMazhKNVVRSjhRU0YxSlRMNUtCMWtESG8zLTZ3UnpySDdOejBaeXJqOExyaXdrLXRiSTlwcEs0ZGpTMGtBeldDeWtyTzlSMml5bDF0dVB6NmhoUDBYdw?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-27T20:24:00+00:00",
           "kind": "Team news"
         }
       ],
@@ -434,6 +434,13 @@
       "name": "Haas F1 Team",
       "stories": [
         {
+          "title": "'I pushed it to the absolute limit' – Bearman surprises Haas with 'perfect lap' to earn P11 in Qatar",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOVF0YUVMTklrRlBHTXJmMnJpU055YzJ5c1NCWWpnTFNmMHhaX01MOUxNanRRNzBRdGY5RHQwX3V0bTdoZjlNWTJUOWpiSXVtUFZSYXJhU2trSm9LTG4zNzRrTC1YbFJUeVl1QVpYTlF3Wm0wM1psSnM1OUMwd1hKU1B5NGJqTzJPX3hYMFJyVC0yM3NUNlN6V2VPTGZSZUxNUFZVOXdKc0R5Tkd5S1dPaU5mcnVXUzlLR096ZmpyazdOSEpqdmo3czkyZ2NkVGdRdWVkNkItOUtBaldnQUpHZXNtNWFTcFVTRktMWnBZVG0wZw?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-29T09:39:00+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Bortoleto: Audi ‘pushing flat out’ to beat Haas in final races",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUzZIQUl5aDBoOFA0aUxpYm9Td0dtbjk4VWk3RzB6YnlRM0I3T2kwXzhmV3hsMzNmdWw5R19qdWlMWWVpVFpQeGZLODU0YW93R1lwc0U0dmplZ2R3cGxvZUFGLUhtOTRCZHpVS2xRT2lPRThoTUdUdnpLajBWSXVjcjM0WHFaamJSVUhrZkpPVHJ5cEJfQkNJTUVrUXBJeWRYaWtiMTdzcW5lYUNzOWVoakNKaw?oc=5",
           "source": "Formula 1",
@@ -445,13 +452,6 @@
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcnJYWE1nX0ttb3lOcF9zSmFDMk93U1dKanNvUUpqS1Y5d2UxM3RNb2x4dlZWLUZBTVhZTFF4SU4zaUZJQmstZ0hXdHJSRlRDdW5BbHJSRnVDcm8xMVZKcGZydS0xSldWU0lQNWwxdGh4eTZxUm9BNUk1OWJJVWd1WFllYXd6MzVHYzdQOTFYOXA3OUFveXpDcUFiZXlPc3c5TDBQcjMzaDBqSTczbkxVUzFMMS1hUjZRTFFmTDRJRTdvWG1iTlZkekpNS1N4MUJSeUE5Z0gtb0hNOGEyLWw1XzhxT2dhQVlpOHJXUg?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-11-26T17:19:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "‘I’m looking forward to the future’ – Bearman reflects on new Haas deal and hopes of ‘dream’ Ferrari drive",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNklDWFJRWVJjRDNNcjREdnJFUXk1LXhZQm1JZzBhUjBENExLT2QtV3pSeHhrX0xsektUcHU5cW5IT1hiWlV3TEw5eG1nTWpRa2JzTzFkS1RyQlVUTUpNNXRsN0VzMEtCVUpWREhSXzF5cS1YM0ltdFZIckpXUkFqbmFNa1NZUldZNUZMVTdrNmZTTjNtSzg3VjRMdVFrWG1wa1VEcUVyWXdWNlhSNFNzYk9FZ1JTQTdLWFRRcmFBcl9zSVVEQk5IM3pZRUxGSEJIODdkRzlQQnNMZk1RaFA1ODBLYnhSSHdvWHI0SDkzdzdYMzMxbDBLRw?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-26T16:59:00+00:00",
           "kind": "Team news"
         }
       ],
@@ -478,6 +478,13 @@
       "name": "Audi",
       "stories": [
         {
+          "title": "Camara handed three-place grid drop for impeding Bortoleto",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1ZJY2tUMUhVbzMtODBnUTY3azVhZDVXaF9VaTVIdG9aSk5mZlIwQnZaeDNCX2wtemk5MExZOW9yT2E3MjVkMDZDQXYta1EyWTd2ZEFtb1o1NFJBNzFUNkJBelRYZExXZUlYaWVfbHhKWmd3X2xIVWdJR2tTbmZTYmNhN0swaXJlWkFYT1FsQVFIWnlMMGlsUUE5bw?oc=5",
+          "source": "RaceFans",
+          "publishedAt": "2026-11-28T20:08:51+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Rafael Camara handed penalty after Qatar Qualifying incident with Gabriel Bortoleto",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVUFWdFBXaVRwdXE4SWhBSVN1RC1za0pUdnh5RDVFOWh0UHVpYzJrVmJMM2lzczIxdG01QUpFN0lpeTVRZ0ZjTWw0YTBJTUxwQ21VNG85a1RIVndQWkdVemtmTG1JZnRETVRTQTRrOHhaeXdrWHJmVnp2RmRIT2FrNkxsbmVTeUR4c3pNTldOeXpwdC0waDB2WGxiM0NsLXJvMEE2V2NJeXVkdEt3Vjlfb3VmNnhMQlVsV0VtNmlzdTNScFNQMkxnLWh6RWdpQ00?oc=5",
           "source": "Formula 1",
@@ -489,13 +496,6 @@
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUzZIQUl5aDBoOFA0aUxpYm9Td0dtbjk4VWk3RzB6YnlRM0I3T2kwXzhmV3hsMzNmdWw5R19qdWlMWWVpVFpQeGZLODU0YW93R1lwc0U0dmplZ2R3cGxvZUFGLUhtOTRCZHpVS2xRT2lPRThoTUdUdnpLajBWSXVjcjM0WHFaamJSVUhrZkpPVHJ5cEJfQkNJTUVrUXBJeWRYaWtiMTdzcW5lYUNzOWVoakNKaw?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-11-27T19:29:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Audi ‘in the mix’ for top 10 in Qualifying, insists McNish",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYXF3NDUwTVhuM0JmZjUzOEF5SmRHOEZ2VlA3MUNpWFRZSENUUzc2YjBKWU1HalVzRzNKNzVlTzJhSlhzZ21wTzR4dFZvZFVnV0RMY2JVRC1ucTJWY1h2c3plTmZjeVdMN0d6WG83ZHFrc1lOOTluYmZRY25CdEZhQm5EQXpleWtxY2ZlV0xtN3F3ZWFyNDdieWlpakNqRlRWR2VIZnRQcTBFazN5MVE?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-27T19:05:00+00:00",
           "kind": "Team news"
         }
       ],
@@ -545,17 +545,10 @@
           "kind": "Team news"
         },
         {
-          "title": "Cadillac scraps V6 F1 engine, delays entry as PU manufacturer",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNMVk2eldjZExjcV9laU5DYkZIY20tVENQUzJHdXF3ZzIzSWxsaUZiaHhQMW5LYW5DcW9BWi1aNDZ1NDdsWmtBbXBnVHRWUnpGcFVkcWpiYUJPLTlwOHdLaVR5ZFhIWkVLTllnVDJEampaU05rcTNHdGdsN1FCRFl3MXNXSnJMWDF4cDVCcjBkVENrSjJmUWNOTDFTMW91VzlLeU9WOXliazZpNnJsNC1CT0tuNFhET3lxbWJOMS1Oei1HdWtSTDZZb1ZLVF9wX2w4MzUzbEM4dDc0c2lYMnlmeUNIN1NvN2dESmhlbmFyNmFjTkpnbUxaSTJlVkRnMDRSdnE1a0tZRHhURV9oY29wTTRwcVlqeTlxTnR6a1dmZlR6d0lXMnI1QnZDaDM?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-11-20T04:02:24+00:00",
-          "kind": "Technical report"
-        },
-        {
           "title": "Cadillac ditches plan to produce own V6 hybrid engine ahead of F1’s V8 push",
-          "url": "https://www.autosport.com/f1/news/cadillac-ditches-plan-to-produce-own-v6-hybrid-engine-ahead-of-f1s-v8-push/10875807/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-          "source": "www.autosport.com",
-          "publishedAt": "2026-11-20T04:01:54+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOckhMM1VBM1ExTF9jeWJhTWFJVll4dm12MDFYUk9fbUdWM09SWmNzN1J0aHkydlhFSVhIVVhxNXlCRGxMNGhFVWpLRk1tdXAwMVlGd2luUlV1WnAweUVlRnZOMnVPRzU2TUdqeE9GUVUzVVFkdWxZemV4NmV5SUpuc3IweHliYS1Hd0IyNE1Kc1BrRV80ZkVZOVhycDJZTVJZeVA4Vl9NUUFHRUR4VFdydDljUzVCU1VyWUE?oc=5",
+          "source": "Autosport",
+          "publishedAt": "2026-11-19T08:00:00+00:00",
           "kind": "Technical report"
         }
       ],
