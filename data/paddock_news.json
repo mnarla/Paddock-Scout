@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T00:33:32.389578+00:00",
-  "newsUpdatedAt": "2026-11-30T00:33:32.389578+00:00",
+  "updatedAt": "2026-11-30T08:46:03.005115+00:00",
+  "newsUpdatedAt": "2026-11-30T08:46:03.005115+00:00",
   "race": "Abu Dhabi Grand Prix",
   "teams": [
     {
@@ -63,7 +63,14 @@
       "name": "Ferrari",
       "stories": [
         {
-          "title": "Lewis Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
+          "title": "Leclerc hints Hamilton broke secretive new Ferrari racing rules",
+          "url": "https://www.the-race.com/formula-1/leclerc-hints-hamilton-broke-secretive-new-ferrari-racing-rules/",
+          "source": "www.the-race.com",
+          "publishedAt": "2026-11-30T07:07:09+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
           "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
           "source": "www.autosport.com",
           "publishedAt": "2026-11-29T22:12:58+00:00",
@@ -74,13 +81,6 @@
           "url": "https://www.racefans.net/2026/11/29/hamilton-says-he-was-stuck-in-vsc-mode-after-the-restart/",
           "source": "www.racefans.net",
           "publishedAt": "2026-11-29T22:11:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "What was the \"crazy\" steering wheel issue that cost Lewis Hamilton up to eight seconds in Qatar GP?",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYTdKS1lJVmhIMFB1OFBrekhjYUphLXpSWTJUdS1kcW1iX3Y4OU02ZzlSdHZacDBxa25BMUQtRFhPUU5zYWsydnJSRFdIYlE2RzRWM3IxWTdJbm5Ud0xoSlhfckVSRkwtcmlDS2ZubmJjalBNT0pBM3hZcTNJOXNYS2Flc2VQYmREREpMSkc1WFdzLVJwLUQtdFQ4ZFpaSWFvUGhMOFljNGxMWVFVZHhIMmFROGcwWTkxbThDSEpSQXVwSUx3amJXWlhSNmVQRnpHYjFUQXQwQQ?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-11-29T22:10:28+00:00",
           "kind": "Team news"
         },
         {
@@ -112,6 +112,13 @@
       "name": "Mercedes",
       "stories": [
         {
+          "title": "Russell can’t wait for “atrocious” season to end",
+          "url": "https://www.racefans.net/2026/11/30/russell-cant-wait-for-atrocious-season-to-end/",
+          "source": "www.racefans.net",
+          "publishedAt": "2026-11-30T07:15:25+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Video: Russell shows the part of Lindblad’s wing which became stuck to his car",
           "url": "https://www.racefans.net/2026/11/29/video-russell-shows-the-part-of-lindblads-wing-which-became-stuck-to-his-car/",
           "source": "www.racefans.net",
@@ -130,13 +137,6 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWEdEZGkxdUdyd2Zfb1loM1JYZmVaYTkzLXkzUC1OSXBqMGNXWmczbXZjYjRpSTBzU1g1OTA0WVdEU1pMdlRVbDlPd2JIVFFqY3JEWGY1ek9TdjhLUU9RckFaUVE3QlpvMVE0eVJwb2lDUXAzMlhOcy1YODZ5S2JoQ0xfSXI2UTNDU18xSm5wNTZNdkJBZTZIbV9xNnFuWkJ0RC1zRG5jWQ?oc=5",
           "source": "Motorsport.com",
           "publishedAt": "2026-11-29T20:51:09+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
-          "url": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-          "source": "www.autosport.com",
-          "publishedAt": "2026-11-29T20:49:15+00:00",
           "kind": "Team news"
         },
         {
@@ -176,7 +176,7 @@
         },
         {
           "title": "McLaren requests \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmdwd1FyU21qbXc4aDNmenZKN1lHSGdqZE9SRHIyQ3B4SkUtSjBTeUJVVGE2YVRwblZsWTRtUWVNNGJlcnFoM1FJMEtkaDl1MDZOS0pMblNzSjBldkNBcjk4VXU2VDNYblRud2Y2Sk5rZks1VnlYMVJGTnZwZ2ZldUJlb2xRMEFtdklOaXdnakE3TjZrYW5YU0I2VmFpMFRra1dkN2xFeklmNXRYTHFPOXQ0dlFvN3Y4?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPTkt4LVQ1dFR0eExidW02eFFiaUl6WnFSQm9RaHRLcXJVbk9lNl9hMlBwRVU2Ui1BYTM0VzhNYnl4VklqcHF4SC0ybGhBVWMzM05Cb1ZlQS1tV21Hczlwa2QzMndZaGJEX2Q0aC01dnZDN20zRU1tNHVzMGdpOVZMdXpoa25OWTBfZFI3bnkyYmNxdXU2MkR3dThKekJCSlJGUlB4YlNJVU9HQThKRzM2V3A3UkNnYWVIT25fS09sZkVQRmNEa2h4dHRXeWlBQlFxTzd0N1NmVW1jZGNueW9tUjdVZHJyZ0I0c3NLb05BTDlhNmttY2pLaTViVDBZMmc3R2NmbTk1bW9RcXB0VUJ5TjdYMlg0blBJUm9wRG1YcVRnM0lKSGNGQg?oc=5",
           "source": "Motorsport.com",
           "publishedAt": "2026-11-29T11:28:49+00:00",
           "kind": "Team news"
@@ -210,17 +210,17 @@
           "kind": "Team news"
         },
         {
+          "title": "Stroll was ‘feeling a lot of pain’ before he retired from the Qatar Grand Prix",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdTd0ZFFfRFJlbjRsZ2tJVmJwR2ZJaEw0bUZ1ZWdiNXBXT3VpczVwSUc1QUdEaWJNelpobnFfRV9PSUlJNUpLeVZEal9oWGp2cTBkLUFjVVJlWUdmSzQ5Vm9kcFhZdHRKdEJ0bGwxN1NpNDNtYXh0eWxnT1dNUVJfYW9YQ29pUERDeWdhRXZkdFJfUm96am52V2xzT2dWaGIwdFp3Y2d4SThBUUNnZ1FJWGdYV3RHdTh6b0dENXlFXy1MMnczdUNrN2FR?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-29T18:44:39+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Stroll’s latest retirement breaks record for most non-classifications in a season",
           "url": "https://www.racefans.net/2026/11/29/strolls-latest-retirement-breaks-record-for-most-non-classifications-in-a-season/",
           "source": "www.racefans.net",
           "publishedAt": "2026-11-29T18:25:49+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "‘Nothing more we could do today’ – Alonso on his Q1 exit in Qatar",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNl9PemZVbHdIS09pclFVdDN2Z3owclRaZjN4Z3Q5M3c0eHI5Tld5cEswTnZzaURDX1BMWjZ2TUhkb2ZoZkRqWXVIdUxxMTd4dkRVRV9jR3ZHQk1VSXdwbjNDY1E2dGZDVlEtUTBHLTAtSWlKekVPaVJGVW43cWdrdkdoZHZHZzFHNTh5d3hQVVNubWlhbndtWUplZWpHWGNEZlcwal9aYjFYWU1lTGd2NWNiX2tCQQ?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-28T18:47:00+00:00",
           "kind": "Team news"
         },
         {
@@ -231,17 +231,17 @@
           "kind": "Technical report"
         },
         {
+          "title": "Why Fernando Alonso reported a \"broken engine\" in Las Vegas – but Honda can’t find an issue",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNmh4Uk9KVkpXN3BlbHNFdWlQZzdxam13MVRfdUdOZkRMTUpCN0hzdGFDZWI1S3V2UUtUWGFIOC1ad1h0c2tDelZtQWtYRUV4b3o3c2FHOF82WnBmd1Y4MVVoYkttaWNwc1g2N2hMZkQxdnI5RWRyeHFhVTgwRGFHcnV0WlVpMW1aN0JBd1RUa2FxTk5sbGRxSjdrc3dneHdTVWtfUEI1S0FBcmlsVjk5a2d6RS1UdjVVTlg5R3JYei0yZnBCMUtMZnNn?oc=5",
+          "source": "Motorsport.com",
+          "publishedAt": "2026-11-27T11:03:25+00:00",
+          "kind": "Technical report"
+        },
+        {
           "title": "Honda can't find Alonso's 'broken' engine issue",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNekZOVFF2WmF2ZF9vQUxSZERCNkNaMzkwRV9yZjljQ1NLZndWalY1Vm5nODlOWUdETHRHdnk4cEdIaEM5YnpPVGFZanpLWjUtUFRXaFRTMEhZWXhOZVFsYW1DSmRMSlBJUXNaTklmSjE4d3dyOTFiZW5MLVVUZmVFcC1FbmJuOGp3UU9UUThR?oc=5",
           "source": "The Race",
           "publishedAt": "2026-11-26T13:55:56+00:00",
-          "kind": "Technical report"
-        },
-        {
-          "title": "Alonso: “We can't be competitive with the power unit we have”",
-          "url": "https://www.autosport.com/f1/news/fernando-alonso-we-cant-be-competitive-with-the-power-unit-we-have/10877607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-          "source": "www.autosport.com",
-          "publishedAt": "2026-11-25T09:16:47+00:00",
           "kind": "Technical report"
         }
       ],
@@ -259,24 +259,24 @@
       "name": "Alpine",
       "stories": [
         {
+          "title": "‘We struggled for pace’ – Colapinto laments ‘difficult weekend in general for Alpine",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVA0a0kwX0V3M3NhVmpITlgxQWJlcFZVaUc2LUx3YkZZdGxEU0w2OWFRR08yR21OS1MwbTNtMmpfdXdJTFRyTUFMd1k3LXNfdkF5b1lrRHpMVi1QTmxqUDVjX1dUUWlxcmgzaWNVQ0ZvdUlDUnhLeldaUFU3SC1CZ3RoNGZxUVdpeWdsUjRzTnk4WUg1Rlp2QWNPOGh1YXl6VF9BQmhpbXlobV9aSG1GdEVLZUNDR25TdXVka2dhajg4OXVINjRicFB3QWozUQ?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-29T22:15:42+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Alpine ‘pretty much undriveable’ in Qatar GP – Gasly",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0xxOXBJSS1xVTVMbmpERkVreThnSmc1cWE2WDR6VV9EaTBBWWJ0U0RKZENiNThzalAzRlgxbkVJZlRGV1VWUkF6VXFLMlFWczFnTWlORWd5NVUxMGdfSU5rNnJJU1pmX3VvMG4yaDdxREVkbml0R0Vmek1hNkwzdGdjbDR0U3JIdy1JOGNYZmczRUZHOFlqWkZHZ0ZPQUxKaUhCSg?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-29T18:04:00+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Gasly identifies where Alpine are lacking in Qatar as he reflects on 'challenging' weekend so far",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUk03MHBjTVpFQVUya2Y0UTRxR1JVYW1hSjVsT2RuNGJoSXFleFN0M0pUSzVGVm5SN29ScnVpSGY3ZlpVdWhuRERPdFZWVHlwRnpsX3l4UUtvWGVYQmt2SUpPdDVWNUlHT1VfX1U5ajk1cFJCTkVZaUdrd21ycHFNSGZKZG9kTjJuME1CRF9xUTNrQTNUc2JFaC1iOGNGVV9VOWlBazNIQVR2WmhRWHNUbG9pQnJEVlREME9VblFCX0RMX0dGSDhKRXRfeDFhbGxNTkQwbHVRYnU2dGtzdi02TXAzUnIwN1BzYk5wNUFlZzlFbTQ?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-11-29T09:36:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "'It's never nice' – Gasly explains dramatic FP2 spin",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa3Zselc5Zzc3TEVqQ3ZTUHpoSjJVTWFha2xSQUFCQVZhdEM2cHVhNVNEYVBRdkV2MjdPVVB4ZklLWWdMbVFlaDVDQ3dDS1B0bFRqYkRrckhJOVYtWE0tUkNGeUpXeXBud1V4Ti14NU9id2tpclB1S2hDT3l1RGkzamhtU1MwMExHVnh5YUVzbGtpTVhHRVdDTGFaZnJkcVQxTXkyNGVkRllvSDVwcVEwZGtRMlpzZjgtU3dTM0dHSHJoRjlVcnVyU3p1c2Y2WVBEOG55bUlaQUx3dw?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-27T20:38:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Gasly: Alpine's Vegas P5 and P6 'a very strong result'",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWGFfZ01jbHRtT0x6VmhCNlo1SnZHbjVlNkZhaTl5S3ZJb280MmJSTWhsZmRRNGtkTmpyeDhPU000NVdKOXllLUxEODBwN1NPZHhNTW1NSmlfeVJKb2dCVDA4bkpwc3plOGhqZldFRi14bWp3SWEyNE1KQkpWa0ZQSk5EakViS0VkM2hIdk8tTl9XMTFQa2FnbGlJVldpRGJzNTJLZGNmU0c?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-26T17:46:16+00:00",
           "kind": "Team news"
         },
         {
@@ -315,10 +315,10 @@
           "kind": "Team news"
         },
         {
-          "title": "Sainz hails ‘amazing’ Las Vegas GP after ‘incredible’ P8",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSnZWQTZkTUtLcEEzVjJqTnFmS19tNVpRckd6SF9QcUotVm55YkZxT014RzVIdmVEbVpaUmprRUMtSVpVY1dRUVoxLXMwMjlHMHp0ODR0cHFJcnJ6MWpxdWFjcjZRX0gzeGNrNUZZRVQ4bXhyLW1KdWE5dGgwUFU3Yk9KMWw4RlFjVEh0c296bjlHWFg5a1FqeWViOFJ4VjdOQndZbDZVUFMxa2JaQTk1bXJFSlhWTHFwTG03ZF92YUdzSEJKUUdpZ1dyYW03UQ?oc=5",
+          "title": "Vegas performance 'a big boost'",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUZHclI1dGd1NG85V3lKbUZCWUZEOE1IcUVIckRHYkRXUF9yd1U3RWFtWHFjck5rOUxOZUp4eTZFYkxMblN2QlFBYTFwSmlxcGZTWHJZcm5kV0xOYnlydFRMeVJKRmZOTmt3Tk5nV0dmWHZPQzh4M3pwTDJCbGtwVmplRnVIbnVLaGY0S2RJMGJkU21SSHRhTFEybXBMSzdKOVpZNWlxTjdueEI3UFlBTmVFYkFYZy1KaUE?oc=5",
           "source": "Formula 1",
-          "publishedAt": "2026-11-23T16:14:00+00:00",
+          "publishedAt": "2026-11-26T19:03:00+00:00",
           "kind": "Team news"
         }
       ],
@@ -464,10 +464,10 @@
           "kind": "Team news"
         },
         {
-          "title": "Decision time looms for Colton Herta after 2027 Cadillac F1 snub",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaFU3Sjd6WTI0cWpNUU0wWlVfWThNVXU3LVpEdjE3YmxCLWJvWTJuZUdWWlg5TXR5aVBMOHN5N0V6bHVDREh6dnd3WTEyS1dUazlIb09uSE1fY2VlSUZuVVc4X2R3OGtwb2ptUE52TDI5MkRPbUJwZnpmZ2N1NmhlOGd4SE1aQUxQcUow?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-11-24T17:57:03+00:00",
+          "title": "Cadillac",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56NTBMNGNHQ1JKYXotS3gxQnYxenVDeHpZaHdXb1lDSGF2SkNGRjdsZkFiS0dGR1dNanRTNTZQbHF6VWg4OGl3QTZYaXQxelgyWEthT2dJNFRmMzVTUFZPWlVvR3ctRFRLdkNzaHZzUU1CZ3NFQUxDdnM0VQ?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-11-25T15:20:58+00:00",
           "kind": "Team news"
         },
         {
