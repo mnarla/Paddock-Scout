@@ -1,13 +1,13 @@
 {
-  "nRounds": 21,
-  "podiumHits": 39,
-  "totalPodiumSlots": 63,
-  "podiumPct": 61.9,
-  "top10Pct": 75.7,
-  "top10Hits": 159,
-  "totalTop10Slots": 210,
-  "modelBrier": 0.0875,
-  "winnerPct": 66.7,
+  "nRounds": 22,
+  "podiumHits": 41,
+  "totalPodiumSlots": 66,
+  "podiumPct": 62.1,
+  "top10Pct": 76.4,
+  "top10Hits": 168,
+  "totalTop10Slots": 220,
+  "modelBrier": 0.0865,
+  "winnerPct": 63.6,
   "winnerHits": 14,
-  "podiumAlphaPct": 4.8
+  "podiumAlphaPct": 4.5
 }
