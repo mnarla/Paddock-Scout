@@ -38,23 +38,23 @@
         "Badge": "No update found"
     },
     "Mercedes": {
-        "Component": "ADUO Upgrade",
+        "Component": "No confirmed upgrade data yet",
         "Category": "Aero",
-        "Certainty": "confirmed",
-        "Summary": "Mercedes plans to debut the ADUO upgrade package specifically on Kimi Antonelli's car for the Abu Dhabi Grand Prix.",
-        "Pace_Delta": -0.15,
-        "FP2_Best_Pos": 0.0,
-        "Upgrade_Score": 0.15,
+        "Certainty": "pending",
+        "Summary": "No recent upgrade report found. This does not confirm an unchanged specification.",
+        "Pace_Delta": 0.0,
+        "FP2_Best_Pos": null,
+        "Upgrade_Score": 0.0,
         "Upgrade_Validation": "UNVERIFIED",
         "Is_Defective": false,
         "Sources": [
-            "The Race"
+            "Awaiting reports"
         ],
-        "URL": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU19RbEJ3OEw2bThnYjhHd0VJU2h3VjJsR0lKYlQ3S0x0Z3BxSHI4bE9KbnpqUXFPcFpoRlZLUnE0YWxXMmIzNmIxX0p6eTZ3amtvSkJpU2ZjLUZ5SDRIV0NMQy1TcEtZQ01Tbk9NbndvM2hJemxZc2dvZ3RqX09HR3U2bkliR3ZrVWVVTm02WGlBNHZRMEVkbG93?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "As_Of": "Abu Dhabi Grand Prix",
-        "Is_Current_Weekend": true,
-        "Status": "NEW_THIS_WEEKEND",
-        "Badge": "New for Abu Dhabi Grand Prix"
+        "URL": "",
+        "As_Of": "Abu Dhabi GP",
+        "Is_Current_Weekend": false,
+        "Status": "PENDING",
+        "Badge": "No update found"
     },
     "McLaren": {
         "Component": "No confirmed upgrade data yet",
@@ -152,23 +152,23 @@
         "Badge": "No update found"
     },
     "Haas F1 Team": {
-        "Component": "2027 Flip-Flop Rear Wing",
+        "Component": "No confirmed upgrade data yet",
         "Category": "Aero",
-        "Certainty": "confirmed",
-        "Summary": "Haas tested a prototype 2027-spec flip-flop rear wing during Qatar GP practice to evaluate functionality ahead of the 2027 season.",
+        "Certainty": "pending",
+        "Summary": "No recent upgrade report found. This does not confirm an unchanged specification.",
         "Pace_Delta": 0.0,
-        "FP2_Best_Pos": 0.0,
-        "Upgrade_Score": -0.0,
+        "FP2_Best_Pos": null,
+        "Upgrade_Score": 0.0,
         "Upgrade_Validation": "UNVERIFIED",
         "Is_Defective": false,
         "Sources": [
-            "The Race"
+            "Awaiting reports"
         ],
-        "URL": "https://www.the-race.com/formula-1/haas-first-2027-flip-flop-f1-wing-gary-anderson-verdict/",
-        "As_Of": "Qatar GP",
+        "URL": "",
+        "As_Of": "Abu Dhabi GP",
         "Is_Current_Weekend": false,
-        "Status": "ACTIVE_SPEC",
-        "Badge": "Running spec (from Qatar GP)"
+        "Status": "PENDING",
+        "Badge": "No update found"
     },
     "Audi": {
         "Component": "No confirmed upgrade data yet",
