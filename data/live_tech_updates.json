@@ -1,22 +1,22 @@
 {
     "Red Bull Racing": {
-        "Component": "No confirmed upgrade data yet",
+        "Component": "Las Vegas aero update package",
         "Category": "Aero",
-        "Certainty": "pending",
-        "Summary": "No recent upgrade report found. This does not confirm an unchanged specification.",
-        "Pace_Delta": 0.0,
-        "FP2_Best_Pos": null,
-        "Upgrade_Score": 0.0,
+        "Certainty": "confirmed",
+        "Summary": "Red Bull introduced an aerodynamic update package in Las Vegas that contributed to Max Verstappen's race win.",
+        "Pace_Delta": -0.15,
+        "FP2_Best_Pos": 0.0,
+        "Upgrade_Score": 0.15,
         "Upgrade_Validation": "UNVERIFIED",
         "Is_Defective": false,
         "Sources": [
-            "Awaiting reports"
+            "Motorsport.com"
         ],
-        "URL": "",
-        "As_Of": "Abu Dhabi GP",
+        "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV2JvTmluS1p1bWYxX3VwOUJ1WnpkdzdjQ3FyRl9PaEgwYkdNVjBqOHZQTEV5Z3ZxQTNRZFdJSzhtSUUwNUxGU0QwUU1SMzlwTk44RmRyUGQwQWZIYWZVYlQ3bS1oWDhyLTBlV2FkTGJCTy10REJvZlFDckdwb21FMUtCMndTTlNnck03M0V5eDZIU0ItUEJtTkR1TjluQkF5aGFHV0pGcXotejBaRDhFd1c4STlBVTVDMnBZQw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "As_Of": "Las Vegas GP",
         "Is_Current_Weekend": false,
-        "Status": "PENDING",
-        "Badge": "No update found"
+        "Status": "ACTIVE_SPEC",
+        "Badge": "Running spec (from Las Vegas GP)"
     },
     "Ferrari": {
         "Component": "No confirmed upgrade data yet",
@@ -41,7 +41,7 @@
         "Component": "Macarena rear wing",
         "Category": "Aero",
         "Certainty": "confirmed",
-        "Summary": "Mercedes is testing an experimental 'Macarena' rear wing design in practice to gather data for 2027 development.",
+        "Summary": "Mercedes introduced a prototype 'Macarena' revolving rear wing in Abu Dhabi to evaluate its performance and compliance with 2027 regulations.",
         "Pace_Delta": -0.06,
         "FP2_Best_Pos": 0.0,
         "Upgrade_Score": 0.06,
@@ -50,7 +50,7 @@
         "Sources": [
             "The Race"
         ],
-        "URL": "https://www.the-race.com/formula-1/mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/",
+        "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzBFWlU4MTZVSWNleXRDMm02a2xBMTVfb3c5bWdmRnZQa29ibS1rRzl1V01jSGZXQmZKZWdGQVlGQWtVOWdNSV9idm5fZjJ6U1Jfckx1aEx2MHA2aFI4cXNwSjRwLVh5U0loMWpiM2lRZ1ZxWWJtWkJjSmV4Y25QR1owMjE1WFczaGxpM0JXSVpTQmx3WkVLOUw3bUtOZlFSVGttZzczbEZ1Zm8?oc=5&hl=en-US&gl=US&ceid=US:en",
         "As_Of": "Abu Dhabi Grand Prix",
         "Is_Current_Weekend": true,
         "Status": "NEW_THIS_WEEKEND",

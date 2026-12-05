@@ -1,30 +1,37 @@
 {
-  "updatedAt": "2026-12-05T03:43:07.339960+00:00",
-  "newsUpdatedAt": "2026-12-05T03:43:07.339960+00:00",
+  "updatedAt": "2026-12-05T13:33:19.297835+00:00",
+  "newsUpdatedAt": "2026-12-05T13:33:19.297835+00:00",
   "race": "Abu Dhabi Grand Prix",
   "teams": [
     {
       "name": "Red Bull Racing",
       "stories": [
         {
+          "title": "Fan Forum: Mercedes, Ferrari, Red Bull, Alpine and Haas on the fan stage",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZWNwUzIxOXNzNUF0ZXdQSUNrbTlJQ0k3V1cyR2lEWE42c2REZ3I2RFBRc1hiT2JHcjVwNy1DMkRqeXdnLUloYlFhWWdqM1VDUWJFU2RvNHVBRXNPM3FtV3dtQUhxVXhsVl9oRkxsUHNXOURPMXktbjZhV2Q0UzdxNG8ydGFsajh0eEhhdmlSa2xPTGdlVjFFU24xSmJnU0duSnZFWTNBOXlSU3FONDRYVHgteHRPZjUxZGVJMmUzOA?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-05T12:23:00+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Spotlight: Red Bull adds rotary engine to turn 1987 F1 chassis into drift car",
+          "url": "https://www.racefans.net/2026/12/05/spotlight-red-bull-adds-rotary-engine-to-turn-1987-f1-chassis-into-drift-car/",
+          "source": "www.racefans.net",
+          "publishedAt": "2026-12-05T11:30:15+00:00",
+          "kind": "Technical report"
+        },
+        {
+          "title": "What makes Red Bull so effective at in-season development",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEZDSjkzVWQ2ZzJ4alVzWVhrbnVNcnM2Y1FSekdXV3dlZWJnaFJ6cjVwOE5jUzlfcWJ0S0xoWFBpNVhNYzBfQTA4dlJ6ZjI2eG5ycGJWWU93Wm9WQm5pMlgtUTFvTEJLMk1wTmZFYkJuZHhlb1l3azJpVEtQNnREcVJVaTV4bVdXVDBoeVJxM0dKNGlod2c3ZUZqTUYzUQ?oc=5",
+          "source": "Autosport",
+          "publishedAt": "2026-12-05T09:54:28+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "What's left Mercedes and Ferrari adrift of McLaren and Red Bull",
           "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice/",
           "source": "www.the-race.com",
           "publishedAt": "2026-12-04T18:33:22+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "PRACTICE DEBRIEF: Are we set for a McLaren vs Red Bull shootout in Abu Dhabi?",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPREtRNDBpRVlfNFYzTC1jZE1DWUdFcHpsRU1DaWwxQ1EyclFRTnpSTWJGMjk0azNISXNYNVJMTnRQMF9hU0lmTnRzNXdOMjc5MmwwUHgxNDJlUk1qWW1TQmtJbG9DbEh0MUlVcm9MYnZLUy01ekpVMGRuVE1Vb0hBbkQ4elhOQXBUNGhLaU1uTTdiaDUtdUc1QjZqR1hkdGhLTjFhd2phN09BX0RFbF80X3hOMUswa3NXclBBcUdYbjRQdw?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-04T17:35:09+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "'They surprised me' – Hadjar wary of McLaren's pace in Abu Dhabi as Red Bull eye P3 finish in standings",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQUFfdTE3WkFhZ1Zsa1dJUkZzM1JJNzVvb3JETjROb1BsMS1xSzVoMXRJV0s2VDRMRXlOclc0YUo4UHhIdHVxZG0yZGc1NWN2eG1WZnRxeVg0bWJoRHlHbUd2R2VnRzdtcWczOEE2V3RFQnFuc2ZDb3pCTHEzUjFfa2kzaEpwcjdRdlRNaHF3OW5zZ0lENXdpSDU4NWpGYW1INFpuQzRoZ2gtU3ljWnRZRmVWbnJRQzEyY0c5ZkRLOUtXLUFxYVN6WTJtbVZIN2xGMXhjbVNsclJtc0dkTHVQdVNSRkVuUjBhV0pRaGk1WVdzNktmYVVz?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-04T16:31:00+00:00",
           "kind": "Team news"
         },
         {
@@ -39,13 +46,6 @@
           "url": "https://www.racefans.net/2026/12/03/ill-miss-him-verstappen-prepares-for-final-weekend-with-long-time-engineer-lambiase/",
           "source": "www.racefans.net",
           "publishedAt": "2026-12-03T12:39:30+00:00",
-          "kind": "Technical report"
-        },
-        {
-          "title": "Verstappen to work with new race engineer Tom Hart again at Qatar GP",
-          "url": "https://www.autosport.com/f1/news/verstappen-to-work-with-new-race-engineer-tom-hart-again-at-qatar-gp/10878044/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-          "source": "www.autosport.com",
-          "publishedAt": "2026-11-26T20:02:57+00:00",
           "kind": "Technical report"
         }
       ],
@@ -72,24 +72,24 @@
       "name": "Ferrari",
       "stories": [
         {
-          "title": "What's left Mercedes and Ferrari adrift of McLaren and Red Bull",
-          "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice/",
-          "source": "www.the-race.com",
-          "publishedAt": "2026-12-04T18:33:22+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "‘We’ve got some more performance to find’ – Hamilton reflects on difficult Friday for Ferrari in Abu Dhabi",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdFYzREtaV1NxWHVMbzJHMzMxZUdaNVo2Nnp0dnZpOXBQRU1FdGt2STdUVWkwSVVxUUpjZVU3MVR2N1RGQjAyaTZJdGJ4OVFIM2ZtYkJBT1R0T3NQY0ptMnNtZk5BSHBPSWdzU2ItbUlLeTY3T1BkemR1QWFmLWdlaHhMcy10NF9hLTdSUmo3ampGc0xqdmRFMEN2emlITzU0YWY4R1V4cG9vd21uSjQyczhNRE5RaEpmTGVkdU5Bb3FOX21EV2hza1c3N3dKLTg0WUpZdTlsVG02VUNRc3Y1bzlTOUxLNFlCY0tKOUhneWYyRlVaMm53bjhLRQ?oc=5",
+          "title": "Fan Forum: Mercedes, Ferrari, Red Bull, Alpine and Haas on the fan stage",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZWNwUzIxOXNzNUF0ZXdQSUNrbTlJQ0k3V1cyR2lEWE42c2REZ3I2RFBRc1hiT2JHcjVwNy1DMkRqeXdnLUloYlFhWWdqM1VDUWJFU2RvNHVBRXNPM3FtV3dtQUhxVXhsVl9oRkxsUHNXOURPMXktbjZhV2Q0UzdxNG8ydGFsajh0eEhhdmlSa2xPTGdlVjFFU24xSmJnU0duSnZFWTNBOXlSU3FONDRYVHgteHRPZjUxZGVJMmUzOA?oc=5",
           "source": "Formula 1",
-          "publishedAt": "2026-12-04T16:52:00+00:00",
+          "publishedAt": "2026-12-05T12:23:00+00:00",
           "kind": "Team news"
         },
         {
-          "title": "What Hamilton means when he says he \"can do better\" when racing Leclerc as Ferrari team-mates",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN0RPN3ZLOXFLNzViSFA4Nk9qMDdvUUtYNlZ1SGxpd3JYaGZlUkVaWTVDMktzSEhoVTlULXlLS1FLZ2Q2WE9PdEdyMnFzeXZLQ2RCN1NSbXNjUkJWNkxEX1VjRDZRTUQ3dTFaU3RjaUxnY2xQR3d0c003cmR0T0RRTEZZdmRDdTVqUlhzRjdxQng5Z3VtMFlHYWgwdWM2ekxVVGhFMWdubndINUJVN3NHZXNJNHRJWGVCNkJoRVU5SWpZdjgybmY1d0JIVF8tc3Uy?oc=5",
-          "source": "Autosport",
-          "publishedAt": "2026-12-04T14:30:23+00:00",
+          "title": "Why Vasseur won't change Ferrari's approach",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUXZQVmtvcEVRNHVreEFSZFM5Nlp2WlpVV0h0N2pqMnZjY3NmUVpHaVZQMTVoU0d1TThhNXpyX051bm9oYkU0WXVXRlM1bWw0aEk3SXRBUkNlVGZTYnVZd1FqOG52UXVYQlNRLUdhcWhCT0ZYTGw0Ni03ZEhKMG9uNERTd1BpMkVfcnZ1UmdqV002UTN4MjdNa0pweXRDNUlOeXA2c3g0Zk05blUzRmhfZm5TdFNia1E3OW41Q3VOUjJNYUpjdHdUOGZqN3lwaVRPc2ZRbnp3d3d0WWZn?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-05T09:40:00+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
+          "url": "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "source": "www.autosport.com",
+          "publishedAt": "2026-12-05T09:11:00+00:00",
           "kind": "Team news"
         },
         {
@@ -128,25 +128,32 @@
       "name": "Mercedes",
       "stories": [
         {
-          "title": "What's left Mercedes and Ferrari adrift of McLaren and Red Bull",
-          "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice/",
+          "title": "Fan Forum: Mercedes, Ferrari, Red Bull, Alpine and Haas on the fan stage",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZWNwUzIxOXNzNUF0ZXdQSUNrbTlJQ0k3V1cyR2lEWE42c2REZ3I2RFBRc1hiT2JHcjVwNy1DMkRqeXdnLUloYlFhWWdqM1VDUWJFU2RvNHVBRXNPM3FtV3dtQUhxVXhsVl9oRkxsUHNXOURPMXktbjZhV2Q0UzdxNG8ydGFsajh0eEhhdmlSa2xPTGdlVjFFU24xSmJnU0duSnZFWTNBOXlSU3FONDRYVHgteHRPZjUxZGVJMmUzOA?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-05T12:23:00+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Norris beats Russell and Piastri in Abu Dhabi FP3",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUXdQaVlGSkhNUV9NQ0FwdGhwY0o2c1FyaVhDLWFJSGYwM3NDR3BqZUs5OHZ0amRtMXJ5RHRTaGVCYWZ0TEstajVOSURJazQtMGtUV0dTYTU1VXhWSzdsRXRIcGQzN1R4ZzJmYVZWUnN6ZlhJeThrWGFzQVBKU2c5aWpCWWo3bHhyamFyaXdYVE12U2JzaXR3OUJnamJJOUNpb21GaDBKQ2tCTlE1dHJoX3lqVEl5R1NIZUZQY1VDY1VLMkJZRFltU0JZcVNQU2tyMlB6NHRiZGIwVnc2UFRYeVdOOA?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-05T11:45:00+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Norris leads Russell in uneventful final practice session at Yas Marina",
+          "url": "https://www.racefans.net/2026/12/05/norris-leads-russell-in-uneventful-final-practice-session-at-yas-marina/",
+          "source": "www.racefans.net",
+          "publishedAt": "2026-12-05T11:42:13+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Gary Anderson's verdict as Mercedes introduces revolving rear wing",
+          "url": "https://www.the-race.com/formula-1/mercedes-revolving-rear-wing-f1-gary-anderson-verdict/",
           "source": "www.the-race.com",
-          "publishedAt": "2026-12-04T18:33:22+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "‘Never a strong circuit for us’ – Russell on how Mercedes knew Abu Dhabi would be ‘a bit of a challenge’",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYkQtZVJNb0lTMXphMUVueVc3cngtSHM3Qll5YnpTekk5WmFXWjhtZ0NqZ001TDZES3RhWUNsMnIzeVptVlVOR0F1UEh6d0JjMmtaTHNGV0Rhem9PYklmb2FIQXNrYm9nTC1PQ2o2TUJhMXRSU01zTjNjbWh0dXUwVFRVamdaOTdCcV9fT3hzRjFoS05OMGVCdGx1UnNCYnFQVFNJSFVndEdTTHBUcVVXd0l6Q0RxQTlXejFKazJaXzQzcjUyZ2drckhacnQ4bzNmT0xhY05VZmxWemc1cmVOVmg1cG9KYjBpQndqa01vQWgxRlBIRWYw?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-04T15:48:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Russell not expecting to fight for pole in Abu Dhabi",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNEtRS0RJSXJNcXE4V2dRM2lfVWZXSHBkZXRINDk3czNjTVlWYnRoMDh3Y01YYkd2VDBBWHNRdnJ1ejFpUHRJSlNtamhQNVJ4dmhtczBlUlIyay1pTUtuY1V3T1ItTUxzNkdzX3QtUllJMnFBWjdIb25TLWtMbk9qb3plN1pOeXVNeGpnWFpGdHJyOGJKWXZJczljSUtEY0Z3QktodkdISmZndw?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-04T14:46:00+00:00",
-          "kind": "Team news"
+          "publishedAt": "2026-12-05T10:15:36+00:00",
+          "kind": "Technical report"
         },
         {
           "title": "Mercedes to debut 'Macarena' wing in Abu Dhabi",
@@ -160,13 +167,6 @@
           "url": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
           "source": "www.autosport.com",
           "publishedAt": "2026-12-03T10:06:58+00:00",
-          "kind": "Technical report"
-        },
-        {
-          "title": "Video: Russell shows the part of Lindblad’s wing which became stuck to his car",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUjV4RklXNWYtNWR4OW9sNXlLRzZPTl9uRWRMMmRINVZjd28yUDN0WlBJaThDV3ZrTmd6Sjd5VDRUZDhzSHoya21OTFA4OTkyeEdnaHpleWh1Um9qSXhaMHdqckNlOGUxdmJBSDlhTDd1dUNuNGllODVXakh0SFZYQWJhbEVCQ0FmbkpsZXVfWWI5Y2M4TVpHbmhVbW1xOXN5bVdBZ2JqMEE3ZjgxdXZxUnM0SQ?oc=5",
-          "source": "RaceFans",
-          "publishedAt": "2026-11-29T21:59:25+00:00",
           "kind": "Technical report"
         }
       ],
@@ -193,24 +193,24 @@
       "name": "McLaren",
       "stories": [
         {
-          "title": "What's left Mercedes and Ferrari adrift of McLaren and Red Bull",
-          "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice/",
-          "source": "www.the-race.com",
-          "publishedAt": "2026-12-04T18:33:22+00:00",
+          "title": "Featured Comment: Stroll got “lenient” penalty for Piastri incident",
+          "url": "https://www.racefans.net/2026/12/05/featured-comment-stroll-got-lenient-penalty-for-piastri-incident/",
+          "source": "www.racefans.net",
+          "publishedAt": "2026-12-05T13:14:50+00:00",
           "kind": "Team news"
         },
         {
-          "title": "PRACTICE DEBRIEF: Are we set for a McLaren vs Red Bull shootout in Abu Dhabi?",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPREtRNDBpRVlfNFYzTC1jZE1DWUdFcHpsRU1DaWwxQ1EyclFRTnpSTWJGMjk0azNISXNYNVJMTnRQMF9hU0lmTnRzNXdOMjc5MmwwUHgxNDJlUk1qWW1TQmtJbG9DbEh0MUlVcm9MYnZLUy01ekpVMGRuVE1Vb0hBbkQ4elhOQXBUNGhLaU1uTTdiaDUtdUc1QjZqR1hkdGhLTjFhd2phN09BX0RFbF80X3hOMUswa3NXclBBcUdYbjRQdw?oc=5",
+          "title": "Norris beats Russell and Piastri in Abu Dhabi FP3",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUXdQaVlGSkhNUV9NQ0FwdGhwY0o2c1FyaVhDLWFJSGYwM3NDR3BqZUs5OHZ0amRtMXJ5RHRTaGVCYWZ0TEstajVOSURJazQtMGtUV0dTYTU1VXhWSzdsRXRIcGQzN1R4ZzJmYVZWUnN6ZlhJeThrWGFzQVBKU2c5aWpCWWo3bHhyamFyaXdYVE12U2JzaXR3OUJnamJJOUNpb21GaDBKQ2tCTlE1dHJoX3lqVEl5R1NIZUZQY1VDY1VLMkJZRFltU0JZcVNQU2tyMlB6NHRiZGIwVnc2UFRYeVdOOA?oc=5",
           "source": "Formula 1",
-          "publishedAt": "2026-12-04T17:35:09+00:00",
+          "publishedAt": "2026-12-05T11:45:00+00:00",
           "kind": "Team news"
         },
         {
-          "title": "2026 Abu Dhabi GP FP2: Piastri hops over the grass to avoid slow Stroll",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU044QjZaVjZkby1Ycjc2T3N3NkgwOFZ1b0NvQ2ZpeTRpOEhvRW1VM3A2MW5URXd1VjE3OGhuUE16SFppekdKQWFYWi1FNXFrZGtmMW9tcFV5bkNxbWhvc3daU2xoUnlQZmo3U2REa0h6dzVuSV90Tmd2dlBNRkRFX3Z6QWVvZndaRnhWTGFCalNOUEFFT0lZRG9YOU11c1FYTndqM1JxQkNqYnpJMHRmZ0RzWTc4bHlhT2Z1X3liZl9OUQ?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-04T17:20:00+00:00",
+          "title": "Norris leads Russell in uneventful final practice session at Yas Marina",
+          "url": "https://www.racefans.net/2026/12/05/norris-leads-russell-in-uneventful-final-practice-session-at-yas-marina/",
+          "source": "www.racefans.net",
+          "publishedAt": "2026-12-05T11:42:13+00:00",
           "kind": "Team news"
         },
         {
@@ -242,10 +242,10 @@
       "name": "Aston Martin",
       "stories": [
         {
-          "title": "2026 Abu Dhabi GP FP2: Piastri hops over the grass to avoid slow Stroll",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU044QjZaVjZkby1Ycjc2T3N3NkgwOFZ1b0NvQ2ZpeTRpOEhvRW1VM3A2MW5URXd1VjE3OGhuUE16SFppekdKQWFYWi1FNXFrZGtmMW9tcFV5bkNxbWhvc3daU2xoUnlQZmo3U2REa0h6dzVuSV90Tmd2dlBNRkRFX3Z6QWVvZndaRnhWTGFCalNOUEFFT0lZRG9YOU11c1FYTndqM1JxQkNqYnpJMHRmZ0RzWTc4bHlhT2Z1X3liZl9OUQ?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-04T17:20:00+00:00",
+          "title": "Featured Comment: Stroll got “lenient” penalty for Piastri incident",
+          "url": "https://www.racefans.net/2026/12/05/featured-comment-stroll-got-lenient-penalty-for-piastri-incident/",
+          "source": "www.racefans.net",
+          "publishedAt": "2026-12-05T13:14:50+00:00",
           "kind": "Team news"
         },
         {
@@ -256,10 +256,10 @@
           "kind": "Team news"
         },
         {
-          "title": "Pit-limiter mishap caused Lance Stroll’s “hairy moment” with Oscar Piastri",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQZHNQbklYZWktaHVhX0syQUtpc2YzZ1h0bDlRendjVGxROTg4OTBkUTJ1clBJTU5oWW40OUx1aC0zcUhFM1BPUHVMakltRW9VbFFVSmgyRXppRjRzd3B5VlBubTN2MDUyeTZuRUdlSkFraFVhNjdOZm0xMi1HV3k4RHZvcnpqNGxFMnd5SE1oQlVOZzlCc2t2YzRpT2luaGU3SkF3dTNYWURubGpmdkdNRHNLUXdnVXpNalh1U1dIbW1SRVV3ZG1DU3RVcUxvVXlYV2NNY1JJZjJYRnpRazhJQ2ZkNWN3WFVuYkY0Q0dURG5qVnJIanZ2TEw4emQta0hxYnN3QnVpUncxeGVTYWVmazRyd2hEb2JCLVhWbjQ0TE5IR2xXakE?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-12-04T16:43:31+00:00",
+          "title": "Stroll reprimanded for impeding Piastri after accidentally triggering pit lane speed limiter",
+          "url": "https://www.racefans.net/2026/12/04/stroll-reprimanded-for-impeding-piastri-after-accidentally-triggering-pit-lane-speed-limiter/",
+          "source": "www.racefans.net",
+          "publishedAt": "2026-12-04T15:14:49+00:00",
           "kind": "Team news"
         },
         {
@@ -277,10 +277,10 @@
           "kind": "Technical report"
         },
         {
-          "title": "Alonso: “We can't be competitive with the power unit we have”",
-          "url": "https://www.autosport.com/f1/news/fernando-alonso-we-cant-be-competitive-with-the-power-unit-we-have/10877607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-          "source": "www.autosport.com",
-          "publishedAt": "2026-11-25T09:16:47+00:00",
+          "title": "Fernando Alonso: “We can't be competitive with the power unit we have”",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaUpMb0xOQUdwTUVUbzZnNlFwWVp6d3ZGQVFmNUU2ajJuQ3FoVm1WODNtTG0xR1p2ajJFd3JiSEpLZ0FHdVhheGc1NUZIUENuYm56VXU1Y2xYb3Y0WFlybDJCN1RLVUpTSDkzajNXYnNOME1OU1ZLVkpYZVdWbWF2d1QyaFN3NFp4UkZPdVQ4Tm1EaDVvQlk5STdFMzgtQUQ5azBUR0JzNlNjVTFXSVpZ?oc=5",
+          "source": "Motorsport.com",
+          "publishedAt": "2026-11-25T09:12:51+00:00",
           "kind": "Technical report"
         }
       ],
@@ -305,6 +305,13 @@
       "name": "Alpine",
       "stories": [
         {
+          "title": "Fan Forum: Mercedes, Ferrari, Red Bull, Alpine and Haas on the fan stage",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZWNwUzIxOXNzNUF0ZXdQSUNrbTlJQ0k3V1cyR2lEWE42c2REZ3I2RFBRc1hiT2JHcjVwNy1DMkRqeXdnLUloYlFhWWdqM1VDUWJFU2RvNHVBRXNPM3FtV3dtQUhxVXhsVl9oRkxsUHNXOURPMXktbjZhV2Q0UzdxNG8ydGFsajh0eEhhdmlSa2xPTGdlVjFFU24xSmJnU0duSnZFWTNBOXlSU3FONDRYVHgteHRPZjUxZGVJMmUzOA?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-05T12:23:00+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Alpine boss Steve Nielsen hoping for points in Abu Dhabi after ‘painful’ Qatar GP",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORERpSVpMU3NMSVRJNzNqa3B2bHhQRXF3NGJncUcyYXBUcjlRaVExcmFyUlN3YmtmYjVvaUNDbWExRXVyQXRJU09nTWRTUjVUX3FJVUV2TkJYbDNXWFFuVlNRRGFoR3ZhcEtEWnltdDNWZHVCSXRocU9FSHRpUS1nUFRCZkRoVjhCOXl2bkMyYTM4b0thQnpqRlpENFZqTW9FUTZyZjNWampXNmEtdm55cVlubV9xdVdKcmN4RnN3eEFhQUR5NUFLM01hbWZlQQ?oc=5",
           "source": "Formula 1",
@@ -312,17 +319,10 @@
           "kind": "Team news"
         },
         {
-          "title": "'It's been a wild journey' – Gasly honours Prost as he prepares for 200th Grand Prix start",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd2JnS0dnSUNvcFQzSzZSWW0xRlphZWNZSGVkN3JwRktfSDB5bXRpdl83amtYQVVtT3VVU2h6dFp4QXV4TDYtZzFOVEl5TDRIMnl3RmpuZVZhVDV5djVJRGo4bHVsVmttM2VMc2IxalpTWHozdU5iWU1ZNWNnTVE4TnRVT3BuMWZ0OFlrVm53RGdqOFZ0dVZiLXdLWUJydTRTd19xc0lwQzd5ZlI1SE9RbkJRQmZNTDVlNDJkczRCZERMb1RzWWhZWnJ5MjEybnM1ZHFablNIcTRQak10TmNQd2hNTmI?oc=5",
+          "title": "2026 Abu Dhabi GP FP2: Gasly apologises after Hulkenberg near-miss",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmRtZ2VVZWNhZy1fNF9uX3p3T3JpSWJmUTdiYnVpUExsM3R5bTYxYzBWa2hTUFR1UDZMSS1DVzhPdWN1WVRZUXZsTTAxbElWbE5tX2k5cTZtcFhHU0ZjN0dLNTlRUzduSER2b2F5MnlYOGNyNWlHUlRiUVd2cS1wbnhIVUFvWmVzVFkxdW5lSGM3MXpvSkpGZGgtcENhaFNnRUI0MnNkSklPcnNZWDBqX0RHNDNtUTFFOU0w?oc=5",
           "source": "Formula 1",
-          "publishedAt": "2026-12-04T12:35:22+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Social Media: Gasly’s helmet pays tribute to Prost (and Sonic the Hedgehog)",
-          "url": "https://www.racefans.net/2026/12/04/social-media-gaslys-helmet-pays-tribute-to-prost-and-sonic-the-hedgehog/",
-          "source": "www.racefans.net",
-          "publishedAt": "2026-12-04T09:43:41+00:00",
+          "publishedAt": "2026-12-04T14:27:00+00:00",
           "kind": "Team news"
         }
       ],
@@ -415,13 +415,6 @@
           "source": "Formula 1",
           "publishedAt": "2026-12-03T15:29:00+00:00",
           "kind": "Team news"
-        },
-        {
-          "title": "Video: Russell shows the part of Lindblad’s wing which became stuck to his car",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUjV4RklXNWYtNWR4OW9sNXlLRzZPTl9uRWRMMmRINVZjd28yUDN0WlBJaThDV3ZrTmd6Sjd5VDRUZDhzSHoya21OTFA4OTkyeEdnaHpleWh1Um9qSXhaMHdqckNlOGUxdmJBSDlhTDd1dUNuNGllODVXakh0SFZYQWJhbEVCQ0FmbkpsZXVfWWI5Y2M4TVpHbmhVbW1xOXN5bVdBZ2JqMEE3ZjgxdXZxUnM0SQ?oc=5",
-          "source": "RaceFans",
-          "publishedAt": "2026-11-29T21:59:25+00:00",
-          "kind": "Technical report"
         }
       ],
       "declarations": [
@@ -445,6 +438,13 @@
       "name": "Haas F1 Team",
       "stories": [
         {
+          "title": "Fan Forum: Mercedes, Ferrari, Red Bull, Alpine and Haas on the fan stage",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZWNwUzIxOXNzNUF0ZXdQSUNrbTlJQ0k3V1cyR2lEWE42c2REZ3I2RFBRc1hiT2JHcjVwNy1DMkRqeXdnLUloYlFhWWdqM1VDUWJFU2RvNHVBRXNPM3FtV3dtQUhxVXhsVl9oRkxsUHNXOURPMXktbjZhV2Q0UzdxNG8ydGFsajh0eEhhdmlSa2xPTGdlVjFFU24xSmJnU0duSnZFWTNBOXlSU3FONDRYVHgteHRPZjUxZGVJMmUzOA?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-05T12:23:00+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Why P7 matters to Haas and Audi",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWlVfSlpuY01VSlNOZGJtTnV5bHJJZ19FUVFUamN2aVZ2RVFlZFBHMjJaQTNTSnpMVTNLeDlTMHM2MWVMeUlCUFg3MXpuWDNhdXZ2UWxpSHBVUVZsTGUzSXhZbmUwMkoyejRJV2ZlbjVqSE1XSG9rbFpoOXVhWVNfYmE3M2RfZ0pSMF9GQWVHa01idDR4NjE4WUxRRmxwTm0tekZFTnZSLUdoMmpkc2d2SFgxSzhRRFdYaThNeUxkcEs?oc=5",
           "source": "Formula 1",
@@ -453,16 +453,9 @@
         },
         {
           "title": "Red Bull vs McLaren, Haas vs Audi and more talking points for the 2026 Abu Dhabi GP",
-          "url": "https://www.racefans.net/2026/12/02/red-bull-vs-mclaren-haas-vs-audi-and-more-talking-points-for-the-2026-abu-dhabi-grand-prix/",
-          "source": "www.racefans.net",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORjMzLTczdkFHWkpvMXlDSnd4UEFFOWJOUGRSQTE2cExIRTJDZWw4dGs3NnlvNzBEVnBYcDVlX1FYZkhLYVpHVXhqcUVaZ0JRajB4ZEZ2YmZRWHJDQzlhTUdUb0pnWmNNaS1ZcmJ5cXZWU205SEtvM1IxTTRVcGJLY0syR1FiYzM4di1wZHJvUEk4WXhtemVDZGlTSWxlYUMtOEFuemJHTzNmOFRLZWxuOHlSdTF3bDRaa0pFQ0lJekJ6MFVGZFE?oc=5",
+          "source": "RaceFans",
           "publishedAt": "2026-12-02T07:15:29+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Bearman believes Haas ‘threw away’ chance for Qatar points",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0hDTXNObVN2TzVieHlCX2NxLTRtMkxKU1VPOVdocVRrR1lQbEZxSXVtbVVkVElqcWdxd1NEY3ZRcmppN1hEaVljUnRISXQzbE9zdnRSRHVtX196TnlVSHdGWGIwcTVJV1d2QWhGRXZUcVc4ZWk3NWhUSW5tQnlNLTlHMUNmRDFKay1MZFZXY2d5WWcxMk5ZN3hYY2xTbnhnYjdzbDZDc1dhRHJ3RTNiNFlxZUc5dHR2YmhueUw1NU9WRVJLZC1WQ3VHZEtQQkt0TmZDSHpHUkdIZw?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-11-30T11:23:00+00:00",
           "kind": "Team news"
         }
       ],
@@ -487,6 +480,13 @@
       "name": "Audi",
       "stories": [
         {
+          "title": "2026 Abu Dhabi GP FP2: Gasly apologises after Hulkenberg near-miss",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmRtZ2VVZWNhZy1fNF9uX3p3T3JpSWJmUTdiYnVpUExsM3R5bTYxYzBWa2hTUFR1UDZMSS1DVzhPdWN1WVRZUXZsTTAxbElWbE5tX2k5cTZtcFhHU0ZjN0dLNTlRUzduSER2b2F5MnlYOGNyNWlHUlRiUVd2cS1wbnhIVUFvWmVzVFkxdW5lSGM3MXpvSkpGZGgtcENhaFNnRUI0MnNkSklPcnNZWDBqX0RHNDNtUTFFOU0w?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-04T14:27:00+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Why P7 matters to Haas and Audi",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWlVfSlpuY01VSlNOZGJtTnV5bHJJZ19FUVFUamN2aVZ2RVFlZFBHMjJaQTNTSnpMVTNLeDlTMHM2MWVMeUlCUFg3MXpuWDNhdXZ2UWxpSHBVUVZsTGUzSXhZbmUwMkoyejRJV2ZlbjVqSE1XSG9rbFpoOXVhWVNfYmE3M2RfZ0pSMF9GQWVHa01idDR4NjE4WUxRRmxwTm0tekZFTnZSLUdoMmpkc2d2SFgxSzhRRFdYaThNeUxkcEs?oc=5",
           "source": "Formula 1",
@@ -498,13 +498,6 @@
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMTZTcm1iSDRKaWotSkhmVHRXR0ZNa1RVenhXNy1OZUVINFRZdW0tOF9BR2lnUHN2LVBWWDk5OWJBMUhrNGp4NHZ1LV9YNVh4bE1pRk5MNVMyeWVoVVVDQ3J0WVlvTzRSNjhHVF8tODh2eDBGRnUwQ01ob1RUcGVxbElDbWotTXlxdERFYmJHQ2lSVWV6MEZpLVBFcnpzVVFmLUdXTFdOU0ZsMzB3Z085LWVJR1RxQU5RNmdR?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-12-02T10:07:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Red Bull vs McLaren, Haas vs Audi and more talking points for the 2026 Abu Dhabi GP",
-          "url": "https://www.racefans.net/2026/12/02/red-bull-vs-mclaren-haas-vs-audi-and-more-talking-points-for-the-2026-abu-dhabi-grand-prix/",
-          "source": "www.racefans.net",
-          "publishedAt": "2026-12-02T07:15:29+00:00",
           "kind": "Team news"
         }
       ],
