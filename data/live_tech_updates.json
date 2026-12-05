@@ -1,9 +1,9 @@
 {
     "Red Bull Racing": {
-        "Component": "Las Vegas aero update package",
+        "Component": "Las Vegas aero update",
         "Category": "Aero",
         "Certainty": "confirmed",
-        "Summary": "Red Bull introduced an aerodynamic update package in Las Vegas that contributed to Max Verstappen's race win.",
+        "Summary": "FIA filings confirmed a specific aero update package that contributed to Max Verstappen's performance in Las Vegas.",
         "Pace_Delta": -0.15,
         "FP2_Best_Pos": 0.0,
         "Upgrade_Score": 0.15,
@@ -12,7 +12,7 @@
         "Sources": [
             "Motorsport.com"
         ],
-        "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV2JvTmluS1p1bWYxX3VwOUJ1WnpkdzdjQ3FyRl9PaEgwYkdNVjBqOHZQTEV5Z3ZxQTNRZFdJSzhtSUUwNUxGU0QwUU1SMzlwTk44RmRyUGQwQWZIYWZVYlQ3bS1oWDhyLTBlV2FkTGJCTy10REJvZlFDckdwb21FMUtCMndTTlNnck03M0V5eDZIU0ItUEJtTkR1TjluQkF5aGFHV0pGcXotejBaRDhFd1c4STlBVTVDMnBZQw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "URL": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV25iNHBIQ2ZXOVdvMmEtRE1JOHZHRVY5Zk1JXzhMM3dNcF9fSmpYTVc2Q0wwdVBkOUU0dTVmS202V1pSRVdTbDNjVU9wNFNpMEZ5cmVHeVZya1lEVlJSc241c1lOSFFVUnFwSXE2dGFHNWpQV1Q1REZwWUhOWUJrZnp2bUdQeURfWFJvdkJQeFdXOHRVVTllNkU0QW91SzVDYThCbi1yMlo1emhYSXNqNl9NaWlKd3g1Yk1Ca3lieW1wNEdvNXd2cg?oc=5&hl=en-US&gl=US&ceid=US:en",
         "As_Of": "Las Vegas GP",
         "Is_Current_Weekend": false,
         "Status": "ACTIVE_SPEC",
@@ -38,10 +38,10 @@
         "Badge": "No update found"
     },
     "Mercedes": {
-        "Component": "Macarena rear wing",
+        "Component": "Macarena wing",
         "Category": "Aero",
         "Certainty": "confirmed",
-        "Summary": "Mercedes introduced a prototype 'Macarena' revolving rear wing in Abu Dhabi to evaluate its performance and compliance with 2027 regulations.",
+        "Summary": "Mercedes is testing a new prototype 'Macarena' wing in Abu Dhabi to evaluate performance gains.",
         "Pace_Delta": -0.06,
         "FP2_Best_Pos": 0.0,
         "Upgrade_Score": 0.06,
