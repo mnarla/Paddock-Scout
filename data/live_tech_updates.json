@@ -1,9 +1,9 @@
 {
     "Red Bull Racing": {
-        "Component": "Aero update package",
+        "Component": "Las Vegas Aero Update",
         "Category": "Aero",
         "Certainty": "confirmed",
-        "Summary": "Red Bull introduced an aerodynamic update package in Las Vegas that contributed to Max Verstappen's race win.",
+        "Summary": "FIA filings confirmed a specific aerodynamic update package that contributed to Max Verstappen's performance during the Las Vegas Grand Prix.",
         "Pace_Delta": -0.15,
         "FP2_Best_Pos": 0.0,
         "Upgrade_Score": 0.15,
@@ -38,19 +38,19 @@
         "Badge": "No update found"
     },
     "Mercedes": {
-        "Component": "Macarena wing",
+        "Component": "Sepang Upgrade Package",
         "Category": "Aero",
         "Certainty": "confirmed",
-        "Summary": "Mercedes is testing a new prototype 'Macarena' rear wing configuration during the Abu Dhabi weekend.",
-        "Pace_Delta": -0.06,
+        "Summary": "Mercedes is running a split-specification car in Abu Dhabi to evaluate the performance of the upgrade package originally introduced at the Sepang circuit.",
+        "Pace_Delta": -0.15,
         "FP2_Best_Pos": 0.0,
-        "Upgrade_Score": 0.06,
+        "Upgrade_Score": 0.15,
         "Upgrade_Validation": "UNVERIFIED",
         "Is_Defective": false,
         "Sources": [
-            "The Race"
+            "Autosport"
         ],
-        "URL": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzBFWlU4MTZVSWNleXRDMm02a2xBMTVfb3c5bWdmRnZQa29ibS1rRzl1V01jSGZXQmZKZWdGQVlGQWtVOWdNSV9idm5fZjJ6U1Jfckx1aEx2MHA2aFI4cXNwSjRwLVh5U0loMWpiM2lRZ1ZxWWJtWkJjSmV4Y25QR1owMjE1WFczaGxpM0JXSVpTQmx3WkVLOUw3bUtOZlFSVGttZzczbEZ1Zm8?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "URL": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQazgwSVBHQ3FvZVI4SzBiMlhYZnBtTUNWcFJNTl9zY2xBd3BMdjBiMDdhM0tGMzdVb25ZQ1dvQzBTTjZoeGNJQnZ4SDg4enRLSmppZzFrcW9qOVE4WXl5MmNHVWVIelVuMGpGeHVIaHlkb20tUFpObTI4eUhyWjFUMi1BY3lFNDBqUDM0bnFnbFRTTFhpNXBsaUlaUEE5V29laGlTZEpnNXpzSmozckJTZHVtNnRWMjJxdlRuUDNpb3o3YWJseHJ3RmRR?oc=5&hl=en-US&gl=US&ceid=US:en",
         "As_Of": "Abu Dhabi Grand Prix",
         "Is_Current_Weekend": true,
         "Status": "NEW_THIS_WEEKEND",
