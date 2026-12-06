@@ -1,36 +1,43 @@
 {
-  "updatedAt": "2026-12-06T12:20:14.169007+00:00",
-  "newsUpdatedAt": "2026-12-06T12:20:14.169007+00:00",
+  "updatedAt": "2026-12-06T20:47:03.960067+00:00",
+  "newsUpdatedAt": "2026-12-06T20:47:03.960067+00:00",
   "race": "Abu Dhabi Grand Prix",
   "teams": [
     {
       "name": "Red Bull Racing",
       "stories": [
         {
-          "title": "McLaren details Gianpiero Lambiase's future F1 role and agreement with Red Bull",
-          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOQ3hsaS1TZWd1dDhWTUYtREk4amNCTTdiX3FVQzZVOU4tXzFhMVUybXRaSGk5V1lVbGkxUGJsbnBiM1gzYlpUZFJsdzJMcUlxeURVdEFJVWY1MTY3QmZ0QUZLd3pUM3NLSF9vMnJHcEdLZ2pDQi1pSW5ZWkF6dEJ2c0czMkt3ZF9GOVR3SDdYM0UyTlN2cjBISnQzYXMzZ2FCTHJjR3hjcGRJZy1FVWRQNTlOOVFlamhPZ0NxWEgtcHE4SUtLLUlUN3J2QmZvZHBNSEVScDBWV2t5UmpxMmRoa3VJVC1mX3R1VUlVWDJLRENrVUVNbWtHOG5fV3h5TjVOY0doSjF2b0VhMl9NMWJFSVNHS291X0ZSSkhDcEpzaE9hN3NvOWtMQVEyTXRucUU?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-12-06T11:13:59+00:00",
+          "title": "Verstappen is “very happy that I never have to drive this car again”",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQanZ3dGdjMVZEWGNpOXN4ZlJUUm05Z2dRVTNNUk14Z2s2R2ZCeVNrcEtROXQ0MDNUWlg3eHF5UzNKT3pVT0tIaWdsenRrTFlWY01EdTdQcGFJTXc0ZzB0N3BMOHVkWE8tSU9ub2FOelgyU0JGT0JOb2hLMFBHUFZfN1p4cV9BS2VzeHJ2T01NeHA5R1ZKcWliejZLMDktYWNzYXYtZjV3?oc=5",
+          "source": "RaceFans",
+          "publishedAt": "2026-12-06T18:05:26+00:00",
           "kind": "Team news"
         },
         {
-          "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
-          "url": "https://www.autosport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880940/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-          "source": "www.autosport.com",
-          "publishedAt": "2026-12-06T10:53:20+00:00",
+          "title": "Why Hadjar fell from pole to eighth",
+          "url": "https://www.the-race.com/formula-1/isack-hadjar-abu-dhabi-gp-f1-slump-explained/",
+          "source": "www.the-race.com",
+          "publishedAt": "2026-12-06T17:29:06+00:00",
           "kind": "Team news"
         },
         {
-          "title": "Will Max Verstappen help Isack Hadjar to his first F1 victory?",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVVNPSzB1Z0dOeDRIUkVUQzd3TTlEZWRQUExDQ3NISWhYWGJtNWZoa1VNLXJFWTREeDFRdFJOd01pOVhxbF9WTTdGQ1lWM0dtTkpNN2pmWUJLVC1ibVZONlg4QkJ1NWdGVzQ0dGtzTEhaWnY3Zm1jN1dIS0E1dlF0R1NHYWJxU2J5Mm10QTBkcWsyY3paUVVvZXJRNDZWRXRYY3dLTFhJMloxbmtBQml6VDJxTERLbWxpc05lcGRIMEsyTnJiZnc?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-12-06T08:30:15+00:00",
+          "title": "Verstappen's emotional Abu Dhabi GP win reflected his 2026 F1 season: Anguish, determination and team-work",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSm04UEx5dG45S1FCZ19wbFAtWVdPLW1NWUhoZTdhWGlXSjgxdVI1RmZpdW5rZHlPNzlMME9OemFDOU1KMVN0ejNSU281M08yV3pCaUFRTUdCZWZzMWFJQU5aVm1Hd0N1OExIdXBmcmUzX1p3azFtZjVqRV9WZ05KWUxpSnFaUE1rV0p5RVVqY1VXaTB3RUQxVlBaM2J5dWluZk4wcjFWTVdfSTBOTFc0cmpZZE53dHduRGs3clZvckF0SzRpRzdRTTk3SDNLdWZkSU1uemRRU2g5VjQ?oc=5",
+          "source": "Autosport",
+          "publishedAt": "2026-12-06T17:27:13+00:00",
           "kind": "Team news"
+        },
+        {
+          "title": "Hadjar “felt I was slowing down the team today” after falling from pole to eighth",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFpzTEQ5V0swNzA3b21zSk9MU1VjQTlQM0dRTkpVREZDN215dkR6QjhkdmMtUkM0eG1PZWJYS3h4Yko0ZkZXSnNJNWhraHlIM21RVEoyZUxSZTFmNW80M2otaXBWNlRFZ0xmeTdYN2xsOHFTZnNLZDh3eEstWVFyeDRnWGNXaTBTWmE3ZFBEWDdmcjZfOVdXTE5kWm1vOFhyU0dpZzhVX0hIMGpBdnRJbkVVMjRIM1U?oc=5",
+          "source": "RaceFans",
+          "publishedAt": "2026-12-06T16:14:49+00:00",
+          "kind": "Technical report"
         },
         {
           "title": "Spotlight: Red Bull adds rotary engine to turn 1987 F1 chassis into drift car",
-          "url": "https://www.racefans.net/2026/12/05/spotlight-red-bull-adds-rotary-engine-to-turn-1987-f1-chassis-into-drift-car/",
-          "source": "www.racefans.net",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWV9qYjNqY2Zzckx4Nk53UzhCYXBfZ1BvaTdLQ2oxdlc3SjlxaW1tcGh0UUQ5TklnTHQ4Y1NxX1VIdW9tVm9TN1NaeWRwbzFFSllvNS1FNG9PekJIU2tGbXJtN2xVVEdNTFprTVdmMlZqdEJvaDhYQWg2a2lMQm80THN3clNfNUxJekI2YTJxbTRYdXFHUDhzVWY5NW5yWE1tY1V5UF9QVTlxMFV5SWFaNWVKWQ?oc=5",
+          "source": "RaceFans",
           "publishedAt": "2026-12-05T11:30:15+00:00",
           "kind": "Technical report"
         },
@@ -39,13 +46,6 @@
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQmdJdFc1U1phSUR4MFNsQnEzbEtwdG1KT1VmRkhOZVBoaWJzQTFpTFBwMGtzRHVYMGJJZkVqWm1kY0FyaHBfN3dyRHdCdnFxMjdvSzlPanI5SzBXN1BxaG16a25WMnJFZkp4OG16amRhbkgxNkVkVFJtSG4wbWhwbTBkUHBRUGpPd05VdmMxc2tuX2NjSS1HaHVBNFZBWDJOcmRmZy13bVVWVVp6QVh0SHJCamJkMjBHX1BXNU1JZjBISFdQTVdoNUJabThjYUh6UkJ0dG9RdWxGRzM1a3E1MHhOWWFEQ3JDY2c?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-12-03T13:25:00+00:00",
-          "kind": "Technical report"
-        },
-        {
-          "title": "“I’ll miss him”: Verstappen prepares for final weekend with long-time engineer Lambiase",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM1lxRjRCeW82ZVdrMFlLNVFyNnp0X2pKbEJhNDhlVkdJNVVhZFZ4SC0yNjROVGtPSjg4aEV2cUxyUnFFYlhDZlE1dVA5UFlIMGY2cllQRVY5S2FzMElVZDg5RnVQUWU5NUhIMlUwdHM1NDAwcEg2bWN6WG82UGFsWmZSbkNBWng5MFZIRmlHQll1enlHeFY3XzRCSzV4dVljeWhHeE1JZlIzNW5ZUGpibjJUbFVMbjNETU1MSQ?oc=5",
-          "source": "RaceFans",
-          "publishedAt": "2026-12-03T12:39:30+00:00",
           "kind": "Technical report"
         }
       ],
@@ -58,13 +58,6 @@
           "event": "Abu Dhabi Grand Prix",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
           "publishedAt": "04 December 2026"
-        },
-        {
-          "hasChanges": false,
-          "components": [],
-          "event": "Qatar Grand Prix",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
-          "publishedAt": "27 November 2026"
         }
       ]
     },
@@ -72,25 +65,32 @@
       "name": "Ferrari",
       "stories": [
         {
-          "title": "‘It just couldn’t go any quicker’ – Ferrari drivers offer contrasting Abu Dhabi Qualifying views",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOEFYQVhGNkNDelUtTmtaUFdraEZqS2xCUTlXUkRVemx4ZHg5dzBYdFVHT0pmUGxYSWdrSDNSeTlsOTJQRTM3MUg3LVpuQkZUWjhCM21qY2ZhcGo0LXRVYnVneHN0X0lwNURpVWtRdFRCeUJRZDVuWE5HN20zQk1RZURxM1ZOUFdDdHNMRE5TYWVqanVsZWhlWFBpcWlTZTVsaWN1Wi1hNUZaMjNlVDJVUDhpeXAxejFSOEpzM1lQNkw1UG1wNjVQTXNwUlQyRkEzLWJ2RXhIejRqY2k3S2szNHVoUzBSSUk5aUZpMllR?oc=5",
+          "title": "Leclerc explains position swap with Hamilton in Abu Dhabi",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQkJieWRFRWNodUNQX05IMlhKdmVZX3NEbXZhcnNral9hbldVSVNJV0JtSE5XWGtxZUM0V2JsdjRVOGVtNmxEOWpqeW1xWW1tSzdLZVhjOTNyNDJYUlV6NXl5aEJYa2hra0pQd3FUWHRDT1drVkZtSENiNjVzS2tGQmJsNDluR3NVdTBKU3hqcE54Z2lHQ0tuMWZOVnhZYjRpZFdCWVlvTzliSDFlR3JmY0kzU0JvejJDR2N5a3RxYWRjS3BrbDN3Y3hBNzduOTh4M0gyYk9ESXBDZlVuNkpVWUV3YkFTczVCUURRMnp6TXluQUxjUXpNQ2dBMk5mQQ?oc=5",
           "source": "Formula 1",
-          "publishedAt": "2026-12-05T17:25:00+00:00",
+          "publishedAt": "2026-12-06T17:18:00+00:00",
           "kind": "Team news"
         },
         {
-          "title": "Hamilton on Hadjar's Abu Dhabi GP pole: Red Bull no longer 'destroying' young drivers without Marko",
-          "url": "https://www.autosport.com/f1/news/hamilton-on-hadjars-abu-dhabi-gp-pole-red-bull-no-longer-destroying-young-drivers-without-marko-/10880765/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-          "source": "www.autosport.com",
-          "publishedAt": "2026-12-05T16:22:31+00:00",
+          "title": "Leclerc: 2026 ‘the first season in my career where I noticed so much fuss around the team’",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQWZudWozZ2xEMHM2RmU2VXI1aUxoU08zVXVrbzZCZTJLcXlFMXhRZEhYeklPM0RlQ0UzS1JrbDRScE9scFIxbzlUNml2M214NmZCU0czNDJDeV9obUZFWEJ3T2hIdFNXdVBVMERlNFlGaXpmY0pFYTlvalYtdnBnQ1lSTFZYN3YzVkpSSkwtdnhIZmhNTDV1WUw0WlBMU0NhN3RuNW1iSU5YVlE2aVE4TTQ5RlNGelg4RGNhUTR3VGFkdGlScExMRnRqNjBpTnV0bHlNeWRVM1I?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-06T16:15:00+00:00",
           "kind": "Team news"
         },
         {
-          "title": "\"They got rid of the old guy\"",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbUNXbUNLMGhfcEhCUUNpdjYzMUpKQUwzZmZFRVdlYlJrYXNhZDYwbTRQamFoaGlCTDd5UktJWjRBNDNIcVBPWElFZE5HMGtCQ2taU2hhYS1WaXJJVXBZZTdMd0k0WW1sMWRZVDFSWFp5YndKREpzT0NHVF9PNEVPcTh6Q3FWUzFCU2NkX0xhbTZaNDBSQWxZc0NueU92TDdMQnR1RU9jaXdYZFlkRjNwUzhOWWNpdkt4ZlNYajdHVy1ud0VxUThlWDhPMXN0VU44MkNJdDhkZw?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-12-05T16:18:45+00:00",
+          "title": "The art of the Abu Dhabi Grand Prix donut with McLaren's Lando Norris and Lewis Hamilton from Ferrari",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONVlZVGUtb01uUjM0MmY3aEhieWp0RHN5R2FKQ2hDZmE5TERxSVIyU2Z6MnFLRHJBTUNUM2YtZHMyWnphLTlGdXFKSXVxY0lDT3BzcjA4Q3BLbFVqb1Nsekc0Q2Fsckd2QzJSVXlLTGVjd2xQcDVfNDdoSFJ3M1ZidjlEdjdNQnlFZXdsMWpqVmw2bzNRY1hhTENEdGFLTE1wei1mRk1ORVlaeDc2elRQYTZJVVZpVXhKc1U4ZDBHMzNfTnZEVVUwb2NVM0hfZWRXdXN2eWlLbEVETGI2U2FER0pMY25NUnVVTzgw?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-06T11:59:00+00:00",
           "kind": "Team news"
+        },
+        {
+          "title": "Why Ferrari might regret last 2026 F1 upgrade",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUxHU3NiRVh4YW03anEyUWhlY1R4M1BGZGtEYnZtU3lsYVo0V2FpdHlrbDV6eFZMWVBRZWRVeWpyMnB0VGw4TXhDQmRjeTAtM1NUWWpUUzROYS1SWDd6a3JxbXd4bHpVMmVVRm1KRUV5WU5iZ3R0OHd6TXFPX1J2YUlFX2o?oc=5",
+          "source": "The Race",
+          "publishedAt": "2026-12-02T13:46:40+00:00",
+          "kind": "Technical report"
         }
       ],
       "declarations": [
@@ -100,19 +100,26 @@
           "event": "Abu Dhabi Grand Prix",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
           "publishedAt": "04 December 2026"
-        },
-        {
-          "hasChanges": false,
-          "components": [],
-          "event": "Qatar Grand Prix",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
-          "publishedAt": "27 November 2026"
         }
       ]
     },
     {
       "name": "Mercedes",
       "stories": [
+        {
+          "title": "Red Bull using Hadjar to delay Antonelli in pits was “fair play” – Mercedes",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS3I4T1prVV9GblBKcDVwZ1ZVSzJqWDVEb1l5NENzbnR3OWpIalB2UGFWUmJrdFgyU1JJZ1ZKMHNIYXhMbDAwVEYzTUxRVEo1b25XelhDaFVVeTZEanM1VkJkbWlPb1BMWTBsYVlfSzZYX1dmNDA0TXhfNGpFUGIzUkViMVNKYTVhNEgtdnFEXzVucVpkTXlwQUY3Y2NqMEN3aVBqdjlDbl90WDNf?oc=5",
+          "source": "RaceFans",
+          "publishedAt": "2026-12-06T17:14:40+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "'A bittersweet end' – Antonelli disappointed to miss out on victory in Abu Dhabi Grand Prix season finale",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUFlUdFRoRGhkVUVXWks3bHRyZ0RzeXNiamI4UElOT3ZoblRTOHEyRUljaUZnU0swbExpVHQyWnlLbTd0RnlOZ0dyVmFCWURNRGd5QmFORndDYmRhZkhHT1dnekZVeVUwYVppR2NGa3lHbUJLekZHeHJ6N1FXWUp1RjJ3RFAtRC1MYlgzM1hHSFBaZ3NrZVpwNjdGY2FlVG1MZl9uU1RmYjgwVVYzMHN5TVVYRFZ1TmFSQzhoQXBCVlRfRURnOENBWExZQXB1TzdHenpTS3EwRXFnNGdCNXhmMWtrekpTekw0WDgySnpIY3hLc2lFN2xOeXNaMA?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-06T16:36:00+00:00",
+          "kind": "Team news"
+        },
         {
           "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
           "url": "https://www.autosport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -121,24 +128,10 @@
           "kind": "Team news"
         },
         {
-          "title": "Antonelli was “distracted” by Russell’s error at turn five on final flying lap",
-          "url": "https://www.racefans.net/2026/12/05/antonelli-was-distracted-by-russells-error-at-turn-five-on-final-flying-lap/",
-          "source": "www.racefans.net",
-          "publishedAt": "2026-12-05T17:46:39+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "How Antonelli almost upset Hadjar's Abu Dhabi pole party",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVhkU1NEUDJYQUF3NHc4QUU4Z3B0N0NhU0hNMS00LVg5SmY1TV9HQjhGUmQ2cnNZZWZrNHJYZFRxX2NhdnpYQ2U2eUFENmRkWk9WbmRremtubmdYbEI0SzFvOEhZUFBGRzBpUE9wNFRKZ3pkc3ZuUi1QZnhzLTZVSTlBcmxLUC1icnBDODdIOUF2My1QSmtlWVlDbDgwNlBq?oc=5",
-          "source": "Autosport",
-          "publishedAt": "2026-12-05T17:14:10+00:00",
-          "kind": "Team news"
-        },
-        {
           "title": "Gary Anderson's verdict on Mercedes flip-flop wing",
-          "url": "https://www.the-race.com/formula-1/mercedes-revolving-rear-wing-f1-gary-anderson-verdict/",
-          "source": "www.the-race.com",
-          "publishedAt": "2026-12-05T10:15:36+00:00",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVUNxdjVXZjc2LVdpRHZvVHN0VEpGSmZlSUpldF8weGtGakg1OU5TR2JRRVBBa2VIVTRLWFFPU2VPY1J5UFpYWS03NW1WZGZKRDdENXJ6SmFraUhqZGNFNjlaWWFhTjFRZzdRaUVmUmE1WDNDanpxZllra0lpR2hMQjlJREhQWW5IWkM4X2M1cWI0bk0?oc=5",
+          "source": "The Race",
+          "publishedAt": "2026-12-05T10:17:18+00:00",
           "kind": "Technical report"
         },
         {
@@ -165,13 +158,6 @@
           "event": "Abu Dhabi Grand Prix",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
           "publishedAt": "04 December 2026"
-        },
-        {
-          "hasChanges": false,
-          "components": [],
-          "event": "Qatar Grand Prix",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
-          "publishedAt": "27 November 2026"
         }
       ]
     },
@@ -179,24 +165,24 @@
       "name": "McLaren",
       "stories": [
         {
-          "title": "McLaren details Gianpiero Lambiase's future F1 role and agreement with Red Bull",
-          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOQ3hsaS1TZWd1dDhWTUYtREk4amNCTTdiX3FVQzZVOU4tXzFhMVUybXRaSGk5V1lVbGkxUGJsbnBiM1gzYlpUZFJsdzJMcUlxeURVdEFJVWY1MTY3QmZ0QUZLd3pUM3NLSF9vMnJHcEdLZ2pDQi1pSW5ZWkF6dEJ2c0czMkt3ZF9GOVR3SDdYM0UyTlN2cjBISnQzYXMzZ2FCTHJjR3hjcGRJZy1FVWRQNTlOOVFlamhPZ0NxWEgtcHE4SUtLLUlUN3J2QmZvZHBNSEVScDBWV2t5UmpxMmRoa3VJVC1mX3R1VUlVWDJLRENrVUVNbWtHOG5fV3h5TjVOY0doSjF2b0VhMl9NMWJFSVNHS291X0ZSSkhDcEpzaE9hN3NvOWtMQVEyTXRucUU?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-12-06T11:13:59+00:00",
+          "title": "Our verdict on McLaren's $10million-losing penalty",
+          "url": "https://www.the-race.com/formula-1/our-verdict-on-mclaren-10-million-losing-penalty/",
+          "source": "www.the-race.com",
+          "publishedAt": "2026-12-06T20:43:22+00:00",
           "kind": "Team news"
         },
         {
-          "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
-          "url": "https://www.autosport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880940/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+          "url": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
           "source": "www.autosport.com",
-          "publishedAt": "2026-12-06T10:53:20+00:00",
+          "publishedAt": "2026-12-06T20:36:44+00:00",
           "kind": "Team news"
         },
         {
-          "title": "McLaren share latest on how Lambiase will fit into team structure as they dismiss ‘fake news’",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc0tOQUFZd1d0Nm1ydURndVNxeWpta08yUXZzcnZ6WmU2RzhSNmQ0bkp5bVNiSHlySWMtWm0zYmVBWTZNOHFsVTNqQnBNTmNKaXBteXBoM2VOb1Q2eGc1ajhzWjJCdVEwbGJhYkZGX2dCc3I0ZTRsdExiOE84THlIeGhZcDNhb2FMNDZ3RFpIaHE5clFSajMwV3JFWkE5ZEk1MlJLV1RfZzcyS0liWmU3VThLcmNhbk1sZGJJaGdleWdWdE9wUW1wQWJIcWxMTmR0Z3BsSjJiNWE5MUVFbDNqMUlsdGFYdDFVWmQtQVhn?oc=5",
+          "title": "'The team disagrees with the decision' – Stella reflects on McLaren losing P3 in standings after Norris penalty",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNWFBSFhIcXZjdldmTndLSEZ3RFVoU1A0d1NzQnFld2M0RkZ5SkV3RkJsc0Z4ZnM1UzJxQlJnak9EdDNtTzYyTUtGN1R2WHM4NENNVldYUEROd0ZJaWc5NGZyT0pYQjlhZ1kzQk5oZmtfNVFqYTRJSDhfdl9yamRzNDhxWkE1R0R1QlRUcl8tampFY1Z0dlA2cFRVRUQtdnNLX3h5emt5WGJBVTFaakdwbVVmUmU1N3FIQkEyay1IMFFZZjgyel91UjJvM1FFYWdTeUFJdG5uUTEyU296aE1xcFByVkctVWl0WUVMTGxtNDBxVE9nV2tvbHNXNWNfSDdsNDlF?oc=5",
           "source": "Formula 1",
-          "publishedAt": "2026-12-06T08:45:00+00:00",
+          "publishedAt": "2026-12-06T20:17:00+00:00",
           "kind": "Team news"
         },
         {
@@ -208,8 +194,8 @@
         },
         {
           "title": "McLaren’s towing tactics didn’t pay off says Piastri after qualifying disappointment",
-          "url": "https://www.racefans.net/2026/12/05/mclarens-towing-tactics-didnt-pay-off-says-piastri-after-qualifying-disappointment/",
-          "source": "www.racefans.net",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGlKVzhzeXdYQWhnTURtNjE4Y084UzhDa3pIUGl0SmVXLVhBb3R3ZmNtRlVUY3diRGtwaXROa2tfN2lpTVFVbkdsb0F6THBOR285eHhvZUVNOERjSm13X3g4MXRTUlNqcmZzY2o5VzB5bkd6MDNCbVRMOFhwN2hCbDVXLU1jelZOcjAyX0hnYmRPeE5pVFVnd3lDZzRZcmFnQkFISDc4QTBhb2hkZ0dzSWI4LUpmM1hkdlVN?oc=5",
+          "source": "RaceFans",
           "publishedAt": "2026-12-05T17:22:01+00:00",
           "kind": "Technical report"
         },
@@ -228,13 +214,6 @@
           "event": "Abu Dhabi Grand Prix",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
           "publishedAt": "04 December 2026"
-        },
-        {
-          "hasChanges": false,
-          "components": [],
-          "event": "Qatar Grand Prix",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
-          "publishedAt": "27 November 2026"
         }
       ]
     },
@@ -242,32 +221,25 @@
       "name": "Aston Martin",
       "stories": [
         {
+          "title": "Racing in Aston Martin 'borderline unsafe' this year",
+          "url": "https://www.the-race.com/formula-1/alonso-says-racing-in-aston-martin-borderline-unsafe-in-2026/",
+          "source": "Alonso",
+          "publishedAt": "2026-12-06T16:08:22+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Alonso signs off 2026 with ‘well executed race’ in Abu Dhabi",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM2llV3N6SUZYOG9kdkJqXzMwRjR5UmlMT3VCWHQxREw1XzU4bEp4TGp4Y0dQazBWdjB4T3I3WGJVYVNoNGh3U1BRc01CM3dnNDNiMkRTNEpLbUsySlZhUWxfZjMzM1hsOW1wUTRHdUNkbUFIV3VYQ0tiaHc2M3JuQ3lLQ3Q0eVhQQ2t5ZGg0LXdGZnQzZmxxRHM4S2FpRTZRdkJqTXFPMXZGZUZNWmUta0Z3?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-06T15:01:00+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "‘We trust the team’ insists Alonso as he prepares for final race of tough 2026",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZEx1eG1aUXJCUG5wTDNRazkyTjhpbTllbEhRYWwydEdhR25xYW0tUThhRWxOZzJiV29Pa0E0cEtkU0pqcXB6QVBsNF9zYWV1ajJfWnlON0ZKMkU3aXJLWVd3MHVUMmIwc3Nsbm1ZTFMtaVlQYUh4cUVaQmFfb3pvaWl0dFNJVk9FWGFLMi1VRXkxaHlTWGhmNTlmanVWbUJRdDF4UGhZeElSb0FfSW1aRERiS19MeXVCNGtRRFB4REJCdGd4b2JzeURB?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-12-05T14:42:00+00:00",
           "kind": "Team news"
-        },
-        {
-          "title": "Featured Comment: Stroll got “lenient” penalty for Piastri incident",
-          "url": "https://www.racefans.net/2026/12/05/featured-comment-stroll-got-lenient-penalty-for-piastri-incident/",
-          "source": "www.racefans.net",
-          "publishedAt": "2026-12-05T13:14:50+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
-          "url": "https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-          "source": "www.autosport.com",
-          "publishedAt": "2026-12-04T16:46:36+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Honda can't find an issue after Fernando Alonso's intriguing \"broken engine\" radio message",
-          "url": "https://www.autosport.com/f1/news/why-fernando-alonso-reported-a-broken-engine-in-las-vegas-but-honda-cant-find-an-issue/10878121/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-          "source": "www.autosport.com",
-          "publishedAt": "2026-11-27T11:03:47+00:00",
-          "kind": "Technical report"
         }
       ],
       "declarations": [
@@ -277,13 +249,6 @@
           "event": "Abu Dhabi Grand Prix",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
           "publishedAt": "04 December 2026"
-        },
-        {
-          "hasChanges": false,
-          "components": [],
-          "event": "Qatar Grand Prix",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
-          "publishedAt": "27 November 2026"
         }
       ]
     },
@@ -319,13 +284,6 @@
           "event": "Abu Dhabi Grand Prix",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
           "publishedAt": "04 December 2026"
-        },
-        {
-          "hasChanges": false,
-          "components": [],
-          "event": "Qatar Grand Prix",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
-          "publishedAt": "27 November 2026"
         }
       ]
     },
@@ -333,9 +291,16 @@
       "name": "Williams",
       "stories": [
         {
+          "title": "Williams ‘have a mountain to climb’ in 2027 after tough season – Albon",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc2xqdUlIZ2xxT2VobjZsYnhpVkhoUmlVM25UT01GU2JuT3Q3WnhXSmUzWDYwRWhQRFp0cGI2c3M4WTZ3UUFSanNlZVlmY0x5LTRXTFJoYVdjeUFFajV1ejlIelFPTEFOY2FKa0QzMWM3ZjlVY3JNa1ZLNUlVZF9MMURmRXFkdFNlMjRBWGloNEw3SkxLalR4LXM5Ql81T3hiZ3EydVJFektQZkhHNDlET052NFpRVl9LZG1HaA?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-06T15:53:00+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Social Media: Albon wears special helmet for final grand prix with race engineer Urwin",
-          "url": "https://www.racefans.net/2026/12/05/social-media-albon-wears-special-helmet-for-final-grand-prix-with-race-engineer-urwin/",
-          "source": "www.racefans.net",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWpNcHFicGxPRWwxSkZKOW9ZQXB2TTJGQWJZcXdoenNnV2p2bkZLNkpHd2tWZkZqVGdfVnNJekltRWlhOUJIeHlyUUFJS3otTFA2ak1KNmxNNWJSMU9qamh0Mml0dERib0Q0blVjaUhIbHN0YWJGNzBKVDd4N09mLWhTcGlndjVNTDVic0ZlVlFOUngtbnktVWJHcjgwV3BZUHAzMXNCTmFMVFpRYVc1V3lNd0k5R1c2RGFhUUQ4TQ?oc=5",
+          "source": "RaceFans",
           "publishedAt": "2026-12-05T14:05:14+00:00",
           "kind": "Technical report"
         },
@@ -354,13 +319,6 @@
           "kind": "Team news"
         },
         {
-          "title": "Alex Albon marries longtime partner Muni 'Lily' He",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRjBmZjZrZk9fWldFZHFuWGNHQm00ZXV0Wmpjb2VKMzhmeHU0TXNXNWQ1S1dQTU5ZSi1hUWJmUzdIZnc5UDUtNDR0dEpTeWdPZ19DcFFEOUhLR1JvSzdnamVzNktDZVc0UHNmT3VqLURvNHhzZW1oTHJheXhRUlcwZ1FFcE5qdkk?oc=5",
-          "source": "The Race",
-          "publishedAt": "2026-12-01T17:48:03+00:00",
-          "kind": "Team news"
-        },
-        {
           "title": "Alexander Albon: New Williams engine 'looks good'",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlpCNDZHVTh3VFB3M1l4TDFNNzlwUHp2S0o0MWJobGdxRHRodGQ0Q3ZURGJFck5hbG9fZHV6dDJOX05xQUNYa3lHVmNqUmhsWWZiRERnQy1XeWZBanR0S2RmZm9aMUQxMjl6eFlFWGFTM1N0eTJwWTNvUVl5SE5NSHlIQ19QNVB2SnAtNWhZZFp0VFlWTTBCNVNCa3puWFRtMWc?oc=5",
           "source": "Formula 1",
@@ -375,13 +333,6 @@
           "event": "Abu Dhabi Grand Prix",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
           "publishedAt": "04 December 2026"
-        },
-        {
-          "hasChanges": false,
-          "components": [],
-          "event": "Qatar Grand Prix",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
-          "publishedAt": "27 November 2026"
         }
       ]
     },
@@ -389,24 +340,24 @@
       "name": "Racing Bulls",
       "stories": [
         {
+          "title": "Lawson: ‘Not a great way to finish a race [but] it’s been a very strong season for us’",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNmZUc0d3SXg0djZJLTdmUFZKWWFFNzE4bWhBbWxha3N5UkdKRDd0YTh5Z0dFakpsaXhBV1RpSGNOVnlrU2RzSF9sN2JSclMtUzhyckVKWHVYUEtXVU5fLVh1Ri1xWlV5M1BhNUFuS3FMWk92ckJHWWwtN1hEa1BLZ2M0TWN1cGZrbzFiSzFuc1RPa2dUNVZHQ18xdjdSOV9MQlByUHBlUmg5UnVwelVkNGRvcUFrV3Bjc1lUXzh1d2VZVmthZ1VhYVcyZ3IteXZC?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-06T15:09:00+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "How Racing Bulls bounced back to secure double Q3",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNjV6WThSU1hYZVJnYnJ2TmlGdEg4REZLVmEybFktTW1xaWtFbVVERnNTTi1xRmJfOFB1LUV2UFd5WjBzQ0hzRl9lSFhTNzlzTEl4elRraHJWTHZLdVRlSFFtN08temU0d1cwSFIzQUVwN0l1WTVjVi14RXZUT2VZZER3V2tFam0yak1vYVVWZExxS2ZaVU5TcXJEZ1JlS3UxS1FqSTJIc3IzZGFtUnpDYUdGSDJkdkRQR1RmajZBNVpFWjJOOGl3U0RBUWRLenozay1EY3JBOTliSF8wd3c?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-06T11:17:00+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Lindblad pleased with ‘pretty perfect day’ after claiming P9 in Abu Dhabi Qualifying",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNendZdFJoWFR6Q2pJY0lwVkRpWm9oN2hwRmMyeGc3WVdqTXR5UjdkT2YzSnA4RDN6S2lRNmNHVFVjbXZISC1Cczd2LURLUTNXTjJ1cHZVTzJyaWlVQU04cXFuYzNhaW9ocFJiNWJCRE9RM3Fja2lGc3Rod2JseXQtQm9BbEhPc2ZWMkFZWkdOSGhGV0ZHazVqYWt1cEh1SE9ZdkpBQlhHRXBDY3RqRVFJRjAzY2d0QVZ4dkdmMmIwUklraUpOdVg4NUN3SEhHZ3B6MVE?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-12-05T15:39:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Permane explains Racing Bulls’ ‘toughest Friday of the year’",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUzFBWW5CT0RoM3laaXVVY3Mzdk9fWTM0RTFlWGVCNmNsNmxYaGFGbEZKazNMSUx1cmdyZkd1YkVLM2d4WDk4djUwTEljU3NaUTVEN2ppUTNtTFlDLTRlUWtVeXRXdno1UG1yTE03aU9MU1RoQmJNQndvb0xZelNzc3k3NWpadHZzUzF1Q21XMEZRS1RDeTNzdGV5UF9ZRGJwYWlMUWtDbVUyZVk3dURyTFZCbThLQkV1azMwd3ktUGFJek1PR0kydFlWZzYxNjREU2Z2azJHeTVPLXBpdVZ3OF9OTnBOQlNo?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-04T17:29:00+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Russell can't catch a break",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFZ3aUotVmpFQkFXV2otSVhVYWxVT1VzY0JkNFluQ2hkaDRTLTh1RXBjRnAybGdEc3AwZTZhVXFOcVYzc256NFJ2Y1VSc1VHVDFHZ0c5WE4yM2U0RGRlYXJ6N0hsRTFUZkV3Nlp5XzBUTE5YRUhZU3NYUF8yUVg3b2o4c2Z1YlZNc1JNVHA0ME11VC1GOXFFZG9xX3htOVNmVXpPZ3pfNDJwQXlKemMyNFZIS1JHY2RxUDJRb3Jn?oc=5",
-          "source": "Autosport",
-          "publishedAt": "2026-11-30T08:39:25+00:00",
           "kind": "Team news"
         }
       ],
@@ -417,19 +368,19 @@
           "event": "Abu Dhabi Grand Prix",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
           "publishedAt": "04 December 2026"
-        },
-        {
-          "hasChanges": false,
-          "components": [],
-          "event": "Qatar Grand Prix",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
-          "publishedAt": "27 November 2026"
         }
       ]
     },
     {
       "name": "Haas F1 Team",
       "stories": [
+        {
+          "title": "'Best possible way to sign off' – Bearman 'proud' of Haas after finishing P7 in teams' standings",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNzJDUV9CM3VzcUpJQkpZVmVuUWZNWUF3V3k0Z09WSGsteGNIbWNFVHpxRmFpT3A2b01kR1pLQXFqdUxhanUzZ3NZNFhwRTdabUQ3dkdGNVI4MGI1ekE0ZVc3S2VhVWQwbWhCSjh5eldPcTJfa3lqQ3RRY0JHOFhPQ2VNaWRHZjlfYnliRkNjQmtHZVkxYUlDb0YybGx6YUduSFJQVXZQSS1JYUdldXdEVERzdWp4OHBOc3lJdDFSeVNiNFdNNF9yRk1TTkc2OGZmQ2VHTEJ4ZVJqVzV4b2ZMV290M2kzLWRSUm04?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-06T16:55:00+00:00",
+          "kind": "Team news"
+        },
         {
           "title": "Bearman assesses Haas’ chances in P7 battle with Audi",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2t5cGdrRkhPMG5MZmhQcTZDb2d1QzZCX3djM25LdDBkc21oWFNfV3RnZkIyQllCU3VZbXBJby1lYS1mQmtxMjd0d0FGd1VxVEJRRDJSN3NhbjFRWmJPdFozdHJPOEdxZ19yTlFOc1I5cTlQRldad0E4aU9meWxkQU9tQk9WVXdpTDBMT2ZwX1Q0bUdWQ0lGdU4tblhDUVFxNzZrT3JMTEk3bDNoNW5DcTZ2WFZCSUt2a0hoVHd4RlV5UWRm?oc=5",
@@ -443,13 +394,6 @@
           "source": "Formula 1",
           "publishedAt": "2026-12-05T17:55:00+00:00",
           "kind": "Team news"
-        },
-        {
-          "title": "Fan Forum: Mercedes, Ferrari, Red Bull, Alpine and Haas on the fan stage",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZWNwUzIxOXNzNUF0ZXdQSUNrbTlJQ0k3V1cyR2lEWE42c2REZ3I2RFBRc1hiT2JHcjVwNy1DMkRqeXdnLUloYlFhWWdqM1VDUWJFU2RvNHVBRXNPM3FtV3dtQUhxVXhsVl9oRkxsUHNXOURPMXktbjZhV2Q0UzdxNG8ydGFsajh0eEhhdmlSa2xPTGdlVjFFU24xSmJnU0duSnZFWTNBOXlSU3FONDRYVHgteHRPZjUxZGVJMmUzOA?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-05T12:23:00+00:00",
-          "kind": "Team news"
         }
       ],
       "declarations": [
@@ -459,13 +403,6 @@
           "event": "Abu Dhabi Grand Prix",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
           "publishedAt": "04 December 2026"
-        },
-        {
-          "hasChanges": false,
-          "components": [],
-          "event": "Qatar Grand Prix",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
-          "publishedAt": "27 November 2026"
         }
       ]
     },
@@ -503,15 +440,6 @@
           "event": "Abu Dhabi Grand Prix",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
           "publishedAt": "04 December 2026"
-        },
-        {
-          "hasChanges": true,
-          "components": [
-            "Front Corner"
-          ],
-          "event": "Qatar Grand Prix",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
-          "publishedAt": "27 November 2026"
         }
       ]
     },
@@ -533,7 +461,7 @@
           "kind": "Team news"
         },
         {
-          "title": "'Dirty Money'",
+          "title": "'Dirty money'",
           "url": "https://www.the-race.com/formula-1/mclaren-joins-mercedes-in-criticising-rumoured-cadillac-f1-sale/",
           "source": "McLaren joins Cadillac F1 sale talk criticism",
           "publishedAt": "2026-12-06T08:07:19+00:00",
@@ -554,13 +482,6 @@
           "event": "Abu Dhabi Grand Prix",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
           "publishedAt": "04 December 2026"
-        },
-        {
-          "hasChanges": false,
-          "components": [],
-          "event": "Qatar Grand Prix",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
-          "publishedAt": "27 November 2026"
         }
       ]
     }
@@ -586,60 +507,6 @@
           "components": [
             "Front Wing Endplate"
           ]
-        },
-        "Ferrari": {
-          "hasChanges": false,
-          "components": []
-        },
-        "Williams": {
-          "hasChanges": false,
-          "components": []
-        },
-        "Racing Bulls": {
-          "hasChanges": false,
-          "components": []
-        },
-        "Aston Martin": {
-          "hasChanges": false,
-          "components": []
-        },
-        "Haas F1 Team": {
-          "hasChanges": false,
-          "components": []
-        },
-        "Audi": {
-          "hasChanges": true,
-          "components": [
-            "Front Corner"
-          ]
-        },
-        "Alpine": {
-          "hasChanges": false,
-          "components": []
-        },
-        "Cadillac": {
-          "hasChanges": false,
-          "components": []
-        }
-      },
-      "status": "available"
-    },
-    {
-      "event": "Qatar Grand Prix",
-      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
-      "publishedAt": "27 November 2026",
-      "teams": {
-        "McLaren": {
-          "hasChanges": false,
-          "components": []
-        },
-        "Mercedes": {
-          "hasChanges": false,
-          "components": []
-        },
-        "Red Bull Racing": {
-          "hasChanges": false,
-          "components": []
         },
         "Ferrari": {
           "hasChanges": false,

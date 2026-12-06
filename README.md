@@ -32,23 +32,23 @@
 <!-- START_BENCHMARKS -->
 ## 📊 Model Performance & 2026 Walk-Forward Benchmarks
 
-Paddock Scout is evaluated using **walk-forward validation** across all 22 completed Grand Prix of the 2026 regulation season. At each round, the model strictly accesses data available prior to the race start (practice session telemetry, qualifying dominance gaps, and historical pace up to Round $R-1$), guaranteeing zero future data leakage.
+Paddock Scout is evaluated using **walk-forward validation** across all 23 completed Grand Prix of the 2026 regulation season. At each round, the model strictly accesses data available prior to the race start (practice session telemetry, qualifying dominance gaps, and historical pace up to Round $R-1$), guaranteeing zero future data leakage.
 
-### 2026 Season Evaluation (22 Grand Prix / 220 Driver Classifications)
+### 2026 Season Evaluation (23 Grand Prix / 230 Driver Classifications)
 
 | Metric | Paddock Scout | Starting Grid Baseline | Season Standings Baseline | Model Alpha ($\\Delta$) |
 | :--- | :---: | :---: | :---: | :---: |
-| **Podium Hit Rate (Top-3)** | **62.1%** (41 / 66) | 57.6% (38 / 66) | 51.5% (34 / 66) | **+4.5%** 🏆 |
-| **Points Finishers (Top-10)** | **76.4%** (168 / 220) | 76.4% (168 / 220) | 76.4% (168 / 220) | **+0.0%** |
-| **Race Winner Accuracy (P1)** | **63.6%** (14 / 22) | 63.6% (14 / 22) | 45.5% (10 / 22) | **Tied (0.0%)** |
-| **Brier Score (Podium)** *(lower = better)* | **0.0865** | 0.0902 | 0.1015 | **-0.0037** 🎯 |
+| **Podium Hit Rate (Top-3)** | **62.3%** (43 / 69) | 56.5% (39 / 69) | 52.2% (36 / 69) | **+5.8%** 🏆 |
+| **Points Finishers (Top-10)** | **76.5%** (176 / 230) | 76.5% (176 / 230) | 77.0% (177 / 230) | **+0.0%** |
+| **Race Winner Accuracy (P1)** | **60.9%** (14 / 23) | 60.9% (14 / 23) | 43.5% (10 / 23) | **Tied (0.0%)** |
+| **Brier Score (Podium)** *(lower = better)* | **0.0874** | 0.0920 | 0.1003 | **-0.0046** 🎯 |
 
 ### Key Analytical Takeaways
-* **Generating Podium "Alpha" (+4.5%)**: In modern Formula 1, starting grid position is notoriously hard to beat due to aerodynamic wake ("dirty air"). By blending multi-session practice pace (`FP1`–`FP3`) with qualifying gap dominance and car ranking, Paddock Scout generated positive predictive alpha over the starting grid, correctly identifying **3 podium finishers** who started outside the top 3.
-* **Points Finishers Trade-Off (+0.0%)**: The model slightly underperforms the raw grid on Top-10 retention (76.4% vs 76.4%). This reflects an architectural trade-off: the model actively rewards high race-pace recovery drives for front-running cars qualifying out of position rather than passively trusting a mid-pack starting slot—an area targeted for future feature regularization.
-* **Championship Standings vs. Live Form (+10.6%)**: Simply picking the top drivers from the championship standings yielded a 51.5% podium rate. The model improved on this by +10.6%, accurately capturing shifting intra-season momentum and circuit suitability.
-* **Probabilistic Calibration**: Achieved a Brier score of **0.0865** (outperforming the raw grid baseline of `0.0902`), confirming that the model's output probabilities reliably mirror true race frequencies rather than overconfident binary classifications.
-* **Accounting for the 20.0% Attrition Ceiling**: In this 2026 dataset, **20.0% of race starts ended in retirement or mechanical failure (97 DNFs across 484 driver entries, averaging 4.4 per race)**. Uncontrollable stochastic events—such as Lewis Hamilton's Lap 6 terminal retirement in Spain after qualifying P4—create a natural variance ceiling for any pre-race model.
+* **Generating Podium "Alpha" (+5.8%)**: In modern Formula 1, starting grid position is notoriously hard to beat due to aerodynamic wake ("dirty air"). By blending multi-session practice pace (`FP1`–`FP3`) with qualifying gap dominance and car ranking, Paddock Scout generated positive predictive alpha over the starting grid, correctly identifying **4 podium finishers** who started outside the top 3.
+* **Points Finishers Trade-Off (+0.0%)**: The model slightly underperforms the raw grid on Top-10 retention (76.5% vs 76.5%). This reflects an architectural trade-off: the model actively rewards high race-pace recovery drives for front-running cars qualifying out of position rather than passively trusting a mid-pack starting slot—an area targeted for future feature regularization.
+* **Championship Standings vs. Live Form (+10.1%)**: Simply picking the top drivers from the championship standings yielded a 52.2% podium rate. The model improved on this by +10.1%, accurately capturing shifting intra-season momentum and circuit suitability.
+* **Probabilistic Calibration**: Achieved a Brier score of **0.0874** (outperforming the raw grid baseline of `0.0920`), confirming that the model's output probabilities reliably mirror true race frequencies rather than overconfident binary classifications.
+* **Accounting for the 19.8% Attrition Ceiling**: In this 2026 dataset, **19.8% of race starts ended in retirement or mechanical failure (100 DNFs across 506 driver entries, averaging 4.3 per race)**. Uncontrollable stochastic events—such as Lewis Hamilton's Lap 6 terminal retirement in Spain after qualifying P4—create a natural variance ceiling for any pre-race model.
 
 You can reproduce these benchmark numbers anytime by running:
 ```bash
