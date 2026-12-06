@@ -1,9 +1,9 @@
 {
     "Red Bull Racing": {
-        "Component": "Las Vegas aero update",
+        "Component": "Aero update package",
         "Category": "Aero",
         "Certainty": "confirmed",
-        "Summary": "FIA filings confirmed a specific aero update package that contributed to Max Verstappen's performance in Las Vegas.",
+        "Summary": "Red Bull introduced an aerodynamic update package in Las Vegas that contributed to Max Verstappen's race win.",
         "Pace_Delta": -0.15,
         "FP2_Best_Pos": 0.0,
         "Upgrade_Score": 0.15,
@@ -41,7 +41,7 @@
         "Component": "Macarena wing",
         "Category": "Aero",
         "Certainty": "confirmed",
-        "Summary": "Mercedes is testing a new prototype 'Macarena' wing in Abu Dhabi to evaluate performance gains.",
+        "Summary": "Mercedes is testing a new prototype 'Macarena' rear wing configuration during the Abu Dhabi weekend.",
         "Pace_Delta": -0.06,
         "FP2_Best_Pos": 0.0,
         "Upgrade_Score": 0.06,
