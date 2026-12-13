@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T00:18:51.174215+00:00",
-  "newsUpdatedAt": "2026-12-13T00:18:51.174215+00:00",
+  "updatedAt": "2026-12-13T13:39:18.071697+00:00",
+  "newsUpdatedAt": "2026-12-13T13:39:18.071697+00:00",
   "race": "Abu Dhabi Grand Prix",
   "teams": [
     {
@@ -10,13 +10,6 @@
           "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition",
           "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
           "source": "for now",
-          "publishedAt": "2026-12-12T14:00:02+00:00",
-          "kind": "Technical report"
-        },
-        {
-          "title": "Why Lewis Hamilton isn't following Max Verstappen and Fernando Alonso in racing outside F1",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUlJjQ3dVRlpmNGw3eTRNYzc5ZG1wMHV2d1FrWTBieTYzRGhZenQ0R0J2NVo3aWt0eHp4VE94eUJBcnJjcURjeXY2V054U0daWFRRd3FONzFUYUlXODFMQUtCdlBlM1F2Ul8zTWJsb09KWkEtbmpuaXdLUEFlR2VXNUdwbXpfVEYyenExRklTOWRDNVNXaVprazNrM2JDWXN2dUpxU0ZsVjNFSU05X1g1aDZUdFRFOExuYmc?oc=5",
-          "source": "Motorsport.com",
           "publishedAt": "2026-12-12T14:00:02+00:00",
           "kind": "Technical report"
         },
@@ -47,6 +40,13 @@
           "source": "www.autosport.com",
           "publishedAt": "2026-12-08T14:36:48+00:00",
           "kind": "Technical report"
+        },
+        {
+          "title": "'I'm for sure going to miss him' – Verstappen reflects on final race with Red Bull race engineer Lambiase",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQmdJdFc1U1phSUR4MFNsQnEzbEtwdG1KT1VmRkhOZVBoaWJzQTFpTFBwMGtzRHVYMGJJZkVqWm1kY0FyaHBfN3dyRHdCdnFxMjdvSzlPanI5SzBXN1BxaG16a25WMnJFZkp4OG16amRhbkgxNkVkVFJtSG4wbWhwbTBkUHBRUGpPd05VdmMxc2tuX2NjSS1HaHVBNFZBWDJOcmRmZy13bVVWVVp6QVh0SHJCamJkMjBHX1BXNU1JZjBISFdQTVdoNUJabThjYUh6UkJ0dG9RdWxGRzM1a3E1MHhOWWFEQ3JDY2c?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-03T08:00:00+00:00",
+          "kind": "Technical report"
         }
       ],
       "declarations": [
@@ -68,13 +68,6 @@
           "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition",
           "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
           "source": "for now",
-          "publishedAt": "2026-12-12T14:00:02+00:00",
-          "kind": "Technical report"
-        },
-        {
-          "title": "Why Lewis Hamilton isn't following Max Verstappen and Fernando Alonso in racing outside F1",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUlJjQ3dVRlpmNGw3eTRNYzc5ZG1wMHV2d1FrWTBieTYzRGhZenQ0R0J2NVo3aWt0eHp4VE94eUJBcnJjcURjeXY2V054U0daWFRRd3FONzFUYUlXODFMQUtCdlBlM1F2Ul8zTWJsb09KWkEtbmpuaXdLUEFlR2VXNUdwbXpfVEYyenExRklTOWRDNVNXaVprazNrM2JDWXN2dUpxU0ZsVjNFSU05X1g1aDZUdFRFOExuYmc?oc=5",
-          "source": "Motorsport.com",
           "publishedAt": "2026-12-12T14:00:02+00:00",
           "kind": "Technical report"
         },
@@ -121,6 +114,13 @@
       "name": "Mercedes",
       "stories": [
         {
+          "title": "What struck me most about Antonelli just hours after his title win",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbllWa1dXc0ZaX3ZKZkpoNjJ2Z0F5VEdzUGd3VVh1VzQ0b1VhT1BwdDZ5X0lzYk45STZqenR1dV9MakdIM1lDeVl1RlB2ZzFsYXJBeTdMZkc3Wkd0Q0FpdUpjXzRpOXZtcGdSbVpvVkpEVHZjaFFaX3NhSFZSNUJaRnV6ZTFVSzl5eWJiVzZRelZOWHM0NkpjVEk0YXhMd0JVNWZIbjM0Y25JSm5mS3hOQ0liWFpzdWw4cEdsbmw2U29rX3lSZ3dyUm9qdks?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-12T22:41:10+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "The painful lessons for Russell at the \"bottom of the cycle\"",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQemxVTXp2cGlSeFliS1Zpam9rMEpOWVhVWkpaNlMxZ1pHeTVxR0FFWXRsYWw5MlNMTUVGVHBlTlJ6dlI1ejZhZGNDQ001ZTJncXgteUlpTGd6TFVmcS0wSjRuaWt3bldIeUo0d2g0VnRxTFo3MUxza01OSnBLNmg4aS1kc0x3RU9UOFRWRWtTRXVFSjVOY1BHaE53RzZ5dWE0bGsxag?oc=5",
           "source": "Motorsport.com",
@@ -149,17 +149,10 @@
           "kind": "Technical report"
         },
         {
-          "title": "Did Verstappen try to “benefit Antonelli” when he fought the Mercedes drivers?",
-          "url": "https://www.racefans.net/2026/12/09/did-verstappen-try-to-benefit-antonelli-when-he-fought-the-mercedes-drivers/",
-          "source": "www.racefans.net",
-          "publishedAt": "2026-12-09T10:25:06+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Gary Anderson's verdict on Mercedes flip-flop wing",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVUNxdjVXZjc2LVdpRHZvVHN0VEpGSmZlSUpldF8weGtGakg1OU5TR2JRRVBBa2VIVTRLWFFPU2VPY1J5UFpYWS03NW1WZGZKRDdENXJ6SmFraUhqZGNFNjlaWWFhTjFRZzdRaUVmUmE1WDNDanpxZllra0lpR2hMQjlJREhQWW5IWkM4X2M1cWI0bk0?oc=5",
-          "source": "The Race",
-          "publishedAt": "2026-12-05T10:17:18+00:00",
+          "title": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
+          "url": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "source": "www.autosport.com",
+          "publishedAt": "2026-12-03T10:06:58+00:00",
           "kind": "Technical report"
         }
       ],
@@ -228,16 +221,16 @@
       "name": "Aston Martin",
       "stories": [
         {
+          "title": "What’s new in the Aston Martin Valkyrie evo update for 2027?",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNTlNa3lHTUJFUi15djhZTWR5S2w5RnJtc3ZtYnJuNzlYWVJGbzcta1BtLWt4dXZuTk5Ud0lxSWJ5WHZaODAzdWNWbUlONGRrOHNzZ0lVakUyc1VCdk9fQWtlYzJJNk14TFhXVC11R2tvY1VzTkNkbXhTRVBiZ201LUdEZHRCaHRtOWtWV3paX2ticE9SVEVSWXhlNnp3WlhrMHZ6WU9aM05xejg1ZWc?oc=5",
+          "source": "Motorsport.com",
+          "publishedAt": "2026-12-13T12:30:03+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition",
           "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
           "source": "for now",
-          "publishedAt": "2026-12-12T14:00:02+00:00",
-          "kind": "Technical report"
-        },
-        {
-          "title": "Why Lewis Hamilton isn't following Max Verstappen and Fernando Alonso in racing outside F1",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUlJjQ3dVRlpmNGw3eTRNYzc5ZG1wMHV2d1FrWTBieTYzRGhZenQ0R0J2NVo3aWt0eHp4VE94eUJBcnJjcURjeXY2V054U0daWFRRd3FONzFUYUlXODFMQUtCdlBlM1F2Ul8zTWJsb09KWkEtbmpuaXdLUEFlR2VXNUdwbXpfVEYyenExRklTOWRDNVNXaVprazNrM2JDWXN2dUpxU0ZsVjNFSU05X1g1aDZUdFRFOExuYmc?oc=5",
-          "source": "Motorsport.com",
           "publishedAt": "2026-12-12T14:00:02+00:00",
           "kind": "Technical report"
         },
@@ -253,13 +246,6 @@
           "url": "https://www.racefans.net/2026/12/10/aston-martin-confirms-appointment-of-wheatley-as-team-principal/",
           "source": "www.racefans.net",
           "publishedAt": "2026-12-10T17:05:30+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Official: Aston Martin announces Jonathan Wheatley as new F1 team principal",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVXQzTm5DcWVxcXVzWW10YnVSQ05Bd2YwN1JXNXpWc0psUUg1ODd6dFg5d3hoYjZLV0ZOZ1pYdUZ3aDV5M1R4ZVdaVXRaS1I5YnpGUFV5c21aVF9Fb01DN0pHRVpuM2Z5QUdEMDE3UmNhODRwYV8wcmhESmNmTlNubW9TQ04yT0VVV3hIYk50eVN4bVAxNjhsUUV0RjFfR2ZWdjRMNTQ0MVRLWmcyRG15MjZqV2x1emp2dEJLUnZUZmFNWThCXzVicW1SVTJjbGwzS1ptQVl2RGpuNUJKUmgzUzdSUFh4MjlpQUxwMWFwcnliMjBnTmdERC1zb0pWcld1bXpGNDJwZjhjT1BuamkzX3R3?oc=5",
-          "source": "Motorsport.com",
-          "publishedAt": "2026-12-10T16:55:48+00:00",
           "kind": "Team news"
         }
       ],
@@ -312,13 +298,6 @@
       "name": "Williams",
       "stories": [
         {
-          "title": "‘Not ideal’ – Alex Albon reflects on ‘unfortunate’ collision with Oscar Piastri that put him out of Canadian Grand Prix",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcnJzRUpkX2Jnb0RKX1g3czRNX1NfNllXdWc3TndCSUpqRjM4Q3l6cGRoZlV0d1JKeDRoa0QyZGpJQm1Qa2JMYkUxbW1lOUtWbHlMNGpPMWJYU0VVbmp0Yk1VWTN1QUNzUzJMaW1MRUtZZVRFSFlmMlFHV0RvWGlhdXdDMFFJOHA3WlJZV1NtYXZxUlh3MmpSaExyS1Z5YU9JTmwyR1VvLTF6ZENiRmpWYUZTUG1WY2t4aWxPUmNsbW40cWhNRENMbFNjOEFLU1psUnNBeXM1QkhxSF9sQzVWdWlSM21iQ1dSRzhuUVBtNzlkZEJxbVgzM3htVEk?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-11T08:24:54+00:00",
-          "kind": "Team news"
-        },
-        {
           "title": "The highs and lows of Williams’ season",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQlVYX1F0Yjc2VmFJV2V3U3JVbmcycHpyUHF6RUdDVUNLTlJZdkp1YWdQaDJmLTJ5eHlaMWpBSGJENnFKdXdmWnFfaVBsN2FRVHdCNFNSVzY3UHA3S1hfVU1uUjNUTjhWWVljZXdHUXFkRHV3SmMzSmNUMlN2YTlLU1hsNjNqeEtETUlrVmlTYmEwa2I0SlprUTJzb0dqckdSRVJEckRfSE1HQjFzeHppa2dtYmVBRFA1di0xS0FGVTJjbElQUWxhTmNEelY0N3czZGttZDhpaUxrNW5SaUI2OVV2N05OeEI3aUg4bFhkOGZoamFuMnNidlp3?oc=5",
           "source": "Formula 1",
@@ -330,6 +309,13 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc2xqdUlIZ2xxT2VobjZsYnhpVkhoUmlVM25UT01GU2JuT3Q3WnhXSmUzWDYwRWhQRFp0cGI2c3M4WTZ3UUFSanNlZVlmY0x5LTRXTFJoYVdjeUFFajV1ejlIelFPTEFOY2FKa0QzMWM3ZjlVY3JNa1ZLNUlVZF9MMURmRXFkdFNlMjRBWGloNEw3SkxLalR4LXM5Ql81T3hiZ3EydVJFektQZkhHNDlET052NFpRVl9LZG1HaA?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-12-06T15:53:00+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Paul Williams: A car in Q2 the aim for Williams in Abu Dhabi",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLWt3cEljZFUxSTAwUURYdVc0UW1pUks3dDdVajNiWUhSTFZWdzJlLWJzMlFKSlQxbDU2Z25YTXBjQ1BYSHppOHNNX19XTkhhOHVYQXdkVXUxMnItRjJYbHRJYkdqdTRpVzlCZVR3M2VjRFJZeWFraXU0dGx0dFU4Z2NUMVA2V3FDTTF2akR0VW5ZejZoZl9GNkhNUGxWa0pPOTNjajlHVFNWTXFvSzNZNkItWQ?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-04T16:11:00+00:00",
           "kind": "Team news"
         }
       ],
@@ -390,7 +376,7 @@
         },
         {
           "title": "Haas’s 2027 upside-down rear wing prototype worked so well it made an early race debut",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZlhxV00zTm9uYkUxYkhGQjE3QlB5QU5KUkticlE3WEF3SFB0QjhzcGVfLWU5eVcxZmpXcVpIdkhWZEJBRGs3S0d6QmFlTXpseXJIOEk1ajMwQWg5WUdtVGl6MjB2UlRsU2FvMURfZzViZ0FWLUpGY3NzZlgwcll0R0Y5NnM1eXJCYzdGSDgyZ2d6dFhFdUdEWS1jX3A1M2pER3pVWkp1ZmFYLXYxVjFWY3JsSHlpNzRVb1V2dHBXdWhoSm1mUVEzZWdoN1BkQ3dfSm16eUVWZmlMRGh6LVp3YTFaT1ppdUN2ZEdDLXBCUF9HcFRwYlZfU0htZWotMGdPME43UGFjSXVGb1k?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcFluT3otMW1kdmhHUF96NklfVjlUdzlVUTZUMk5tM1lRQm5FQ0w4THlHRkJVdVJVUnpubmxPczdGa24tMzNyS012OV85MW83S1d1eC1iNTZKcnNKdVRCYmJYSUFxTV9DSEhGTUJaMWJXR3llMF84UlBFb1NMZXBQWWRYbDJqNkdnUXV3bTF1a01nQ3VONjNZaHp3?oc=5",
           "source": "Motorsport.com",
           "publishedAt": "2026-12-12T17:01:31+00:00",
           "kind": "Technical report"
