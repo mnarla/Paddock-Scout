@@ -1,11 +1,39 @@
 {
-  "updatedAt": "2026-12-12T08:18:02.869033+00:00",
-  "newsUpdatedAt": "2026-12-12T08:18:02.869033+00:00",
+  "updatedAt": "2026-12-13T00:18:51.174215+00:00",
+  "newsUpdatedAt": "2026-12-13T00:18:51.174215+00:00",
   "race": "Abu Dhabi Grand Prix",
   "teams": [
     {
       "name": "Red Bull Racing",
       "stories": [
+        {
+          "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition",
+          "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "source": "for now",
+          "publishedAt": "2026-12-12T14:00:02+00:00",
+          "kind": "Technical report"
+        },
+        {
+          "title": "Why Lewis Hamilton isn't following Max Verstappen and Fernando Alonso in racing outside F1",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUlJjQ3dVRlpmNGw3eTRNYzc5ZG1wMHV2d1FrWTBieTYzRGhZenQ0R0J2NVo3aWt0eHp4VE94eUJBcnJjcURjeXY2V054U0daWFRRd3FONzFUYUlXODFMQUtCdlBlM1F2Ul8zTWJsb09KWkEtbmpuaXdLUEFlR2VXNUdwbXpfVEYyenExRklTOWRDNVNXaVprazNrM2JDWXN2dUpxU0ZsVjNFSU05X1g1aDZUdFRFOExuYmc?oc=5",
+          "source": "Motorsport.com",
+          "publishedAt": "2026-12-12T14:00:02+00:00",
+          "kind": "Technical report"
+        },
+        {
+          "title": "McLaren questions stewards’ decision not to penalise Hadjar after Norris petition defeat",
+          "url": "https://www.racefans.net/2026/12/12/mclaren-questions-stewards-decision-not-to-penalise-hadjar-after-norris-petition-defeat/",
+          "source": "www.racefans.net",
+          "publishedAt": "2026-12-12T11:15:40+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
+          "url": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "source": "www.autosport.com",
+          "publishedAt": "2026-12-12T09:03:53+00:00",
+          "kind": "Team news"
+        },
         {
           "title": "Ricciardo ‘grateful’ Red Bull made F1 exit decision for him",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNy1MS2RQbHE2cmdBdWw4a2E1SngyOG9pX1NJaGYyOU82bXBFQ0t5SjdhLXVza3BhOEp0TUhxTFN6cWFPQ0lxeHdmRm9vM0w0RG5UTU1CMi1OVHJfMzIyQUdyOHQwMWdWV2RUYVRwQVhrVUtTcHhvTXRqNUh6YmExeEtXVDdFa0NNeGZoZHdiU2VDaEdFdF90WVZQeUhGdVo0alpsVEo4VFBJVk95RnBhSGJ6RmI1cE9aeG5PYUtwb0swUzhJb2FQYWhlSk5qbTNkYmdVU1hLRHY?oc=5",
@@ -14,38 +42,10 @@
           "kind": "Team news"
         },
         {
-          "title": "Red Bull hire Gwen Lagrue from Mercedes to lead Junior Programme in 2027",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM0syT0dQcXQ3a05JYWNlQTJCWUNYUG0tTDlLcVhtLU5GcE9aMjFnV0Q2YkNFTzUyRFNfUkRaUGhvb2tlTmtmRDA0S0tSYUJKUG5zaGZRTlVKVWplZmtOLTVTSG0xM2ktNFJCYmRzVjI5OU91M1Q4cGkxQkVvaEF6U0dXWE9KTmpCLTBBczB1bVlJMmtjbDRjNmNHN3V6bnIybEFkYWtyekVOMkxBXzhOUS1qeE5TM2JFNHNDeVEzWlE0UXR1TGVQMnlid3A?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-11T06:06:24+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Verstappen has now won as many grands prix as the first seven world champions combined",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZUxQTEtyWEhRNXNKeFd3YUhpV256VWxPT2Jpcjg0UWVQTTdDbkI3b1A2WTFRZkxyaHVPRkVLbkdPQUlCb3hqbTdlSS1zcGZvRFppdVhfWWtQSlBIUi1PRVBBeGJUU045ME8xNDhRbzBHazhkNlo3bm1NT3FjM0dhaERmdnROLUlyaGJ6S3BoWkdtLWtsclVrUTVTeUhQdTY5c3RhMkNSamltbk9tRnlIRVdkcjB4VDdiZ1prNXFtd20?oc=5",
-          "source": "RaceFans",
-          "publishedAt": "2026-12-10T07:15:27+00:00",
-          "kind": "Team news"
-        },
-        {
           "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
           "url": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
           "source": "www.autosport.com",
           "publishedAt": "2026-12-08T14:36:48+00:00",
-          "kind": "Technical report"
-        },
-        {
-          "title": "Hadjar “felt I was slowing down the team today” after falling from pole to eighth",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFpzTEQ5V0swNzA3b21zSk9MU1VjQTlQM0dRTkpVREZDN215dkR6QjhkdmMtUkM0eG1PZWJYS3h4Yko0ZkZXSnNJNWhraHlIM21RVEoyZUxSZTFmNW80M2otaXBWNlRFZ0xmeTdYN2xsOHFTZnNLZDh3eEstWVFyeDRnWGNXaTBTWmE3ZFBEWDdmcjZfOVdXTE5kWm1vOFhyU0dpZzhVX0hIMGpBdnRJbkVVMjRIM1U?oc=5",
-          "source": "RaceFans",
-          "publishedAt": "2026-12-06T16:14:49+00:00",
-          "kind": "Technical report"
-        },
-        {
-          "title": "'I'm for sure going to miss him' – Verstappen reflects on final race with Red Bull race engineer Lambiase",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQmdJdFc1U1phSUR4MFNsQnEzbEtwdG1KT1VmRkhOZVBoaWJzQTFpTFBwMGtzRHVYMGJJZkVqWm1kY0FyaHBfN3dyRHdCdnFxMjdvSzlPanI5SzBXN1BxaG16a25WMnJFZkp4OG16amRhbkgxNkVkVFJtSG4wbWhwbTBkUHBRUGpPd05VdmMxc2tuX2NjSS1HaHVBNFZBWDJOcmRmZy13bVVWVVp6QVh0SHJCamJkMjBHX1BXNU1JZjBISFdQTVdoNUJabThjYUh6UkJ0dG9RdWxGRzM1a3E1MHhOWWFEQ3JDY2c?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-03T13:25:00+00:00",
           "kind": "Technical report"
         }
       ],
@@ -65,24 +65,38 @@
       "name": "Ferrari",
       "stories": [
         {
+          "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition",
+          "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "source": "for now",
+          "publishedAt": "2026-12-12T14:00:02+00:00",
+          "kind": "Technical report"
+        },
+        {
+          "title": "Why Lewis Hamilton isn't following Max Verstappen and Fernando Alonso in racing outside F1",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUlJjQ3dVRlpmNGw3eTRNYzc5ZG1wMHV2d1FrWTBieTYzRGhZenQ0R0J2NVo3aWt0eHp4VE94eUJBcnJjcURjeXY2V054U0daWFRRd3FONzFUYUlXODFMQUtCdlBlM1F2Ul8zTWJsb09KWkEtbmpuaXdLUEFlR2VXNUdwbXpfVEYyenExRklTOWRDNVNXaVprazNrM2JDWXN2dUpxU0ZsVjNFSU05X1g1aDZUdFRFOExuYmc?oc=5",
+          "source": "Motorsport.com",
+          "publishedAt": "2026-12-12T14:00:02+00:00",
+          "kind": "Technical report"
+        },
+        {
+          "title": "“Enzo Ferrari – The Photographic Biography 1898-1988” by Doug Nye reviewed",
+          "url": "https://www.racefans.net/2026/12/12/enzo-ferrari-the-photographic-biography-by-doug-nye-reviewed/",
+          "source": "www.racefans.net",
+          "publishedAt": "2026-12-12T07:15:42+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Scuderia Ferrari Charles Leclerc 2026 Monaco GP 1:5 Looksmart Model Helmet",
+          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNVmVkaGp0LUFQSk1TOTVqaTBhYkVERWQ0dXpJZWg0aHdXYVZNT1c4MWF5NTU5ZFo5NGhvQmxZNF9nbk1TVzQ5OHpuMjMySVBqSDJiOFU5NE1qWW1WelNULWlVQUhhWXQ3T2UydDhQM010R3YzM1pQSXlLOHRkU2NWem5MeWtDMjhRVW0wMmZyMk8xRjlpcHlmNTN6WUJVc3NocnFsa0czeUxxaTdpbzZKQ2FxNDBxTUNMdGMzRG54LUdjWVlpOWtIcjliRjFRSkNVX2Zra3NhemhNamUwNTZUSDdWb0FMajZBa016RmhpUEQtcDBFVDAtWGt6dTZOaGtFWm02YWN2d293eGRiVGY2WHhDZ3JZVm1FVnJIbm9jTGpEOWVOY3BZWDZMUDNqM2FtTlNzVEwxLTZnUVlGcVFnTVp3eWxlOHRQa1VsYkczNA?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-12T04:58:32+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Hamilton wants more power for 2027, but Ferrari needs more of everything to win titles",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb1Y0aU4zdjQ0NWZQdG8zX1FZTlloc2tzRTRSOEdKWkZhY050YWFGVTJYbjlPdUpxeEt1aTVJSGpfOTV0Si1zSGdOOUE0R1dQTXFpV2MzV0FGbjVndDAxZm8ySlliZnBsSGFjMmJFdkpiQW1LMnFwYWlRbjVfVy0xZDYtLVE5aW83YzdhWXJMdks2ZFltc1dMTy1PdE8zYllHNzBUeGFMLXNQNkt5ZWN0dUFVZ3dqdzNGSFk1Q1lYT1k5YnozT1UyVQ?oc=5",
           "source": "Autosport",
           "publishedAt": "2026-12-11T14:05:41+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Featured Comment: Hamilton focused attention where it belongs in row with Musk",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeTZPNkNQYzh2SmNQdHdObGJOMnJiOU9nakNvLWRpZHotVEp5VTZXcGhqNUlSOEJsVFlOOTlWWjhIcXVlVEk2c1NRc2Qtbk5udHl1cWVxQm11aHpRUkZ3dXhCZ1FpSjN2TWxtTURxRGRxLXU3MnZ4VTZJdThsWlFxczBtVGxNZGtJbkdJVTgxcGhuanlrYmFyY2J6WnFEc3AwbW1NcHFiTUViNHZSX1hfSkxKZE0?oc=5",
-          "source": "RaceFans",
-          "publishedAt": "2026-12-10T13:27:41+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "\"Quite obvious\" where Ferrari must improve for F1 2027",
-          "url": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-          "source": "Vasseur",
-          "publishedAt": "2026-12-10T09:13:34+00:00",
           "kind": "Team news"
         },
         {
@@ -128,13 +142,6 @@
           "kind": "Technical report"
         },
         {
-          "title": "Red Bull hire Gwen Lagrue from Mercedes to lead Junior Programme in 2027",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM0syT0dQcXQ3a05JYWNlQTJCWUNYUG0tTDlLcVhtLU5GcE9aMjFnV0Q2YkNFTzUyRFNfUkRaUGhvb2tlTmtmRDA0S0tSYUJKUG5zaGZRTlVKVWplZmtOLTVTSG0xM2ktNFJCYmRzVjI5OU91M1Q4cGkxQkVvaEF6U0dXWE9KTmpCLTBBczB1bVlJMmtjbDRjNmNHN3V6bnIybEFkYWtyekVOMkxBXzhOUS1qeE5TM2JFNHNDeVEzWlE0UXR1TGVQMnlid3A?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-11T06:06:24+00:00",
-          "kind": "Team news"
-        },
-        {
           "title": "Why Mercedes tested their own ‘Macarena’ wing in Abu Dhabi",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTm9PM0JiYU9od21ZWlMtcEc3RUU4alJ5MG12bkoxQXVvUmVQQ09TUVdNY1drVmtlZkJvYXpWaW1OYi0wTGhNWFFHdWoyM1RiTnF2OGxDUzE1cVFJRFU2NWhmMkpPdllJdWRfRHl2Z0d4US1rU180ZHF6YnpkaUN2YjRYdXhxMy1zX2ZaaFNKejVCWWZsU1pLTVpxdm1POUdfLXBOZzZZT3BqbHRmYWpKc29xV0xyOEpCWlM0YzdyQVlMT3hfcnA5blhWd0dDa1BiOUVDWWZQOGk2NFQ0S1ZtV0dTd29KRmw3M0E?oc=5",
           "source": "Formula 1",
@@ -142,10 +149,17 @@
           "kind": "Technical report"
         },
         {
-          "title": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
-          "url": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-          "source": "www.autosport.com",
-          "publishedAt": "2026-12-03T10:06:58+00:00",
+          "title": "Did Verstappen try to “benefit Antonelli” when he fought the Mercedes drivers?",
+          "url": "https://www.racefans.net/2026/12/09/did-verstappen-try-to-benefit-antonelli-when-he-fought-the-mercedes-drivers/",
+          "source": "www.racefans.net",
+          "publishedAt": "2026-12-09T10:25:06+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Gary Anderson's verdict on Mercedes flip-flop wing",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVUNxdjVXZjc2LVdpRHZvVHN0VEpGSmZlSUpldF8weGtGakg1OU5TR2JRRVBBa2VIVTRLWFFPU2VPY1J5UFpYWS03NW1WZGZKRDdENXJ6SmFraUhqZGNFNjlaWWFhTjFRZzdRaUVmUmE1WDNDanpxZllra0lpR2hMQjlJREhQWW5IWkM4X2M1cWI0bk0?oc=5",
+          "source": "The Race",
+          "publishedAt": "2026-12-05T10:17:18+00:00",
           "kind": "Technical report"
         }
       ],
@@ -165,24 +179,24 @@
       "name": "McLaren",
       "stories": [
         {
-          "title": "McLaren sells future 2027 F1 car at auction for over $9m",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZUpIV2VNeVNRSVZBNUJBejB3cXJVRENJeHJKcFZOSXVrSlk3R3JXR3B2b3ltZEF3aDJUSVBtY3htQzZUbms2d3g1dDRNT19uYnRsanhFQlBGUzhmVWZZWVlpVzA0Qkxtc0E5VEhjVmE5ZTFxNTAzTlJFQ2ZuMzIyQU5GNkVHLXZ0MEhsMkwwS2FlN1VKNzRrd1d5MzBlbjRmSGJHUlBXeEk2T0gweGpxeTJuMEMzeG1TNEZHY2RMblV6Uk45dzlKY0hfVjlRN0phUjRDOGIwaFRpdlI5Z2k2Y3dkVlo4U2V0cXlkTXhR?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-11T16:46:00+00:00",
+          "title": "McLaren raises two questions in response to right of review rejection",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORWVyZVNDLTRXdWxCLUtZenhuU3dfYTc0dktiN1hCbll3ZnVUT1kyRHNINjVfNndYOGx4NVVuZEpWOHJ5dk1ZMm4wR1ByalBXcUFvQXdub1NvNE90OVBGdk9JNEZ1WjBBRUZWeWZabHl6U2RhWXZNaGtjZEdOcW5TTXhaWkhBZGhJQ1BwVmFFV1IxaVd2anhTVTAtWjNjVWZnbWRzTg?oc=5",
+          "source": "Motorsport.com",
+          "publishedAt": "2026-12-12T19:06:48+00:00",
           "kind": "Team news"
         },
         {
-          "title": "Norris has been a great Champion – and surely will be again",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOajJnYVI2WUJXVnZWaDByVWZSU3VhTGU3SlZHVzJ0ZDkxY2xJSV9FWV9zbll6ekkydTJTS3Y2RHg3NEQzdHYtOHpibE80OS0wLTU2STVQbGpfVWtSSmdMd1pYT2VySmVNdVRjSGtlMDhxMURWdms0M1BOT2RyYU02WTJWYk9sNnEzZDBDRU9fR0xYaGRxdWF4QjREaHgxR2xSUDlTWVRyUTRkdkJKblMyWGVRMDJDMFBDRWxlcmZsVnVlTUFUTXhneUp3ZHM?oc=5",
-          "source": "Formula 1",
-          "publishedAt": "2026-12-11T11:40:43+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
-          "url": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "title": "McLaren questions consistency in response to rejected right of review",
+          "url": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
           "source": "www.autosport.com",
-          "publishedAt": "2026-12-11T09:31:08+00:00",
+          "publishedAt": "2026-12-12T11:40:02+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "McLaren questions stewards’ decision not to penalise Hadjar after Norris petition defeat",
+          "url": "https://www.racefans.net/2026/12/12/mclaren-questions-stewards-decision-not-to-penalise-hadjar-after-norris-petition-defeat/",
+          "source": "www.racefans.net",
+          "publishedAt": "2026-12-12T11:15:40+00:00",
           "kind": "Team news"
         },
         {
@@ -214,6 +228,20 @@
       "name": "Aston Martin",
       "stories": [
         {
+          "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition",
+          "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "source": "for now",
+          "publishedAt": "2026-12-12T14:00:02+00:00",
+          "kind": "Technical report"
+        },
+        {
+          "title": "Why Lewis Hamilton isn't following Max Verstappen and Fernando Alonso in racing outside F1",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUlJjQ3dVRlpmNGw3eTRNYzc5ZG1wMHV2d1FrWTBieTYzRGhZenQ0R0J2NVo3aWt0eHp4VE94eUJBcnJjcURjeXY2V054U0daWFRRd3FONzFUYUlXODFMQUtCdlBlM1F2Ul8zTWJsb09KWkEtbmpuaXdLUEFlR2VXNUdwbXpfVEYyenExRklTOWRDNVNXaVprazNrM2JDWXN2dUpxU0ZsVjNFSU05X1g1aDZUdFRFOExuYmc?oc=5",
+          "source": "Motorsport.com",
+          "publishedAt": "2026-12-12T14:00:02+00:00",
+          "kind": "Technical report"
+        },
+        {
           "title": "The one thing that is even more important for Aston Martin and Stroll than a new team principal",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdjN1NGpLWWhDcHZYaG9vanZReWRuNExQWHVEbHlTVWRreXlzZmdiYW5QY3I3VGlpak9ZMHZFY3daR3dEOW9YOGVVSG81TGlYOUtITUQybjB2cnRxWVZpNXhJUmx6ejVGbVFuUGVtNzltcVJYU0VuRHY1bE5VTUkyZ09UZ1lCaEVVc2V4RTJ2ZG9RVGVUcFBSQVRjd2l6Z0JYMkc0MFYxQURZZ25YUm9XZlVfV0NHc3dqN0hiVkNUZ09lOURCSTA2S1d5cW43NGpERWU3NEFR?oc=5",
           "source": "Autosport",
@@ -222,8 +250,8 @@
         },
         {
           "title": "Aston Martin confirms appointment of Wheatley as team principal",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0FKdWJDUGN4cGswTnI0TWJtU3hTM2l4RnJHZkhQUkNjTTllXzZVRFV0Z3lKZmxPQ3VGcWdURlNRVmVMYm5lSnllYVRNeGg0cWpoUWxZV05YUjBhQWVJdEtUV0ZkTVNSTHBiUGZFanpFTy1lZEhSLWVMS1JoTDRGc3ZMZTBPR3Mzb21CSzVzTWMzNFNrWV93bVBleHBuVDhkUWc?oc=5",
-          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/12/10/aston-martin-confirms-appointment-of-wheatley-as-team-principal/",
+          "source": "www.racefans.net",
           "publishedAt": "2026-12-10T17:05:30+00:00",
           "kind": "Team news"
         },
@@ -354,11 +382,18 @@
       "name": "Haas F1 Team",
       "stories": [
         {
-          "title": "Super Formula star makes F2 move after Haas F1 tests",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWUzdUM1MnZTVnVVMzliQ2t2SFBxSFVEVkJGMmI4VzMtM3JheFJVVGVoVndhSElHOUx5QU5yd1JVZ1ZYd2NnRWtrUnZwd1pZNHZlbmtDYzhxc0VFWWJ0MG9tNWtZY05CNW9KZlpsMmpyOHE4a2tHbkY4dVprZXBKMzJxbE1GZ21zS3JBbE9CcDl6dw?oc=5",
-          "source": "The Race",
-          "publishedAt": "2026-12-08T10:12:50+00:00",
-          "kind": "Team news"
+          "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
+          "url": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "source": "www.autosport.com",
+          "publishedAt": "2026-12-12T17:04:09+00:00",
+          "kind": "Technical report"
+        },
+        {
+          "title": "Haas’s 2027 upside-down rear wing prototype worked so well it made an early race debut",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZlhxV00zTm9uYkUxYkhGQjE3QlB5QU5KUkticlE3WEF3SFB0QjhzcGVfLWU5eVcxZmpXcVpIdkhWZEJBRGs3S0d6QmFlTXpseXJIOEk1ajMwQWg5WUdtVGl6MjB2UlRsU2FvMURfZzViZ0FWLUpGY3NzZlgwcll0R0Y5NnM1eXJCYzdGSDgyZ2d6dFhFdUdEWS1jX3A1M2pER3pVWkp1ZmFYLXYxVjFWY3JsSHlpNzRVb1V2dHBXdWhoSm1mUVEzZWdoN1BkQ3dfSm16eUVWZmlMRGh6LVp3YTFaT1ppdUN2ZEdDLXBCUF9HcFRwYlZfU0htZWotMGdPME43UGFjSXVGb1k?oc=5",
+          "source": "Motorsport.com",
+          "publishedAt": "2026-12-12T17:01:31+00:00",
+          "kind": "Technical report"
         },
         {
           "title": "‘No better way to finish the season’ – Komatsu praises Haas for beating Audi to teams’ P7 in Abu Dhabi",
@@ -372,6 +407,13 @@
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNzJDUV9CM3VzcUpJQkpZVmVuUWZNWUF3V3k0Z09WSGsteGNIbWNFVHpxRmFpT3A2b01kR1pLQXFqdUxhanUzZ3NZNFhwRTdabUQ3dkdGNVI4MGI1ekE0ZVc3S2VhVWQwbWhCSjh5eldPcTJfa3lqQ3RRY0JHOFhPQ2VNaWRHZjlfYnliRkNjQmtHZVkxYUlDb0YybGx6YUduSFJQVXZQSS1JYUdldXdEVERzdWp4OHBOc3lJdDFSeVNiNFdNNF9yRk1TTkc2OGZmQ2VHTEJ4ZVJqVzV4b2ZMV290M2kzLWRSUm04?oc=5",
           "source": "Formula 1",
           "publishedAt": "2026-12-06T17:33:00+00:00",
+          "kind": "Team news"
+        },
+        {
+          "title": "Bearman assesses Haas’ chances in P7 battle with Audi",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2t5cGdrRkhPMG5MZmhQcTZDb2d1QzZCX3djM25LdDBkc21oWFNfV3RnZkIyQllCU3VZbXBJby1lYS1mQmtxMjd0d0FGd1VxVEJRRDJSN3NhbjFRWmJPdFozdHJPOEdxZ19yTlFOc1I5cTlQRldad0E4aU9meWxkQU9tQk9WVXdpTDBMT2ZwX1Q0bUdWQ0lGdU4tblhDUVFxNzZrT3JMTEk3bDNoNW5DcTZ2WFZCSUt2a0hoVHd4RlV5UWRm?oc=5",
+          "source": "Formula 1",
+          "publishedAt": "2026-12-06T11:15:00+00:00",
           "kind": "Team news"
         }
       ],
@@ -433,9 +475,16 @@
       "name": "Cadillac",
       "stories": [
         {
+          "title": "‘Not worth it’",
+          "url": "https://www.the-race.com/formula-1/not-worth-it-why-perezs-already-set-f1-exit-date/",
+          "source": "Why Perez’s already set F1 exit date",
+          "publishedAt": "2026-12-12T12:09:56+00:00",
+          "kind": "Team news"
+        },
+        {
           "title": "Cadillac F1 reserve role “wasn’t super-appetising” to Herta",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVDBQbE9fVGYtM3pIaG9SU2g5V09DWml0T0NvSjBjQ2JQbUh4NTFvZ1hDOFRydzI4WEc2T3ZOX0dPQTJoUUs0RXNsRDNDcWJVa2VxQ3pCcXFjcXBJZGpQeVFUWktjbWVRS2xvTldScU9hNWczbTNZQ2Fsb1BHSkg5QnE2YWFYVmJBSkk0QVE5cnJpRzly?oc=5",
-          "source": "RaceFans",
+          "url": "https://www.racefans.net/2026/12/11/cadillac-f1-reserve-role-wasnt-super-appetising-herta/",
+          "source": "www.racefans.net",
           "publishedAt": "2026-12-11T17:41:02+00:00",
           "kind": "Team news"
         },
@@ -444,13 +493,6 @@
           "url": "https://www.the-race.com/formula-1/why-herta-turned-down-2027-cadillac-f1-reserve-offer/",
           "source": "www.the-race.com",
           "publishedAt": "2026-12-11T15:15:35+00:00",
-          "kind": "Team news"
-        },
-        {
-          "title": "Perez to end F1 career in 2029: \"This is my last chapter\"",
-          "url": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-          "source": "www.autosport.com",
-          "publishedAt": "2026-12-10T13:00:02+00:00",
           "kind": "Team news"
         }
       ],
