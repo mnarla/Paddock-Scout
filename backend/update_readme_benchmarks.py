@@ -35,13 +35,23 @@ def generate_markdown_content(m: dict) -> str:
     winner_alpha_str = f"+{winner_alpha_pct:.1f}%" if winner_alpha_pct > 0 else (f"{winner_alpha_pct:.1f}%" if winner_alpha_pct < 0 else "Tied (0.0%)")
     brier_delta = m["model_brier"] - m["grid_brier"]
     brier_delta_str = f"{brier_delta:+.4f}"
+    standings_alpha = m["podium_pct"] - m["standings_podium_pct"]
+    standings_alpha_str = f"{standings_alpha:+.1f}%"
+    if m["top10_alpha_pct"] > 0:
+        top10_takeaway = f"outperforms the raw grid on Top-10 retention ({m['top10_pct']:.1f}% vs {m['grid_top10_pct']:.1f}%)"
+    elif m["top10_alpha_pct"] < 0:
+        top10_takeaway = f"slightly underperforms the raw grid on Top-10 retention ({m['top10_pct']:.1f}% vs {m['grid_top10_pct']:.1f}%)"
+    else:
+        top10_takeaway = f"matches the raw grid on Top-10 retention ({m['top10_pct']:.1f}% vs {m['grid_top10_pct']:.1f}%)"
+
+    brier_comparison = "outperforming" if m["model_brier"] < m["grid_brier"] else ("matching" if m["model_brier"] == m["grid_brier"] else "trailing")
 
     content = (
         f"<!-- START_BENCHMARKS -->\n"
         f"## 📊 Model Performance & 2026 Walk-Forward Benchmarks\n\n"
         f"Paddock Scout is evaluated using **walk-forward validation** across all {n_rounds} completed Grand Prix of the 2026 regulation season. At each round, the model strictly accesses data available prior to the race start (practice session telemetry, qualifying dominance gaps, and historical pace up to Round $R-1$), guaranteeing zero future data leakage.\n\n"
         f"### 2026 Season Evaluation ({n_rounds} Grand Prix / {total_classifications} Driver Classifications)\n\n"
-        f"| Metric | Paddock Scout | Starting Grid Baseline | Season Standings Baseline | Model Alpha ($\\\\Delta$) |\n"
+        f"| Metric | Paddock Scout | Starting Grid Baseline | Season Standings Baseline | Model Alpha ($\\Delta$) |\n"
         f"| :--- | :---: | :---: | :---: | :---: |\n"
         f"| **Podium Hit Rate (Top-3)** | **{m['podium_pct']:.1f}%** ({m['podium_hits']} / {m['total_podium_slots']}) | {m['grid_podium_pct']:.1f}% ({m['grid_podium_hits']} / {m['total_podium_slots']}) | {m['standings_podium_pct']:.1f}% ({m['standings_podium_hits']} / {m['total_podium_slots']}) | **{podium_alpha_sign}{m['podium_alpha_pct']:.1f}%** 🏆 |\n"
         f"| **Points Finishers (Top-10)** | **{m['top10_pct']:.1f}%** ({m['top10_hits']} / {m['total_top10_slots']}) | {m['grid_top10_pct']:.1f}% ({m['grid_top10_hits']} / {m['total_top10_slots']}) | {m['standings_top10_pct']:.1f}% ({m['standings_top10_hits']} / {m['total_top10_slots']}) | **{top10_alpha_sign}{m['top10_alpha_pct']:.1f}%** |\n"
@@ -49,9 +59,9 @@ def generate_markdown_content(m: dict) -> str:
         f"| **Brier Score (Podium)** *(lower = better)* | **{m['model_brier']:.4f}** | {m['grid_brier']:.4f} | {m['standings_brier']:.4f} | **{brier_delta_str}** 🎯 |\n\n"
         f"### Key Analytical Takeaways\n"
         f"* **Generating Podium \"Alpha\" ({podium_alpha_sign}{m['podium_alpha_pct']:.1f}%)**: In modern Formula 1, starting grid position is notoriously hard to beat due to aerodynamic wake (\"dirty air\"). By blending multi-session practice pace (`FP1`–`FP3`) with qualifying gap dominance and car ranking, Paddock Scout generated positive predictive alpha over the starting grid, correctly identifying **{m['podium_hits'] - m['grid_podium_hits']} podium finishers** who started outside the top 3.\n"
-        f"* **Points Finishers Trade-Off ({top10_alpha_sign}{m['top10_alpha_pct']:.1f}%)**: The model slightly underperforms the raw grid on Top-10 retention ({m['top10_pct']:.1f}% vs {m['grid_top10_pct']:.1f}%). This reflects an architectural trade-off: the model actively rewards high race-pace recovery drives for front-running cars qualifying out of position rather than passively trusting a mid-pack starting slot—an area targeted for future feature regularization.\n"
-        f"* **Championship Standings vs. Live Form (+{m['podium_pct'] - m['standings_podium_pct']:.1f}%)**: Simply picking the top drivers from the championship standings yielded a {m['standings_podium_pct']:.1f}% podium rate. The model improved on this by +{m['podium_pct'] - m['standings_podium_pct']:.1f}%, accurately capturing shifting intra-season momentum and circuit suitability.\n"
-        f"* **Probabilistic Calibration**: Achieved a Brier score of **{m['model_brier']:.4f}** (outperforming the raw grid baseline of `{m['grid_brier']:.4f}`), confirming that the model's output probabilities reliably mirror true race frequencies rather than overconfident binary classifications.\n"
+        f"* **Points Finishers Trade-Off ({top10_alpha_sign}{m['top10_alpha_pct']:.1f}%)**: The model {top10_takeaway}. This reflects an architectural trade-off: the model actively rewards high race-pace recovery drives for front-running cars qualifying out of position rather than passively trusting a mid-pack starting slot—an area targeted for future feature regularization.\n"
+        f"* **Championship Standings vs. Live Form ({standings_alpha_str})**: Simply picking the top drivers from the championship standings yielded a {m['standings_podium_pct']:.1f}% podium rate. The model improved on this by {standings_alpha_str}, accurately capturing shifting intra-season momentum and circuit suitability.\n"
+        f"* **Probabilistic Calibration**: Achieved a Brier score of **{m['model_brier']:.4f}** ({brier_comparison} the raw grid baseline of `{m['grid_brier']:.4f}`), confirming that the model's output probabilities reliably mirror true race frequencies rather than overconfident binary classifications.\n"
         f"* **Accounting for the {m['dnf_pct']:.1f}% Attrition Ceiling**: In this 2026 dataset, **{m['dnf_pct']:.1f}% of race starts ended in retirement or mechanical failure ({m['total_dnfs']} DNFs across {m['total_starters']} driver entries, averaging {m['avg_dnfs_per_race']:.1f} per race)**. Uncontrollable stochastic events—such as Lewis Hamilton's Lap 6 terminal retirement in Spain after qualifying P4—create a natural variance ceiling for any pre-race model.\n\n"
         f"You can reproduce these benchmark numbers anytime by running:\n"
         f"```bash\n"
@@ -73,6 +83,7 @@ def export_benchmarks_json(m: dict) -> None:
         "top10Hits":        m["top10_hits"],
         "totalTop10Slots":  m["total_top10_slots"],
         "modelBrier":       round(m["model_brier"], 4),
+        "gridBrier":        round(m["grid_brier"], 4),
         "winnerPct":        round(m["winner_pct"], 1),
         "winnerHits":       m["winner_hits"],
         "podiumAlphaPct":   round(m["podium_alpha_pct"], 1),

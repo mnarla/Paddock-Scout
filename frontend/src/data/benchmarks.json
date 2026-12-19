@@ -6,7 +6,8 @@
   "top10Pct": 76.5,
   "top10Hits": 176,
   "totalTop10Slots": 230,
-  "modelBrier": 0.0874,
+  "modelBrier": 0.0875,
+  "gridBrier": 0.092,
   "winnerPct": 60.9,
   "winnerHits": 14,
   "podiumAlphaPct": 5.8
