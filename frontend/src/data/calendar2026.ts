@@ -32,21 +32,22 @@ export async function fetchNextRace(): Promise<RaceInfo> {
   return res.json();
 }
 
-// Initial fallback used before the /api/next-race endpoint returns
+// Initial fallback used before the /api/next-race endpoint returns (2026 season finale)
 export const NEXT_RACE: RaceInfo = {
-  round: 19,
-  name: "Mexico City Grand Prix",
-  short: "Mexico City",
-  country: "Mexico",
-  flag: "🇲🇽",
+  round: 23,
+  name: "Abu Dhabi Grand Prix",
+  short: "Yas Marina",
+  country: "United Arab Emirates",
+  location: "Yas Marina",
+  flag: "🇦🇪",
   trackType: "Permanent",
-  date: "2026-11-01",
+  date: "2026-12-06",
   isSprint: false,
   sessions: [
-    { name: "Practice 1", shortName: "FP1", utcTime: "2026-10-30T18:30:00Z" },
-    { name: "Practice 2", shortName: "FP2", utcTime: "2026-10-30T22:00:00Z" },
-    { name: "Practice 3", shortName: "FP3", utcTime: "2026-10-31T17:30:00Z" },
-    { name: "Qualifying", shortName: "Qualifying", utcTime: "2026-10-31T21:00:00Z" },
-    { name: "Race", shortName: "Grand Prix", utcTime: "2026-11-01T20:00:00Z" },
+    { name: "Practice 1", shortName: "FP1", utcTime: "2026-12-04T09:30:00Z" },
+    { name: "Practice 2", shortName: "FP2", utcTime: "2026-12-04T13:00:00Z" },
+    { name: "Practice 3", shortName: "FP3", utcTime: "2026-12-05T10:30:00Z" },
+    { name: "Qualifying", shortName: "Qualifying", utcTime: "2026-12-05T14:00:00Z" },
+    { name: "Race", shortName: "Grand Prix", utcTime: "2026-12-06T13:00:00Z" },
   ],
 };
