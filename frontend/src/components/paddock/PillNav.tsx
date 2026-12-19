@@ -32,7 +32,12 @@ export function PillNav({ activeTab, onSelectTab, race, calendar }: PillNavProps
   return (
     <header className="race-masthead">
       <div className="race-masthead__inner">
-        <button className="brand-lockup" type="button" onClick={handleBrandClick} title="Paddock Scout (Click to launch speed run!)">
+        <button
+          className="brand-lockup"
+          type="button"
+          onClick={handleBrandClick}
+          title="Paddock Scout (Click to launch speed run!)"
+        >
           <img
             src="/icon.png"
             alt="Paddock Scout Logo"
@@ -46,14 +51,24 @@ export function PillNav({ activeTab, onSelectTab, race, calendar }: PillNavProps
           </span>
         </button>
 
-        {countdown && !countdown.isComplete && (
-          <div className="session-clock" aria-label={`${countdown.sessionName} countdown`}>
-            <span className="status-beacon" aria-hidden="true" />
-            <span className="session-clock__label">{countdown.sessionName}</span>
+        {countdown && (
+          <div
+            className={`session-clock ${countdown.isComplete ? "session-clock--final" : ""}`}
+            aria-label={
+              countdown.isComplete ? "2026 season complete" : `${countdown.sessionName} countdown`
+            }
+          >
+            <span
+              className={`status-beacon ${countdown.isComplete ? "status-beacon--final" : ""}`}
+              aria-hidden="true"
+            />
+            <span className="session-clock__label">
+              {countdown.isComplete ? "2026 Season" : countdown.sessionName}
+            </span>
             <strong className="tabular">
-              {countdown.d > 0 ? `${countdown.d}D ` : ""}
-              {String(countdown.h).padStart(2, "0")}:{String(countdown.m).padStart(2, "0")}:
-              {String(countdown.s).padStart(2, "0")}
+              {countdown.isComplete
+                ? "COMPLETE"
+                : `${countdown.d > 0 ? `${countdown.d}D ` : ""}${String(countdown.h).padStart(2, "0")}:${String(countdown.m).padStart(2, "0")}:${String(countdown.s).padStart(2, "0")}`}
             </strong>
           </div>
         )}

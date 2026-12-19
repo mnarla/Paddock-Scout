@@ -19,13 +19,13 @@ export function ModelTrackRecordCard() {
               Model Track Record &amp; Validation
             </span>
             <span className="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-2 py-0.5">
-              <span className="h-1.5 w-1.5 bg-emerald-400 animate-pulse" />
+              <span className="h-1.5 w-1.5 bg-emerald-400" />
               2026 Walk-Forward Validated
             </span>
           </div>
           <p className="mt-1 text-[11px] leading-relaxed text-slate-400">
             Calibrated Random Forest ensemble evaluated strictly on completed 2026 Grand Prix rounds
-            ({nRounds} rounds run to date).
+            ({nRounds} completed rounds).
           </p>
         </div>
 

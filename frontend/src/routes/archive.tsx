@@ -56,13 +56,12 @@ export const Route = createFileRoute("/archive")({
       { title: "Paddock Scout · Archive" },
       {
         name: "description",
-        content:
-          "Season archive — cumulative championship points across the 2026 rounds run so far.",
+        content: "Season archive — cumulative championship points across the complete 2026 season.",
       },
       { property: "og:title", content: "Paddock Scout · Archive" },
       {
         property: "og:description",
-        content: "Cumulative driver points across the 2026 season to date.",
+        content: "Cumulative driver points across the complete 2026 season.",
       },
     ],
   }),

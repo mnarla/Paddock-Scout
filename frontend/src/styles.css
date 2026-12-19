@@ -317,6 +317,15 @@
   box-shadow: 0 0 0 3px rgba(225, 6, 0, 0.16);
   animation: live-blink 1.4s ease-in-out infinite;
 }
+.status-beacon--final {
+  background: #55e69c;
+  box-shadow: 0 0 0 3px rgba(85, 230, 156, 0.16);
+  animation: none;
+}
+.session-clock--final strong {
+  color: #55e69c;
+  letter-spacing: 0.08em;
+}
 
 .race-nav {
   justify-self: end;
@@ -1529,6 +1538,17 @@
   width: 5px;
   background: var(--f1-red);
 }
+.calendar-row.is-finale {
+  padding-left: 21px;
+  background: #101613;
+}
+.calendar-row.is-finale::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 5px;
+  background: #55e69c;
+}
 .calendar-row.is-complete {
   color: #b0b2ad;
 }
@@ -1545,6 +1565,9 @@
 }
 .calendar-feature {
   background: linear-gradient(135deg, rgba(225, 6, 0, 0.12), transparent 55%);
+}
+.calendar-feature--complete {
+  background: linear-gradient(135deg, rgba(0, 217, 107, 0.11), transparent 55%);
 }
 .calendar-intel {
   display: grid;

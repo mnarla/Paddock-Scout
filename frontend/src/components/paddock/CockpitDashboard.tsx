@@ -49,6 +49,7 @@ export function CockpitDashboard({
   const [activePanel, setActivePanel] = useState<"simulator" | "weights">("simulator");
   const [hotLapActive, setHotLapActive] = useState(false);
   const countdown = useSessionCountdown(race, calendar);
+  const seasonComplete = Boolean(countdown?.isComplete);
   const team = selectedDriver ? TEAMS[selectedDriver.team] : null;
   const teamColor = team?.color ?? "#e10600";
   const winPct = prediction?.p1 !== undefined ? prediction.p1 * 100 : null;
@@ -78,7 +79,8 @@ export function CockpitDashboard({
         </div>
         <div className="console-header__status">
           <span>
-            <i className="status-beacon" /> Model online
+            <i className={`status-beacon ${seasonComplete ? "status-beacon--final" : ""}`} />{" "}
+            {seasonComplete ? "2026 season final" : "Model online"}
           </span>
           <strong className="tabular">V6.0</strong>
         </div>
@@ -91,7 +93,7 @@ export function CockpitDashboard({
             <div>
               <dt>Round</dt>
               <dd>
-                {race.round}/{calendar?.length || 24}
+                {race.round}/{calendar?.length || 23}
               </dd>
             </div>
             <div>
@@ -104,19 +106,28 @@ export function CockpitDashboard({
             </div>
             <div>
               <dt>Model</dt>
-              <dd>Live</dd>
+              <dd>{seasonComplete ? "Final" : "Live"}</dd>
             </div>
           </dl>
-          {countdown && !countdown.isComplete && (
-            <div className="spine-session">
-              <span>Next session</span>
-              <strong>{countdown.sessionName}</strong>
-              <em className="tabular">
-                {countdown.d > 0 ? `${countdown.d}D ` : ""}
-                {String(countdown.h).padStart(2, "0")}:{String(countdown.m).padStart(2, "0")}
-              </em>
-            </div>
-          )}
+          {countdown &&
+            (seasonComplete ? (
+              <div className="spine-session spine-session--final">
+                <span>Season status</span>
+                <strong>Complete</strong>
+                <em className="tabular">
+                  {calendar?.length || 23}/{calendar?.length || 23} Rounds
+                </em>
+              </div>
+            ) : (
+              <div className="spine-session">
+                <span>Next session</span>
+                <strong>{countdown.sessionName}</strong>
+                <em className="tabular">
+                  {countdown.d > 0 ? `${countdown.d}D ` : ""}
+                  {String(countdown.h).padStart(2, "0")}:{String(countdown.m).padStart(2, "0")}
+                </em>
+              </div>
+            ))}
           <CircuitMap race={race} />
         </aside>
 
@@ -215,13 +226,21 @@ export function CockpitDashboard({
                   <div>
                     <span>Win / P1</span>
                     <strong className="tabular">
-                      {isPredicting ? "RUNNING MODEL" : winPct !== null ? `${winPct.toFixed(1)}%` : "—"}
+                      {isPredicting
+                        ? "RUNNING MODEL"
+                        : winPct !== null
+                          ? `${winPct.toFixed(1)}%`
+                          : "—"}
                     </strong>
                   </div>
                   <div>
                     <span>Top two</span>
                     <strong className="tabular">
-                      {isPredicting ? "RUNNING MODEL" : top2Pct !== null ? `${top2Pct.toFixed(1)}%` : "—"}
+                      {isPredicting
+                        ? "RUNNING MODEL"
+                        : top2Pct !== null
+                          ? `${top2Pct.toFixed(1)}%`
+                          : "—"}
                     </strong>
                   </div>
                   <div>
@@ -281,15 +300,16 @@ export function CockpitDashboard({
           ) : (
             <div className="driver-empty-state">
               <span className="driver-empty-state__line" aria-hidden="true" />
-              <p>Prediction channel idle</p>
+              <p>{seasonComplete ? "2026 season replay ready" : "Prediction channel idle"}</p>
               <h2>
                 Select a driver.
                 <br />
-                Run the race.
+                {seasonComplete ? "Replay the finale." : "Run the race."}
               </h2>
               <p className="driver-empty-state__copy">
-                Choose any driver from the championship order to calculate win, top-two, and podium
-                probabilities against the current race-weekend context.
+                {seasonComplete
+                  ? "Choose any driver from the final 2026 standings to replay win, top-two, and podium probabilities or test what-if scenarios against Abu Dhabi."
+                  : "Choose any driver from the championship order to calculate win, top-two, and podium probabilities against the current race-weekend context."}
               </p>
               <div className="quick-select">
                 {drivers.slice(0, 4).map((driver) => (
@@ -319,7 +339,13 @@ export function CockpitDashboard({
             title="Click for an F1 Hot Lap!"
             aria-label="Click for an F1 Hot Lap"
           >
-            <F1CarSide width={34} height={12} color="#55e69c" withSparks={hotLapActive} withSmoke={hotLapActive} />
+            <F1CarSide
+              width={34}
+              height={12}
+              color="#55e69c"
+              withSparks={hotLapActive}
+              withSmoke={hotLapActive}
+            />
             <span className="hotlap-badge">{hotLapActive ? "BOX BOX!" : "HOT LAP"}</span>
           </button>
         </div>
@@ -330,7 +356,8 @@ export function CockpitDashboard({
             </button>
           )}
           <Link to="/archive">
-            View model archive <ArrowUpRight aria-hidden="true" />
+            {seasonComplete ? "View 2026 season archive" : "View model archive"}{" "}
+            <ArrowUpRight aria-hidden="true" />
           </Link>
         </div>
 

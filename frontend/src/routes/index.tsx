@@ -7,6 +7,7 @@ import { TEAMS } from "@/data/teams";
 import { API_BASE_URL } from "@/lib/config";
 import type { Prediction } from "@/lib/prediction";
 import { useFeatureWeights } from "@/lib/useFeatureWeights";
+import { useSessionCountdown } from "@/lib/useCountdown";
 
 import { PillNav, type NavTab } from "@/components/paddock/PillNav";
 import { CockpitDashboard } from "@/components/paddock/CockpitDashboard";
@@ -193,6 +194,9 @@ function PaddockScoutCockpit() {
     return [race];
   }, [calendar, race]);
 
+  const countdown = useSessionCountdown(race, fullCalendar);
+  const isSeasonComplete = Boolean(countdown?.isComplete);
+
   return (
     <div className="race-page">
       <PillNav activeTab={navTab} onSelectTab={onNavSelect} race={race} calendar={fullCalendar} />
@@ -223,13 +227,19 @@ function PaddockScoutCockpit() {
               <div>
                 <h1 className="section-page__title">2026 FIA Formula 1 Calendar</h1>
                 <p className="section-page__meta">
-                  {fullCalendar.length} Championship Rounds · Next: Round {race.round} (
-                  {race.short.toUpperCase()})
+                  {fullCalendar.length} Championship Rounds ·{" "}
+                  {isSeasonComplete
+                    ? "Season Complete"
+                    : `Next: Round ${race.round} (${race.short.toUpperCase()})`}
                 </p>
               </div>
-              <div className="section-status section-status--live">
-                <span className="h-1.5 w-1.5 rounded-full bg-rose-500 animate-pulse" />
-                <span>Next: {race.name}</span>
+              <div
+                className={`section-status ${isSeasonComplete ? "section-status--confirmed" : "section-status--live"}`}
+              >
+                <span
+                  className={`h-1.5 w-1.5 rounded-full ${isSeasonComplete ? "bg-emerald-400" : "bg-rose-500 animate-pulse"}`}
+                />
+                <span>{isSeasonComplete ? "2026 Season Final" : `Next: ${race.name}`}</span>
               </div>
             </div>
 
@@ -238,13 +248,20 @@ function PaddockScoutCockpit() {
               <div className="calendar-column">
                 <div className="calendar-list telemetry-scrollbar">
                   {fullCalendar.map((r) => {
-                    const isNext = r.round === race.round;
-                    const isCompleted = r.round < race.round;
+                    const isNext = !isSeasonComplete && r.round === race.round;
+                    const isFinale = isSeasonComplete && r.round === race.round;
+                    const isCompleted = isSeasonComplete || r.round < race.round;
                     return (
                       <div
                         key={r.round}
                         className={`calendar-row ${
-                          isNext ? "is-next" : isCompleted ? "is-complete" : "is-upcoming"
+                          isNext
+                            ? "is-next"
+                            : isFinale
+                              ? "is-finale"
+                              : isCompleted
+                                ? "is-complete"
+                                : "is-upcoming"
                         }`}
                       >
                         <div className="flex items-center justify-between">
@@ -259,8 +276,12 @@ function PaddockScoutCockpit() {
                                   <span className="text-[9px] font-extrabold text-rose-400 uppercase tracking-wider bg-rose-500/20 px-1.5 py-0.5 rounded">
                                     Next Race
                                   </span>
+                                ) : isFinale ? (
+                                  <span className="text-[9px] font-bold text-emerald-400 uppercase tracking-wider bg-emerald-500/15 px-1.5 py-0.5 rounded">
+                                    Season Finale · Completed
+                                  </span>
                                 ) : isCompleted ? (
-                                  <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider bg-slate-800/80 px-1 py-0.5 rounded">
+                                  <span className="text-[9px] font-bold text-emerald-400/80 uppercase tracking-wider bg-emerald-500/10 px-1.5 py-0.5 rounded">
                                     Completed
                                   </span>
                                 ) : (
@@ -313,10 +334,14 @@ function PaddockScoutCockpit() {
 
               {/* Right: Next Grand Prix Details */}
               <div className="calendar-sidebar">
-                <div className="calendar-feature">
+                <div
+                  className={`calendar-feature ${isSeasonComplete ? "calendar-feature--complete" : ""}`}
+                >
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-[9px] font-extrabold uppercase tracking-widest text-rose-400">
-                      Upcoming Event
+                    <span
+                      className={`text-[9px] font-extrabold uppercase tracking-widest ${isSeasonComplete ? "text-emerald-400" : "text-rose-400"}`}
+                    >
+                      {isSeasonComplete ? "Season Finale · Complete" : "Upcoming Event"}
                     </span>
                     <span className="text-[10px] font-mono font-bold text-slate-400">
                       Round {race.round}
@@ -333,9 +358,11 @@ function PaddockScoutCockpit() {
                       </p>
                     </div>
                   </div>
-                  <div className="text-xs font-mono font-semibold text-slate-300 border-t border-rose-500/20 pt-2.5 flex items-center justify-between">
+                  <div
+                    className={`text-xs font-mono font-semibold text-slate-300 border-t pt-2.5 flex items-center justify-between ${isSeasonComplete ? "border-emerald-500/25" : "border-rose-500/20"}`}
+                  >
                     <span>Race Date</span>
-                    <span className="text-rose-400">
+                    <span className={isSeasonComplete ? "text-emerald-400" : "text-rose-400"}>
                       {new Date(`${race.date}T12:00:00Z`).toLocaleDateString("en-GB", {
                         timeZone: "UTC",
                         weekday: "short",
@@ -354,7 +381,7 @@ function PaddockScoutCockpit() {
 
                 <div className="calendar-intel">
                   <div className="text-[10px] font-bold uppercase tracking-wider text-slate-300">
-                    Grand Prix Intel
+                    {isSeasonComplete ? "2026 Season Summary" : "Grand Prix Intel"}
                   </div>
                   <div className="flex justify-between text-[11px]">
                     <span className="text-slate-500">Track Type:</span>
@@ -368,10 +395,21 @@ function PaddockScoutCockpit() {
                   </div>
                   <div className="flex justify-between text-[11px]">
                     <span className="text-slate-500">Season Progress:</span>
-                    <span className="font-semibold text-slate-200 font-mono">
-                      {race.round} / {fullCalendar.length} (
-                      {Math.round((race.round / fullCalendar.length) * 100)}%)
+                    <span
+                      className={`font-semibold font-mono ${isSeasonComplete ? "text-emerald-400" : "text-slate-200"}`}
+                    >
+                      {isSeasonComplete
+                        ? `${fullCalendar.length} / ${fullCalendar.length} (100% Complete)`
+                        : `${race.round} / ${fullCalendar.length} (${Math.round((race.round / fullCalendar.length) * 100)}%)`}
                     </span>
+                  </div>
+                  <div className="h-1.5 w-full bg-slate-800/90 overflow-hidden" aria-hidden="true">
+                    <div
+                      className={`h-full ${isSeasonComplete ? "bg-emerald-400" : "bg-rose-500"}`}
+                      style={{
+                        width: `${isSeasonComplete ? 100 : Math.round((race.round / fullCalendar.length) * 100)}%`,
+                      }}
+                    />
                   </div>
                 </div>
                 <div className="calendar-intel calendar-changes">
@@ -400,14 +438,22 @@ function PaddockScoutCockpit() {
               <div>
                 <h1 className="section-page__title">The Paddock</h1>
                 <p className="section-page__meta">
-                  Team news &amp; declared car changes · Round {race.round}:{" "}
-                  {race.short.toUpperCase()}
+                  Team news &amp; declared car changes ·{" "}
+                  {isSeasonComplete
+                    ? `2026 Final Round: ${race.short.toUpperCase()}`
+                    : `Round ${race.round}: ${race.short.toUpperCase()}`}
                 </p>
               </div>
-              <div className="section-status">FIA declarations + reported performance</div>
+              <div
+                className={`section-status ${isSeasonComplete ? "section-status--confirmed" : ""}`}
+              >
+                {isSeasonComplete
+                  ? `2026 Final Snapshot · ${race.name.replace("Grand Prix", "GP")}`
+                  : "FIA declarations + reported performance"}
+              </div>
             </div>
 
-            <PaddockFeed />
+            <PaddockFeed isSeasonComplete={isSeasonComplete} raceName={race.name} />
           </div>
         )}
       </main>

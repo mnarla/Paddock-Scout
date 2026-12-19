@@ -40,12 +40,18 @@ function displayDate(stamp: string) {
   });
 }
 
-export function PaddockFeed() {
+interface PaddockFeedProps {
+  isSeasonComplete?: boolean;
+  raceName?: string;
+}
+
+export function PaddockFeed({ isSeasonComplete = false, raceName }: PaddockFeedProps) {
   const [feed, setFeed] = useState<Feed | null>(null);
   const [error, setError] = useState(false);
   const [filter, setFilter] = useState<Filter>("All updates");
   const [teamFilter, setTeamFilter] = useState("all");
   const [retry, setRetry] = useState(0);
+  const snapshotLabel = (raceName || "Abu Dhabi Grand Prix").replace("Grand Prix", "GP");
 
   useEffect(() => {
     const controller = new AbortController();
@@ -63,12 +69,12 @@ export function PaddockFeed() {
           if (!controller.signal.aborted) setError(true);
         });
     void refresh();
-    const timer = window.setInterval(refresh, 30_000);
+    const timer = isSeasonComplete ? null : window.setInterval(refresh, 30_000);
     return () => {
       controller.abort();
-      window.clearInterval(timer);
+      if (timer !== null) window.clearInterval(timer);
     };
-  }, [retry]);
+  }, [retry, isSeasonComplete]);
 
   if (!feed && !error)
     return (
@@ -107,7 +113,11 @@ export function PaddockFeed() {
           {feed.newsUpdatedAt
             ? `News checked ${displayDate(feed.newsUpdatedAt)}`
             : "News refresh in progress"}
-          {feed.isStale ? " · refreshing saved feed" : " · latest 21 days"}
+          {isSeasonComplete
+            ? ` · 2026 Final Snapshot · ${snapshotLabel}`
+            : feed.isStale
+              ? " · refreshing saved feed"
+              : " · latest 21 days"}
         </span>
         <span>
           {feed.updatedAt ? `FIA checked ${displayDate(feed.updatedAt)}` : "Checking FIA documents"}

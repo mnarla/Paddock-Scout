@@ -90,9 +90,7 @@ export function TowerFooterWidget({ drivers }: TowerFooterWidgetProps) {
                   <div className="wcc-row__gap tabular font-mono">
                     {idx === 0 ? "Leader" : `-${gap}`}
                   </div>
-                  <div className="wcc-row__points tabular font-mono font-bold">
-                    {team.points}
-                  </div>
+                  <div className="wcc-row__points tabular font-mono font-bold">{team.points}</div>
                 </div>
               );
             })}
@@ -100,7 +98,7 @@ export function TowerFooterWidget({ drivers }: TowerFooterWidgetProps) {
         ) : (
           <div className="model-intel">
             <div className="model-intel__status">
-              <span className="status-beacon" />
+              <span className="status-beacon status-beacon--final" />
               <span>2026 Walk-Forward ({benchmarks.nRounds} Rounds)</span>
               <span className="model-intel__badge">V6.0 Calibrated</span>
             </div>
@@ -112,7 +110,8 @@ export function TowerFooterWidget({ drivers }: TowerFooterWidgetProps) {
                   {benchmarks.podiumPct.toFixed(1)}%
                 </strong>
                 <span className="model-intel__sub text-emerald-400/90 font-mono">
-                  +{benchmarks.podiumAlphaPct}% Alpha vs Grid
+                  {benchmarks.podiumAlphaPct >= 0 ? "+" : ""}
+                  {benchmarks.podiumAlphaPct}% Alpha vs Grid
                 </span>
               </div>
 
@@ -139,9 +138,12 @@ export function TowerFooterWidget({ drivers }: TowerFooterWidgetProps) {
               <div className="model-intel__card">
                 <span className="model-intel__label">Brier Multi-Class</span>
                 <strong className="model-intel__value tabular font-mono text-rose-400">
-                  {benchmarks.modelBrier}
+                  {benchmarks.modelBrier.toFixed(4)}
                 </strong>
-                <span className="model-intel__sub text-rose-400/80">Beats 0.0841 Baseline</span>
+                <span className="model-intel__sub text-rose-400/80">
+                  {benchmarks.modelBrier < benchmarks.gridBrier ? "Beats" : "vs."}{" "}
+                  {benchmarks.gridBrier.toFixed(4)} Grid
+                </span>
               </div>
             </div>
 
@@ -157,4 +159,3 @@ export function TowerFooterWidget({ drivers }: TowerFooterWidgetProps) {
     </div>
   );
 }
-
